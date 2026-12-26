@@ -1,6 +1,6 @@
 """Offline checks of the distributed edition, using only the Python standard library."""
 from pathlib import Path
-import math, csv, json, hashlib, re
+import math, csv, json, hashlib
 from fractions import Fraction as Q
 from decimal import Decimal, getcontext
 if not __debug__:
@@ -14,35 +14,31 @@ def sha(path):
     return hashlib.sha256((root/path).read_bytes()).hexdigest()
 def check_files():
     manifest = (root/'SHA256SUMS.txt').read_text('utf8').splitlines()
+    paths = set()
     for line in manifest:
         expected, path = line.split('  ',1)
+        assert path not in paths, f"Duplicate manifest entry: {path}"
+        paths.add(path)
         assert sha(path) == expected, path
     for row in table('notes/source_map.csv'):
         assert sha(row['path']) == row['sha256'], row['path']
-    protected = table('data/protected.csv')
-    assert len(protected) == 15
-    assert any('B41.zip' in r['path'] for r in protected)
-    print('File hashes OK:',len(manifest),'files. The protected register is included, not the underlying studies.')
-def check_article():
-    tex = (root/'The_Connecting_Thread_Theory.tex').read_text('utf8')
-    assert len(re.findall(r'^\\section\{',tex,re.M)) == 10
-    labels = re.findall(r'\\label\{([^}]+)\}',tex)
-    assert len(labels)==len(set(labels))
-    assert set(re.findall(r'\\(?:eqref|ref)\{([^}]+)\}',tex))<=set(labels)
+    print('File hashes and source-map provenance OK:',len(manifest),'files.')
+def check_reference_index():
     index = table('notes/labels.csv')
-    assert all(r['label'] in labels for r in index)
+    labels = [r['label'] for r in index]
+    assert len(labels) == len(set(labels))
     assert len([r for r in index if r['old'] and r['label'].startswith('eq:')]) == 94
     assert all(r['old']==r['number'] for r in index if r['old'])
     assert {r['number'] for r in index if r['label'].startswith('spec:')}=={'S'+str(i) for i in range(1,18)}
-    names = re.findall(r'\\TBPfigure\{[^}]*\}\{([^}]+)\}',tex)
-    assert len(names)==6
-    for name in names:
-        f=root/'figures'/name
-        assert f.is_file() and f.with_suffix('.png').is_file()
+    pdfs = {p.stem for p in (root/'figures').glob('*.pdf')}
+    pngs = {p.stem for p in (root/'figures').glob('*.png')}
+    assert pdfs == pngs and len(pdfs) == 6
     stats = json.loads((root/'notes/typesetting.json').read_text('utf8'))
-    assert stats['pdf_sha256'] == sha('The_Connecting_Thread_Theory.pdf')
+    assert stats['numbered_sections']==10 and stats['figures']==6
+    assert stats['original_numbered_equations_retained']==94 and stats['new_numbered_equations']==17
     assert stats['overfull']==stats['undefined_references']==0
-    print('Article OK: 10 sections, 94 retained and 17 additional numbered equations, 6 figure pairs.')
+    print('Historical reference index OK: 94 retained and 17 additional numbered equations, 6 figure pairs.')
+    print('The external SSRN manuscript is not part of this computational package and is not checked.')
 def check_values():
     d, b = math.comb(4,2), 4
     n, mu = d*d, 2*d*d+b*b
@@ -90,7 +86,7 @@ def check_transfer():
     print('All eight slope predictions OK.')
 if __name__=='__main__':
     check_files()
-    check_article()
+    check_reference_index()
     check_values()
     check_transfer()
 

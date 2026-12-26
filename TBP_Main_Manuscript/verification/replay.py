@@ -17,7 +17,15 @@ with tempfile.TemporaryDirectory() as temp:
         subprocess.run([sys.executable, "-B", str(t / "code" / (mod + ".py"))],
                        cwd=t, env=env, check=True)
     files = sorted((t / "results").iterdir())
-    assert any(p.name=="link.csv" for p in files)
+    expected = {
+        "balance.csv", "capture.csv", "covariance.csv", "delay_ivp.csv",
+        "dilation.csv", "exact.json", "force_checks.csv", "link.csv",
+        "mesh.csv", "mirror_loss.csv", "occupation.csv", "poles.csv",
+        "quench.csv", "residue.csv", "resonances.csv", "space.csv",
+    }
+    actual = {p.name for p in files}
+    if actual != expected:
+        raise SystemExit(f"Output inventory mismatch: missing={sorted(expected-actual)}, extra={sorted(actual-expected)}")
     diff = []
     for p in files:
         same = (ref / p.name).read_bytes() == p.read_bytes()
