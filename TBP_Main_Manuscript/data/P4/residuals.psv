@@ -1,0 +1,21 @@
+id|pokok|hasil_P4|status_P4|syarat_membuka_kembali|keputusan
+F01|Asal keadaan pertama|Kendali dimulai dari data awal tertentu|Terbuka|Dasar inisiasi dan observasi pembeda|D16
+F02|Enam arah|Jumlah pasangan diturunkan dari empat label. Dimensi fisik tidak mengikuti|Bersyarat|Observabel yang memisahkan situs dan komponen medan|D01 D02
+F03|Dua batas|Satu kombinasi gelombang memberi respons aktif|Bersyarat|Bukti eksistensi, bobot dan fluks terpisah pada kedua jalur|D03 D10
+F04|Skala energi|Arah dilatasi bertahan walau rasio jembatan diketahui|Terbuka secara absolut|Hubungan ke waktu fisik independen atau aksi pemilih skala yang teruji|D26 D27 D29
+F05|Topologi dan regangan|Insidensi menghasilkan rasio singular. Penyimpanan dapat dibedakan lewat p|Bersyarat|Ukur dukungan graf dan bedakan cabang pada galat penanda yang memadai|D06 D08 D09
+F06|Jam dan kekakuan|Tiga penanda dan momen memberi jam dalam satuan probe|Terpecahkan dalam model aktif|Diperlukan kontak, acuan ujung dan standar detik terukur|D18 D21
+F07|Spin dan muatan|J menentukan muatan internal bersyarat. Dua aksi rotasi dapat memberi spin berbeda|Sebagian|Aksi ruang-waktu, arus listrik terukur, statistik dan gauge|D11 D17
+F08|Persiapan dan pembacaan|Pulsa berhingga mencapai orbit minimum klasik. Biaya besar dicatat|Terpecahkan dalam model terkendali|Keberadaan sumber fisik, toleransi dan pembacaan orientasi|D12 D16 D18
+F09|Impedansi dan fase|Waktu tunda memberi gamma melalui energi sel per daya|Sebagian|Ukur fase relatif di ujung dan tentukan impedansi per kanal bila diperlukan|D10 D18
+F10|Label dan pusat aktivasi|Tidak ada penentuan pusat lipatan baru|Terbuka|Definisi pusat dan sumber aktivasi independen per label|D15
+F11|Energi pembentukan|Kerja sumber, energi kontak, radiasi dan sisa dihitung terpisah|Sebagian|Asal sumber awal beserta mekanisme yang membuat eksitasi menjadi keadaan materi|D16 D22 D23
+F12|Retensi dan pelepasan|Batas muatan global gagal pada jalur. Pemutusan dasar kuantum perlu kerja|Bersyarat|Mekanisme pemutusan dinamis, penyimpanan dan irreversibilitas fisik|D14 D23
+F13|Generasi lepton|Triplet muatan degenerat. Rasio elektron terhadap muon tidak cocok dalam kotak 5u|Konflik pada pemetaan historis|Pecah degenerasi lewat dinamika terikat simetri dan tetapkan arus secara independen|D13 D17 D31
+F14|Proton dan muon|Rasio muon terhadap proton melanggar kotak 5u sepanjang versi|Konflik pada klaim simultan|Keadaan hadron dan muon serta aturan energi yang tidak disetel|D20 D31
+F15|Propagasi dan pencampuran|Tidak diubah|Terbuka|Operator propagasi, pencampuran dan definisi observasi ujung|D30
+F16|Manifestasi ambang|Ambang B41 dipertahankan. Tidak ada laju kejadian baru|Terbuka untuk manifestasi|Pemetaan gerbang, fluks per situs dan laju yang dapat diuji|D05 D15 D28 D33
+F17|Interaksi kuantum|Energi Gaussian, tanda, kerja pemutusan serta hamburan dihitung|Sebagian|Kopling fisik dan identitas arus dengan unitaritas dan kausalitas relativistik|D19 D22 D24
+F18|Engsel dan gravitasi|Satu produk panjang bersih tersisa. Dua normalisasi lokal gagal pada transfer komoving|Bersyarat|Hukum engsel termasuk variasi b dan peta empat-momentum pada gerbang|D25 D26 D28 D29
+F19|Kosmologi|Tidak diubah. Konflik terbatas pada pemetaan sederhana yang diperiksa P1|Warisan P1|Sejarah ekspansi dan respons gangguan|D30
+F20|Pemetaan lokal Matahari|Tidak diubah. Pembatasan pada hukum instan alfa tunggal di P1|Warisan P1|Hukum lokal dan uji independen|D30

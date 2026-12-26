@@ -1,0 +1,199 @@
+id|lines|kind|decision|premise|why
+A01|143-145|H|X|Probabilitas kontinu muncul dari sejarah diskret|Ukuran dan limit belum diberikan. Tidak masuk hitungan.
+A02|182-184|H|X|Vakum nol lalu fluktuasi membentuk jangkar|Keadaan awal boleh diberikan. Evolusi homogen menjaga nol.
+A03|184|H|X|Distorsi adalah asal relasi pertama|Tidak menentukan matriks ataupun laju.
+A04|185-186|H|X|Polarisasi biner menghasilkan dualitas|Pertukaran hanya menetapkan grup dua unsur.
+A05|186|H|X|Amplitudo kompleks dan Pauli sebagai isospin|Representasi tambahan. Tidak mengikuti dari pertukaran.
+A06|186|H|X|Dua orientasi menjadi materi dan antimateri|Perlu muatan serta konjugasi.
+A07|188-189|U|X|Fluks isotropik kekal pada ruang homogen|Menjelaskan motivasi tiga ruang di limit tertentu.
+A08|155-166,189|K|P|Satu waktu, tiga ruang dan tanda metrik +---|Menetapkan konvensi kausal dan p=4. Hitungan hanya memakai p.
+A09|143,191-202|P|P|Vakum internal diskret dengan d=6|Pilihan TBP yang menentukan jumlah slot.
+A10|193-202|H|X|Realisasi triplet kompleks adalah ruang material|Dimensi real enam sah. Interpretasi ruang fisik terpisah.
+A11|202-211|P|P|Setiap blok adalah larik orde dua tanpa kendala|Hitung komponen terurut sebelum kendala.
+A12|207-214|P|P|Dua salinan batas independen|Dua proyektor pelengkap pada satu blok tidak menggandakan dimensi.
+A13|209-214|P|P|Satu bulk bersama dihitung sekali|Mengubah jumlah salinan mengubah mu.
+A14|209-214|P|P|Kapasitas aditif dengan bobot sama|Dimensi jumlah langsung memberi bobot satu. Identitas beban fisik adalah postulat.
+A15|205-207|H|X|Enam entri antisimetri bulk mewakili spin atau gauge|Hitungan tidak memberikan koneksi.
+A16|215-217|H|X|Rotasi rendah dan pembekuan dekat ambang|Belum ada persamaan transisi.
+A17|215-217|U|X|Transport tautan kovarian terhadap kerangka warna|Kendala transformasi, tidak menentukan dinamika.
+A18|154-161|P|P|Saturasi lambda sama dengan kuadrat mu/d|Hubungan fisik independen dari hitungan.
+A19|157-162|P|P|Friksi h sama dengan 1/(N akar lambda)|Nilai positif dan pangkat adalah hukum kedua.
+A20|169-177|D|E|Identitas h kuadrat kali lambda sebagai postulat ketiga|Hasil eliminasi. Tidak memberi prediksi bebas.
+A21|155,659-661|K|S|Energi bersama E positif bernilai nominal 1 GeV|Biarkan E simbolik. Nilai historis hanya kolom bersyarat.
+A22|165-168|K|G|Satuan alami dan hitungan langkah geometris|Nyatakan sekali untuk semua sektor. Tidak menyatakan diagram kuantum.
+B01|225-228|P|X|Satu larik 36 situs menjadi indeks operasi|Beban 88 dan jumlah situs memainkan peran berbeda.
+B02|227-238|P|P|Batas diterapkan pada invariant satu simpul koheren|Menentukan objek uji. Pemetaan keadaan tetap terbuka.
+B03|165,227-237|P|P|Cabang bulk terbuka hanya bila p kuadrat kurang dari R kuadrat|Kesetaraan diletakkan di luar bulk dengan konvensi eksplisit.
+B04|227-246|H|X|Keempat densitas mendapat gerbang sama dan dijumlahkan|Prinsip pengorganisasian, belum aksi interaksi tertutup.
+B05|246-260|U|S|R konstan dalam variasi, momentum dan metrik dapat berubah|Simpan variasi lengkap. Turunan gerbang hanya hilang jauh dari batas.
+B06|269-283|H|X|Bola momentum Euklides dengan jari-jari R|Regulator tambahan, tidak mengikuti dari gerbang Lorentz.
+B07|278-283|U|X|Integran terbatas pada bola|Syarat cukup bagi integral berhingga, bukan semua amplitudo.
+B08|277-283|H|E|Gerbang saja menjamin UV, hilangnya pole dan kausalitas|Momentum spasial bebas menjadi contoh tandingan untuk batas UV.
+B09|284-292|H|X|Proyeksi kepadatan enam-volume ke engsel|Dimensi E pangkat enam belum menetapkan besar bobot.
+B10|287-307|U|P|Simpleks datar Euklides tak degenerat dan engsel interior|Domain yang sah untuk integral kelengkungan lokal.
+B11|293-307|U|S|Penghalusan kerucut dengan lereng ujung sesuai|Profil lenyap dari integral. Cukup data tepi.
+B12|307-319|P|X|Respons aditif pada sudut bertanda yang diangkat dari lingkaran|Diperlukan untuk linearitas global dalam cabang.
+B13|307-320|P|X|Kemiringan nol sudut sama dengan Xi kali luas|Normalisasi konstitutif, tidak berasal dari aditivitas.
+B14|322-346|K|G|Satu volume dual per engsel dan b=v Xi|Hanya produk muncul dalam aksi terintegrasi.
+B15|323-346|U|X|Bobot sama konstan dan variasi interior|Syarat pembatalan sudut standar. Simpan variasi penuh bila gagal.
+B16|346-354|H|X|Penyamaan b dengan 1/(8 pi G efektif)|Memerlukan limit Einstein dan pemetaan engsel ke situs.
+C01|356-373|U|P|Sel homogen subkritis, waktu kontinu, margin positif|Membatasi persamaan bebas tanpa variasi distribusional.
+C02|362-372|P|P|Skalar real per situs, inersia satu dan energi kuadratik|Menetapkan realisasi linear yang diuji.
+C03|364-371|P|S|Bobot tetap nonnegatif, panjang positif, adjoint konsisten|Cukup K simetris semidefinit positif untuk energi global.
+C04|364|U|G|Batas periodik atau tanpa fluks|Satu syarat tidak ada kerja permukaan bersih.
+C05|375-381|U|S|Arus material timelike berorientasi masa depan|Hanya kerangka diam yang diperlukan. Jumlah momentum satu konstruksi.
+C06|382-400|H|S|Dua lintasan linear berkecepatan satu dengan jejak sama|Satu kombinasi aktif pada keluaran bersama. Pisahkan jika kanal diukur.
+C07|386-401|P|S|Impedansi tetap nonnegatif tiap lintasan|Pertahankan hanya jumlah untuk tanpa masukan.
+C08|392-400,450-465|U|P|Tanpa gelombang datang atau gema|Menentukan tanda gesekan, bergantung batas dan lama uji.
+C09|399-410|H|X|Jumlah impedansi sama dengan Gamma dibagi panjang koherensi|Pasivitas tidak menentukan angka.
+C10|399-426|D|E|Fungsi Rayleigh sebagai hukum bebas kedua|Diperoleh dengan mengintegralkan gaya linear terhadap kecepatan.
+C11|435-464|U|P|Potensial statis nol dan tanpa penggerak|Diperlukan untuk kontrol peluruhan bebas.
+C12|459-465|U|X|Graf berhingga dan terhubung|Keterhubungan hanya diperlukan untuk satu mode konstan.
+C13|466,1215-1222|P|G|Magnitudo balik kuadrat langkah dibagi N|Satu fungsi dimensi nol untuk semua ekspresi yang memakainya.
+C14|466|H|X|Pengulangan berganti tanda ke semua orde|Batas ekor hanya bila rekursi memang berlaku.
+C15|435-441|U|X|Limit panjang gelombang besar konsisten|Dibutuhkan untuk dispersi kontinu.
+D01|480-500|P|P|Bulk 16 simpangan, graf 36 dan massa satu|Realisasi sel tertentu, tidak wajib untuk ambang.
+D02|483-492|K|S|Kekakuan positif kappa dan waktu tereduksi|Tinggal g dalam dinamika. Kappa diperlukan untuk skala waktu.
+D03|490-502|P|P|Interaksi bilinear resiprokal dengan K graf|Menetapkan tanda kerja dan neraca.
+D04|503-515|P|P|Graf rook dua indeks dengan bobot satu|Menetapkan dua nilai eigen nonnol.
+D05|510-515|P|S|Tepi bulk berbobot 3/2|Rasio dipaksa oleh intertwining bila spektrum faktor disamakan. Kesamaan itu pilihan.
+D06|516-528|P|P|Enam label adalah pasangan dari empat titik|Insidensi tak berorientasi, berbeda dari bivector.
+D07|516-525|P|G|Dua ujung sama dan normalisasi mode konstan|Bobot 1/akar enam mengikuti norma serta dukungan.
+D08|516-526|P|P|Produk dua pembacaan pada kontak awal|Memaksa rasio singular, tidak dipaksa oleh jumlah 88.
+D09|531-542|U|X|Kontak tetap dengan dukungan ujung dan kedua jumlah tetap|Batas rank hanya di kelas ini.
+D10|545-552|P|S|Pembaruan hanya dengan merata-ratakan pembacaan lama|Untuk batas energi cukup faktor tak naik. Pertahankan aturan penuh untuk lintasan V2.2.
+D11|545-551|P|X|Bobot stokastik baris dan simetri permutasi independen serta pertukaran|Memilih daerah pembaruan spesifik.
+D12|545-551|P|P|Faktor kontras nonnegatif, awal satu|Positivitas spektrum bukan konsekuensi stokastisitas.
+D13|553-557|P|S|Stabil terhadap seluruh pembaruan sepihak|Untuk retensi cukup membandingkan dengan penghapusan total.
+D14|555-557|P|S|Tanpa inersia kontak, panas atau kerja luar|Untuk konservasi hanya kerja netto nol diperlukan. Catat reservoir bila berubah.
+D15|556-557|U|P|Posisi dan kecepatan kontinu saat loncatan|Menghindari impuls tambahan. Biaya potensial dihitung terpisah.
+D16|559-567|U|X|Empat amplitudo diagonal sembarang dan proyeksi bebas rata-rata|Khusus segmen awal, bukan syarat batas retensi umum.
+D17|559-567|U|X|Persiapan invers semu kekakuan bulk|Mengunci bobot w pada jangkar. Tidak diperlukan untuk teorema umum.
+D18|559-568|U|P|Graf mulai diam di nol, bulk tanpa kecepatan awal|Membuat setiap sektor memiliki satu arah sepanjang waktu.
+D19|559-568|K|S|Energi awal satu tanpa mode seragam|Normalisasi dapat dibagi keluar. Gunakan energi kontras positif.
+D20|568-595|D|G|Eliminasi bulk, amplitudo modal dan kernel memori|Tiga representasi dari sistem yang sama.
+D21|588-605|H|X|Pembaruan dapat dipecah menjadi langkah arbitrer kecil|Hanya perlu untuk memilih cabang tanpa loncatan netral.
+D22|588-605|U|S|Lintasan kontinu kanan dan mulus sepotong|Monoton terukur cukup untuk batas. Pertahankan kontinuitas kanan untuk waktu.
+D23|592-610|D|E|b=a kuadrat sebagai aksioma baru|Hasil bersyarat untuk campuran. Tidak wajib bagi kelas umum.
+D24|605-611|H|X|Energi tertahan menjadi massa fisik|Diperlukan peta satuan, keadaan dan bilangan kuantum.
+E01|619,715-730|P|G|Kapasitas stasioner mu+N+1|Pakai satu koefisien bersama. Memilih satu jangkar tetap asumsi.
+E02|620,788-801|P|G|Dua orientasi untuk tiap arah memberi 2d|Hitungan bersama dengan lipatan elektron. Bobot fisik terpisah.
+E03|621,735-744|P|G|Ruang interaksi t=d+p|Pakai sekali. Bukan pemecahan arus 4+2.
+E04|621,735-744|P|G|Pangkat volume tiga pada t|Gabungkan hanya faktor t pangkat tiga yang sama.
+E05|621-631,963-970|P|G|Proyeksi volume N/t pangkat tiga|Satu V dalam elektromagnetisme, gravitasi dan anggaran.
+E06|623-631|P|X|Penjumlahan tiga suku dengan koefisien satu memberi A ideal|Definisi angka sah, identifikasi elektromagnetik independen.
+E07|632-641|D|E|Tambah h lalu kurangi h pada kanvas|Tidak ada observabel kedua. Hitung nilai asal untuk jejak.
+E08|644-648,960-965|P|G|Dua himpunan sama besar dari N|Satukan partisi materi lintas sektor.
+E09|644,960-965|P|G|Satu slot materi tetap|Menentukan 17 aktif. Tidak dibuktikan oleh jangkar genealogis.
+E10|644-649|P|X|Densitas kuat memakai penyebut N p|Rasio aktif per kapasitas tertentu, butuh definisi skema.
+E11|649-652|P|G|Umpan balik gluon sama dengan h dibagi rasio kuat|Dipakai bersama oleh kuark dan inti proton.
+E12|653-658|P|X|Dua orientasi dibagi penyebut tereduksi lambda|Operasi aritmetika terdefinisi, tidak dituntut oleh simetri lemah.
+E13|659-670|P|X|Volume bola berdimensi beda pada jari-jari unit menjadi bobot energi|Rasio ternormalisasi sah. Hubungan energi postulat.
+E14|665-675|P|X|Tambahan tegangan positif d h/p|Tanpa aksi ikat, koefisien tetap khusus simpul.
+E15|670-677|H|X|Simpul diidentifikasi dengan eta prima|Kedekatan tidak menetapkan keadaan dan muatan.
+E16|674-681|K|G|Massa sama dengan koefisien kali E|Skala bersama. Nilai eigen masih membutuhkan operator.
+E17|682-687|P|X|Loop Z memakai mu+pi|Pilihan panjang sudut dan normalisasi loop.
+E18|687-695|P|X|Umpan balik Z sama dengan p/mu|Koreksi terpisah dari bentuk loop.
+E19|695-699|P|X|W dasar proyeksi ortogonal Z terkoreksi|Berlaku sebelum gesekan. Tidak sama dengan sudut pada massa akhir.
+E20|699-711|P|X|Penurunan W memakai mu h/4|Reduksi menjadi 1/(4d) tidak menjelaskan bobot seperempat.
+E21|715-725|P|X|Massa skalar dasar memakai kapasitas stasioner|Gunakan E01 tanpa membuat hitungan kedua.
+E22|721-730|P|X|Koreksi skalar aditif sama dengan sudut geometris|Kopling antarsektor belum diturunkan.
+F01|734-741|P|G|Luas interaksi chi=t kuadrat|Gunakan bersama di S, koreksi proton dan gravitasi.
+F02|738-745|P|X|Energi kondensasi L=E/t pangkat tiga|Pangkat bersama E04 tidak memaksa hukum energi.
+F03|740-748|P|S|Skala S=lambda L/chi|Ganti operator skalar dengan R/t pangkat lima dalam satuan sama.
+F04|748,919-924|P|G|Ekspansi euler e dipakai juga untuk proton|Gabung konstanta. Durasi logaritmik satu tetap pilihan.
+F05|750-755|P|X|Potensial awal lepton n e S, tiga label|Linearitas dan jumlah generasi tidak berasal dari kontak.
+F06|751-756|P|G|Pengurangan h Omega dikurangi n h/A|Satukan kedua cabang dengan satu amplitudo per label.
+F07|751-756|U|S|Masukan A lokal terukur dalam lepton|Cabang maju memakai ideal yang tersedia. Lokal diputar ulang untuk audit.
+F08|758|P|X|Omega pertama 2 pi|Panjang lingkaran unit adalah pilihan.
+F09|759|P|X|Omega kedua 2N|Dua batas tidak otomatis menentukan rotasi.
+F10|760|P|X|Omega ketiga kuadrat dp|Pangkat tidak dipaksa oleh dua aturan sebelumnya.
+F11|762-788|H|X|Aktivasi setiap lipatan oleh ambang tersendiri|Nilai ambang tidak tersedia. Jangan samakan dengan R.
+F12|763-788|H|E|Satu koordinat bersama pada semua label aktif|Hanya menghasilkan rata-rata jika pusat berbeda.
+F13|771-786|H|S|Respons lipatan diagonal tanpa pencampuran|Untuk hitungan cukup fungsi pada label yang sudah ada.
+F14|772-788|D|E|Interpolasi spektral sebagai hukum penentu pusat|Semua tripel mengizinkannya.
+F15|775-788|H|X|Penalti kuadratik, ukuran hitung dan skala L pangkat empat|Tidak diperlukan saat pusat sudah ditetapkan.
+F16|790-802|P|X|C elektron = 2d/A|Hubungan invers tambahan.
+F17|803-811|P|X|C muon = d+pi|Tidak mengikuti dari C elektron.
+F18|811-821|P|X|C tau = 3N|Tidak mengikuti dari dua pusat lain.
+F19|788-823|P|X|Energi setelah pengurangan dikalikan pusat adalah massa lepton|Identifikasi bersama gagal pada rasio tertentu.
+F20|799-804|H|X|Selisih 2me-L adalah energi ikat|Perlu keadaan mula dan recoil. Dua kali massa hanya identitas.
+F21|823-851|P|X|Verteks tanpa lipatan menerima reduksi dibagi lambda kuadrat|Eksponen dan identifikasi lokal tambahan.
+F22|851-866|D|G|Jumlah cabang bermuatan dan lokal tetap|Deduksi dari pengurangan sama, tidak menentukan pengurangan.
+F23|1203-1210|H|E|Tiga skala lokal langsung menjadi massa propagasi|Kontrol bentuk spektrum gagal. V2.2 sudah membedakannya.
+F24|1203-1210|H|X|Relaksasi menuju mode terendah|Redaman bersama tidak memilih mode akhir tak nol.
+F25|1203-1210|H|X|Interferensi dua batas menjadi osilasi flavor|Perlu fase, amplitudo dan kanal ukur koheren.
+F26|1203-1210|H|X|Torsi kebal terhadap alir bebas neutrino|Jumlah slot tidak menetapkan dinamika gangguan.
+Q01|734,866-874|P|X|Kuark geometris terikat, lepton merambat|Pemisahan rezim adalah pilihan fisik.
+Q02|866-873|P|G|Kenaikan bersama S kali umpan balik gluon|Satu langkah untuk semua enam lapisan.
+Q03|872-912|P|X|Urutan u d s c b t dengan pengali 1 sampai 6|Tidak sama dengan generasi lemah.
+Q04|874-878|P|X|Dasar u sama dengan S|Identifikasi lapisan spesifik.
+Q05|879-883|P|X|Dasar d sama dengan s kuadrat kali L|Kuadrat koefisien, bukan kuadrat energi.
+Q06|884-888|P|X|Dasar s sama dengan (mu+d)L|Penjumlahan kapasitas tambahan.
+Q07|889-895|P|X|Dasar c adalah R/(2d+1) kuadrat|Penyebut spesifik.
+Q08|896-900|P|X|Dasar b adalah chi E/(dp)|Dipakai sebagai aturan terpisah, bukan konsekuensi torsi.
+Q09|901-911|P|X|Dasar t sama dengan R dikurangi (N+d)E|Tetap koordinat geometris. Tidak menetapkan garis spektrum.
+Q10|910-912,1089|H|X|Massa kuark dipetakan ke ekstraksi eksperimen|Memerlukan skema, skala dan definisi massa top.
+Q11|913-919|P|X|Inti hadron = R kali umpan balik|Penggunaan R pada komposit perlu mekanisme.
+Q12|919-923|P|X|Resonator tiga kuark memakai e/t|Tidak berasal dari eigenmode yang diberikan.
+Q13|923-934|P|X|Kenaikan proton chi h L|Langkah orde satu tersendiri.
+Q14|1216-1246|P|G|Skala pengali balik sama dengan skala langkah sektor|Memulihkan satuan dan menyatukan C13.
+Q15|1230-1246|P|G|Tanda balik berlawanan pada W dan proton|Gunakan fungsi netto yang sama dengan vakum. Tetap postulat tanda.
+Q16|1218-1228|U|X|Langkah elektron sebelum lipatan hL/A tanpa tanda pole|Jangan jumlahkan dengan massa terukur.
+Q17|1120-1191|H|X|Identifikasi bersama ketiga lepton dan proton dengan energi diam|Keseluruhan terkontradiksi pada orde ini. Asal kesalahan belum tunggal.
+G01|945-950|P|X|Massa Planck dasar naik eksponensial setengah beban|Eksponen adalah postulat gravitasi.
+G02|950-960|K|G|Konvensi Planck tak tereduksi dan konversi SI|Pisahkan dari faktor fisik tambahan.
+G03|959-980|P|X|Kompensasi gravitasi invers fraksi aktif|Berbagi partisi E08 dan E09, bukan teorema gravitasi.
+G04|967-975|P|X|Koreksi luas (1+h)/chi dijumlahkan dengan V|Bobot engsel belum diturunkan.
+G05|974-990|P|X|G final adalah produk dasar, kompensasi dan 1+VG|Prediksi bersyarat. Produk tanpa skala dapat diuji.
+G06|991-997|P|X|Empat diagonal bulk memuat materi dalam bingkai pilihan|Perlu struktur basis fisik, bukan hitungan invarian rotasi.
+G07|1002-1010|P|X|dp slot torsi menjadi komponen gelap|Perlu persamaan gerak dan pelensaan.
+G08|991-1015|P|G|Sisa 60 slot untuk vakum|Hasil partisi fungsional lengkap. Tidak ditambah ke 88.
+G09|994-1015|P|G|Fraksi aktif sama untuk kedua jenis materi, sisa ke vakum|Hanya satu bobot untuk keduanya.
+G10|997-1024|P|G|Faktor proyeksi materi 1+V untuk keduanya|Rasio enam bebas dari bobot ini.
+G11|1016-1025|P|X|Porsi radiasi hari ini sama dengan h|Laju dan fraksi berbeda peran.
+G12|1016-1025|P|S|Jumlah terproyeksi satu dan vakum menutup neraca|Energi vakum akhir adalah residu.
+G13|1021-1030|H|X|Identifikasi torsi dengan CDM dan materi dengan baryon|Uji hanya terhadap model kosmologi terpilih.
+G14|1021-1030|H|E|Semua h sebagai radiasi bebas dengan materi debu sejak kesetaraan|Tidak konsisten dengan pembacaan kesetaraan model acuan.
+G15|1030-1042|P|X|Tekanan intrinsik vakum minus densitas|Koheren untuk tegangan isotropik.
+G16|1030-1042|H|X|Kehilangan fraksional h per log ekspansi ke penerima|Memberi tekanan efektif bersyarat. Tidak memberi fraksi kini.
+G17|1097-1119|U|X|Ekstrapolasi d alternatif dan perubahan mu tetap faktor lain|Kontrol sensitivitas, tidak menyeleksi d secara unik.
+O01|1192-1202|H|X|Kapasitas tetap, kopling efektif bergantung momentum|Fungsi respons belum ditentukan.
+O02|1194-1201|H|X|Normalisasi respons kuat satu pada MZ|Perlu skema dan matching. Rasio respons definisional.
+O03|1240-1249|H|E|Kanvas statis tunduk pada langkah kedua gelombang|V2.2 hanya mengujinya sebagai kontrol hipotetis.
+O04|1250-1257|H|X|Kedalaman positif dengan nol asimtotik tertentu|Tidak bisa ditentukan dari laju orbit lokal saja.
+O05|1251-1257,1294-1296|H|E|Respons aditif seketika koefisien satu untuk semua lingkungan|Cabang solar alfa saja bertentangan dengan jam.
+O06|1257-1263|U|X|Kecepatan galaksi nominal sebagai proksi kedalaman|Bergantung profil massa dan batas luar.
+O07|1263-1277|U|G|Kontribusi Newton Matahari dan Bumi dijumlahkan|Gabung dalam diagnostik medan lemah.
+O08|1277-1279|H|X|Penguat galaksi (1+24/36)(1+V)|Dua skenario tidak menjadi interval probabilitas.
+O09|1280-1290|U|X|Respons Rydberg pada massa tetap atau massa ikut merespons|Turunan harus menyatakan variabel tetap.
+O10|1287-1290|H|E|Perubahan permeabilitas sendiri memprediksi anomali muon|Tidak menetapkan rasio frekuensi atau faktor bentuk.
+O11|1290-1296|H|X|Limit tanpa kedalaman memberi A ideal|Limit tidak menetapkan turunan lokal.
+R01|1300-1304|H|X|Pemecahan 4+2 sebagai arah fisik pembawa arus|Berbeda dari realifikasi warna.
+R02|1305-1323|K|S|Setengah energi tautan untuk tiap ujung|Arus lokal memakai konvensi ini. Jumlah internal tetap nol.
+R03|1325-1348|U|P|Patch produk translasi kontinu, medan on shell, sistem tertutup|Domain Noether. Graf diskret punya neraca terpisah.
+R04|1344-1356|U|G|Luas internal tetap dan daerah integrasi tetap|Jangan hitung ulang faktor luas pada arus terintegrasi.
+R05|1358-1371|H|E|Faktorisasi arus J=B Eproj tanpa syarat|Gunakan arus langsung. Faktorisasi butuh inklusi citra.
+R06|1360-1371|H|E|Pengabaian turunan kontraksi Eproj tanpa syarat|Aturan hasil kali menyisakan suku kedua.
+R07|1372-1379|P|S|Dua cabang saling lepas dan lengkap|Bobot kedua diperoleh sebagai komplemen, tujuan fisik masih terbuka.
+R08|1374-1386|H|X|Panjang proyeksi kuadrat dan linearitas pada tegangan|Kontraksi sah sebagai pembacaan. Bukan satu-satunya kinetika stabil.
+R09|1383-1395|U|P|Antarmuka reguler tanpa penyimpanan dan jejak satu sisi|Memaksa kesamaan fluks konormal.
+R10|1396-1412|H|X|Dua ruang Hilbert, Hamiltonian self-adjoint dan kopling terbatas tetap|Unitaritas bersyarat. Tidak memaksa kebocoran permanen.
+R11|1416-1420|U|X|Kontak genap terhadap pembalikan kecepatan|Monoton dua arah memaksa konstan.
+R12|1419|H|X|Laju relatif kontak terbatas|Tidak mencapai nol berhingga. Bukan syarat energi.
+J01|1428-1448|D|G|Gaya dari variasi kontak pada semua situs|Tidak perlu gaya eksternal kedua.
+J02|1450-1477|D|G|Pola irisan jangkar dan normalisasi|Reduksi aljabar dari D16 sampai D19.
+J03|1479-1494|K|P|Jejak kuadrat per arah, skala positif tetap dan kombinasi B C D|Definisi untuk menguji sumber. Bukan tiga energi.
+J04|1495-1505|H|E|Ketiga koefisien wajib positif dan sama untuk semua preparasi|Tidak diperlukan untuk energi positif. Sumber kontak memberi B nol.
+J05|1506|U|X|Respons linear ekuivarian pada kontras murni|Melarang komponen seragam hanya di domain ini.
+J06|1508-1519|U|X|Uji variasi polinomial lokal dengan invariant medan bebas|Saksi tidak teridentifikasi, tidak ditambahkan ke aksi.
+J07|1520-1546|D|S|Kerja dari korelasi dua waktu|Untuk satu arah per sektor cukup jejak lengkap dan tanda dari nol.
+J08|1546-1561|U|X|Kontak tetap g positif hingga tak hingga|Kontrol Lyapunov terpisah dari pelepasan.
+J09|1562-1584|U|X|Satu jangkar, beberapa w, g dan toleransi tertentu|Sampel sintetis bukan postulat maupun bukti universal.
+T01|1590-1594|H|X|Fermion elementer tertentu selalu satu simpul|Diperlukan kriteria lokalisasi independen sebelum uji.
+T02|1595-1601|H|X|Defek transien dan koinsidensi dua tanda|Tidak ditentukan oleh gerbang.
+T03|1597-1599|H|X|Tepi energi transversal hilang tepat di R|Perlu distribusi recoil dan respons detektor.
+T04|1599-1600|H|X|Lebar sempit ditentukan gesekan|Diperlukan skala waktu dan respons kompleks. Bin 0.05 GeV hanya pilihan analisis.
+T05|1601|H|X|Kebocoran kuat langsung nol, sektor lain diizinkan|Hipotesis asimetri tidak menetapkan laju.
+T06|1603-1604|U|X|Rasio jam orbit membaca potensial|Perlu sensitivitas diferensial dan fase.
+T07|1606-1614|H|E|Gesekan konstan menghilangkan seluruh frekuensi tinggi|Im k menuju gamma/2. Respons tensor belum ada.

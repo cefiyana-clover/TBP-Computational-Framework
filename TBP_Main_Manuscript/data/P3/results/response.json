@@ -1,0 +1,12 @@
+{
+  "h": "1/528",
+  "mu": 88,
+  "N": 36,
+  "rho": "36/19009",
+  "crosscheck_gram": true,
+  "order_3_counterterm": "u^3/N^2",
+  "vacuum_ratio": "1/19008",
+  "bare_expansion_symbol": "u",
+  "rule": "dimensionless",
+  "switch_off_scope": "vacuum, W and proton steps only"
+}

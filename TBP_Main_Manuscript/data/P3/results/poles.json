@@ -1,0 +1,9 @@
+{
+  "cutoff_abs_1e_12": 8,
+  "sigma2_max": 10,
+  "active_d": 1,
+  "series_order": 12,
+  "max_eig_error": 4.884981416936943e-15,
+  "rational_bound": "1953125/46822560764161425408",
+  "max_error_at_cutoff": "1.2654069810633715905550288083478608449e-25"
+}

@@ -1,0 +1,14 @@
+{
+  "controls": 24,
+  "max_error": 1.6296963778472673e-12,
+  "moments": [
+    "1",
+    "0",
+    "-Omega**2*beta",
+    "0",
+    "Omega**4*(beta**2 + k)",
+    "-Omega**4*gamma*k",
+    "-Omega**4*(Omega**2*beta**3 + 2*Omega**2*beta*k + Omega**2*k*nu - gamma**2*k)"
+  ],
+  "Wronskian": "-Omega**12*k**2*(-beta*nu + k)"
+}

@@ -1,0 +1,26 @@
+{
+  "skew_dims": [
+    1,
+    0,
+    0
+  ],
+  "casimir_C_repeats": 2,
+  "casimir_N": {
+    "6": 5,
+    "0": 1,
+    "2": 3
+  },
+  "complex_commutant_dim": 1,
+  "permutations": 24,
+  "sites": 36,
+  "max_component_squared": [
+    "1/12",
+    "1/6"
+  ],
+  "projection_mean": "removed",
+  "charged_modes": [
+    3,
+    3
+  ],
+  "neutral_modes": 9
+}

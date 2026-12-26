@@ -1,0 +1,26 @@
+{
+  "permutations": 24,
+  "multiplicities": [
+    3,
+    3,
+    9
+  ],
+  "skew_dimensions": [
+    1,
+    0
+  ],
+  "full_dimensions": [
+    4,
+    4
+  ],
+  "charge_triplet_commutant_dimension": 1,
+  "global_U1_only": true,
+  "rotation_2pi": "-I on added spin factor",
+  "spin_squared": "3/4",
+  "clifford_block_size": 4,
+  "spinor_contrast_dimension": 60,
+  "graph_lift": true,
+  "C_squared": 1,
+  "polarity": "transpose conjugates Q",
+  "linear_probe_charge_split": "V4/4 per charge sign"
+}

@@ -1,0 +1,32 @@
+id|value|plusminus|source|domain
+Astar|137.035999177|0.000000021|N|Lokal, berbeda lingkungan dari ideal
+As|0.1180|0.0009|Q|MSbar nf=5 di MZ, perlu matching
+node|957.78|0.06|M|Analogi eta prima, identitas belum tersedia
+Z|91.1879|0.0020|B|Konvensi lebar berjalan
+W|80.3625|0.0077|W|Rerata dunia tanpa CDF II
+W1|80.3625|0.0077|W|Rerata sama, orde satu
+H|125.13|0.11|B|Massa Higgs
+l1|0.51099895069|0.00000000016|N|Energi diam
+l2|105.6583755|0.0000023|N|Energi diam
+l3|1776.93|0.09|L|Energi diam
+pro1|938.27208943|0.00000029|N|Energi diam, orde satu
+pro|938.27208943|0.00000029|N|Energi diam
+mu_e|206.7682827|0.0000046|N|Rasio ditabulasi
+p_e|1836.152673426|0.000000032|N|Rasio ditabulasi
+mu_p|0.1126095262|0.0000000025|N|Rasio ditabulasi
+limit|0.1126095262|0.0000000025|N|Batas ketat seluruh A positif
+q1|2.16|0.07|K|MSbar 2 GeV 90 persen
+q2|4.70|0.07|K|MSbar 2 GeV 90 persen
+q3|92.9|0.7|K|MSbar 2 GeV 90 persen
+q4|1272.9|4.5|K|MSbar pada mc 90 persen
+q5|4186|6|K|MSbar pada mb 90 persen
+q6|172600|270|K|Kinematika langsung, MeV
+G|6.67430|0.00015|N|10^-11 SI
+OM|4.93|0.06|PV|Baryon model dasar, pembulatan V2.2
+DM|26.5|0.7|PV|Materi gelap dingin model dasar, pembulatan V2.2
+DE|68.47|0.73|P|Lambda model dasar
+zeq|3402|26|P|Model dasar
+zmax|3402|26|P|Model dasar dibanding batas atas
+nu21|0.0000760|0.0000017|L|Hanya kontrol identifikasi langsung
+nu32|0.002445|0.000023|L|Urutan normal, kontrol identifikasi langsung
+slope|0.0000000024|0.0000000030|F|Tanda dibalik untuk kedalaman positif, respons alfa saja

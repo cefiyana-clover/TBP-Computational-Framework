@@ -1,0 +1,32 @@
+RUN mode
+Projection, phase and lattice OK 288 40 {0: '2', 1: '38026/19021'}
+RUN load
+Pulses 48 1.4181859086771348e-13 2.2423525820955504e-11
+Delay 8 3.151098204367538e-10
+RUN poles
+Roots, residues, spatial evolution 112 8 48
+RUN diagnostics
+Nonideal endpoint 32 dilation 6
+RUN force
+Wall and vacuum 72 24 72 2.666267207018791e-11 6.870468782483013e-15
+RUN occupation
+Quantum projection 72 6.078471059822732e-14 7.972704970216071e-06
+RUN link
+Real shifts versus pulsed energy and lattice covariance 8
+OK balance.csv 39b53bcd1cecef7b78e57320e6a547528b9d2b1a87360323e5b8792521974f99
+OK capture.csv ac7dfcaface2543b3933364b212543ae8b5eace523c8e9695e66114852a7c5fe
+OK covariance.csv 0b6c67bcee58a74cf9ff069bf47e9ae81f8d12366aae04403019a49929d27e76
+OK delay_ivp.csv 216f9a2288a0da7696390898244671b70692fb6903877725252acb684a70e781
+OK dilation.csv 2e3a7b2837a85d011e018081b7ec27cc82d6b3db071086bcb0348cdc8a2cdfba
+OK exact.json 60671262d98049eee91218eed51d05f54fa2d7df04e973151a63d7f541507edc
+OK force_checks.csv 6d5f121117a4e48c99ede8b17e43a1891294851ab24684dca63e47bb2f001370
+OK link.csv 179c3ef9d912b012fd7f2b6de1277547d6b6c9271321028c710ced5d5112b63c
+OK mesh.csv c09fd90713032da1527bd497a1396112b9b9fdb598d39b9b406bf85818976f2c
+OK mirror_loss.csv 0a203def8fb6f2093d389e5f457d0e57de6df57caab3a08c833d297932cfda3a
+OK occupation.csv f7fbc7fc51c20fbdf92b9a5cd9de511b6ec1e69fda17a513d74f282fa3d4a512
+OK poles.csv d157919e1e9e5e055ba179216d00dbbb22757ac218f951f876681614c67a260c
+OK quench.csv c95a9504e9cd3789774d822112b3e13b6d04ed8ddc7981ed412dc3166aee422d
+OK residue.csv 9993a260051f541edeb2578e59fae3f3fad096822107114b3fed2c7de6dcb8e8
+OK resonances.csv 1c6e90cacfef0bc9114faa03ca7bfff121d6c0779919b904341c0100aea4cf53
+OK space.csv 409dca8b2459ed3e935a38786ae3b05c75834271f4f58f16cb28f43008a127f8
+Reproduced 16 files byte for byte.

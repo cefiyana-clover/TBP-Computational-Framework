@@ -1,0 +1,56 @@
+level,title,page
+1,I Introduction,1
+1,"II Scope, assumptions and physical observables",2
+1,III Notation and fundamental scales,2
+1,IV Geometric assumptions and matrix structure,3
+2,Levels 0 and 1. The null state and the anchor,3
+2,Level 2. Duality and orientation,3
+2,Level 3. The four-dimensional projection,3
+2,Level 4. Pair space and the six directions,3
+1,"V Action, spectrum and transport of energy",4
+2,The local energy gate and the integration domain,4
+2,Dimensions and the transition between branches,6
+2,Variation of the action and damping,7
+2,Energy transfer and internal contacts,8
+2,Release by averaging and retention of bulk energy,9
+2,How much energy survives a release?,10
+2,From incidence to the internal spectrum,11
+2,A common strain response at every order,11
+2,Internal charge and a clock read from motion,12
+2,An excitation sustained by a returning wave,13
+2,Filling the retained coordinate,14
+2,Quantum work and the same transfer factor,15
+2,"Frequency shifts, delay and leakage",15
+1,VI Geometric relations among couplings and masses,16
+2,Electromagnetic coupling,16
+2,Strong interaction,16
+2,Electroweak sector,16
+2,Node energy and the choice of reference scale,16
+2,"Fermions, local energy transfer and hadrons",18
+1,VII Gravitational dilution and cosmic allocation,21
+2,Newton's constant and the Planck scale,21
+2,Connecting the cell clock to gravitation,22
+2,"The cosmic budget of matter, radiation and vacuum energy",23
+2,Numerical assignments and experimental definitions,24
+1,VIII Quantitative tests and sensitivity to the physical assumptions,24
+2,Sensitivity to the number of internal directions,24
+2,Sensitivity of gravitational dilution,24
+2,Uncertainty and tests of mass ratios,24
+2,Testing a shared normalization,26
+2,A geometric reference and the running coupling,27
+2,"Neutrino energies, oscillations and cosmological bounds",27
+2,Perturbative order and the local electromagnetic response,27
+2,"The threshold, flux and causality",29
+2,Irreversibility and the three force channels,31
+2,Internal confinement and extent in physical space,33
+2,Testing the relation between phase and transfer,34
+1,IX Experimental tests of the common geometry,34
+2,An independent test using two frequency scans,34
+2,Testing a ceiling on a single node,35
+2,Signatures of energy redistribution at ATLAS and CMS,36
+2,Comparing clocks in orbit,36
+2,Gravitational propagation and the LIGO response,36
+1,X Conclusion,36
+1,Declarations,37
+2,Author Contributions,37
+1,References,37

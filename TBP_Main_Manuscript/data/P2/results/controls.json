@@ -1,0 +1,14 @@
+{
+  "prefix_crosscheck": 2.220446049250313e-15,
+  "quadrature_error": 2.1743495675838331e-13,
+  "undamped_analytic": 2.6645352591003757e-15,
+  "relative_asymptotic_1e4": 0.0004343976409084682,
+  "ODE_difference": 1.3140599719463353e-12,
+  "anchor_resolvent": 6.661338147750939e-16,
+  "coverage": 107,
+  "negative": {
+    "early_loss": 1.8677216001239394e-05,
+    "nonzero_input": 0.004950166381253753,
+    "ratio": 16059.373903800055
+  }
+}

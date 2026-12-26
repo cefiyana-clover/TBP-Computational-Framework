@@ -1,0 +1,112 @@
+id|eq|nama|unit|praV2_cetak|V22_cetak|kategori
+d|3|Arah internal|1|6|6|G
+p|3|Bulk|1|4|4|G
+N|3|Situs|1|36|36|G
+mu|3|Kapasitas|1|88|88|G
+r|1|Beban per arah|1|||G
+lambdaC|1|Ambang relatif|1|1936/9|1936/9|G
+R|5|Ambang simpul|GeV|215.111|215.111111|G
+h|2|Friksi|1|1/528|1/528|G
+F2|71|Langkah kedua|1|9.96e-8|1/10036224|K
+Gamma|14|Atenuasi netto|1|1/528-1/10036224|1/528-1/10036224|K
+series|17|Deret alternatif|1||h/(1+h/36)|T
+Astar|18|Kanvas ideal|1|137.036000|137.036000|S
+Abare|19|Kanvas asal|1|137.0378939|137.0378939|I
+As|20|Rasio kuat|1|0.118055|0.11805556|S
+Lq|21|Umpan balik|1|0.01604|3/187|S
+theta|22|Sudut geometris kuadrat sinus|1|2/9|2/9|S
+Vratio|23|Volume ternormalisasi|1|0.9549297|0.9549297|S
+bind|23|Tegangan|1|1/352|1/352|S
+node|24|Energi simpul|MeV|957.77|957.77057|S
+Z0|26|Z dasar|GeV|91.141592|91.141592|S
+Bz|27|Koreksi Z|GeV|1/22|1/22|S
+Z|28|Z|GeV|91.187047|91.187047|S
+W0|29|W dasar|GeV|80.419417|80.41941656|S
+dW|30|Penurunan W|GeV|1/24|1/24|S
+W1|31|W orde satu|GeV|80.377750|80.37774989|S
+W2|73|Balik W|GeV|4.82e-5|4.82253e-5|S
+W|73|W orde dua|GeV|80.377798|80.37779812|S
+WZ|73|W/Z|1||0.88146070|T
+onshell|73|Sudut dari massa|1||0.22302704|T
+H0|32|Skalar dasar|GeV|125|125|S
+H|33|Skalar|GeV|125.222222|125.222222|S
+HZ|33|H/Z|1|||T
+chi|34|Luas interaksi|1|100|100|S
+L|34|Kondensasi|MeV|1|1|S
+S|34|Skala pembagi|MeV|2.151111|2.151111|S
+L1|35|Turbulensi|1|0.00001382|h/A|S
+C1|37|Lipatan e|1|0.08756823|0.08756823|S
+C2|38|Lipatan mu|1|9.141592|9.14159265|S
+C3|39|Lipatan tau|1|108|108|S
+inc1|37|Potensial e|MeV|5.847324|5.84732624|S
+inc2|38|Potensial mu|MeV|11.694649|11.69465249|S
+inc3|39|Potensial tau|MeV|17.541973|17.54197873|S
+dec1|37|Reduksi e|1|0.011886|0.01188615|S
+dec2|38|Reduksi mu|1|0.136335|0.13633599|S
+dec3|39|Reduksi tau|1|1.090867|1.09086763|S
+l1|37|Elektron|MeV|0.510999|0.51099916471|T
+l2|38|Muon|MeV|105.661421|105.66142115|T
+l3|39|Tau|MeV|1776.719999|1776.71999927|T
+pair|37|Energi pasangan|MeV|1.021998|1.02199833|I
+pairgap|37|Selisih pasangan|MeV|0.022|0.02199833|I
+e2|72|Balik e sebelum lipatan|MeV|5.30e-12|5.31e-12|T
+div|40|Pembagi simpul lemah|1|46272.7901 GeV^2|46272.7901|S
+nu1|42|Verteks e|eV|0.2568|0.256871|S
+nu2|43|Verteks mu|eV|2.9463|2.946353|S
+nu3|44|Verteks tau|eV|23.5747|23.574710|S
+nu21|41|Kuadrat 21 langsung|eV2||8.615|X
+nu31|41|Kuadrat 31 langsung|eV2||555.70|X
+nu32|41|Kuadrat 32 langsung|eV2|||X
+dQ|45|Langkah QCD|MeV|0.034510|0.03450980|S
+q0_1|46|u dasar|MeV|2.151111|S|S
+q0_2|47|d dasar|MeV|s^2 L|s^2 L|S
+q0_3|48|s dasar|MeV|94|94|S
+q0_4|49|c dasar|MeV|1272.8468|R/169|S
+q0_5|50|b dasar|MeV|4166.6666|100 E/24|S
+q0_6|51|t dasar|MeV|173111.111|173111.111|S
+q1|46|Up|MeV|2.185622|2.185621|S
+q2|47|Down|MeV|4.696301|4.696299|S
+q3|48|Strange|MeV|94.103534|94.103529|S
+q4|49|Charm|MeV|1272.984857|1272.984851|S
+q5|50|Bottom|MeV|4166.839223|4166.839216|S
+q6|52|Top|MeV|173111.3|173111.318|S
+topR|51|Top dasar/R|1||779/968|T
+core|53|Inti|MeV|3450.9804|3450.98039|S
+pro0|54|Proton dasar|MeV|938.0737|938.073729|S
+dP|55|Kenaikan proton|MeV|0.1894|0.1894|S
+pro1|56|Proton orde satu|MeV|938.2631|938.263123|S
+pro2|74|Balik proton|MeV|9.96e-4|9.96391e-4|S
+pro|74|Proton orde dua|MeV|938.2621|938.262127|T
+mu_e|38|mu/e|1||206.77415629|T
+p_e|74|p/e|1||1836.13240761|T
+mu_p|74|mu/p|1|||X
+limit|74|Infimum mu/p|1||0.11261369874|X
+diff|74|Selisih tereduksi/p|1||0.00031489553|T
+MP|57|Planck tanpa kompensasi|GeV|1.285160e19|1.28516e19|S
+MPkg|58|Planck tanpa kompensasi|kg|2.291006e-8|2.291006e-8|S
+Gbase|59|G dasar|1e-11 SI|6.023439|6.023439|S
+V|60|Dilusi volume|1|0.036|0.036|S
+VG|61|Dilusi gravitasi|1|0.04601894|0.04601894|S
+G|62|G akhir|1e-11 SI|6.67126|6.671256|T
+Gp2|62|G mp kuadrat/(hbar c)|1|||T
+OM0|63|Materi asal|%|1700/396|1700/396|S
+DM0|65|Torsi asal|%|10200/396|10200/396|S
+DE0|67|Vakum asal|%|69.9494|69.9494|S
+OM|64|Materi proyeksi|%|4.44747|4.44747|S
+DM|66|Torsi proyeksi|%|26.68484|26.68485|S
+DE|68|Vakum sisa|%|68.67828|68.67828|S
+rad|68|Radiasi ditugaskan|%|0.18939|0.18939|S
+db|66|Torsi/biasa|1||6|T
+zeq|68|Kesetaraan bebas|1||163.38|X
+zmax|68|Batas penerima tahap 1|1|||X
+weff|68|Tekanan efektif|1|-0.99937|-1+h/3|T
+lambda5|69|Ambang d=5|GeV|174.24|174.24|T
+top5|69|Top dasar d=5|GeV||144.24|T
+H7|70|Skalar dasar d=7|GeV|164|164|T
+H0Z5|69|Skalar dasar/Z d=5|1|||T
+H0Z6|32|Skalar dasar/Z d=6|1|||T
+H0Z7|70|Skalar dasar/Z d=7|1|||T
+Gstep|59|G dasar untuk mu+1 relatif|1||0.3679|T
+slope|82|Respons per kedalaman|1||0.00730|X
+chiS|82|Log Rydberg/log alfa bila e ikut|1|||T
+widthTest|85|pT maksimum dua benda diam|GeV|||T

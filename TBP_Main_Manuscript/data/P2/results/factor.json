@@ -1,0 +1,14 @@
+{
+  "root_gram": "Kb",
+  "active_graph": "Kg U U^T",
+  "eigenvalues": {
+    "-sqrt(6)": 6,
+    "sqrt(6)": 6,
+    "-2*sqrt(3)": 9,
+    "2*sqrt(3)": 9
+  },
+  "zero_dimension": 22,
+  "site_zero": "42/5",
+  "contrast_zero": "9",
+  "first_order_energy_norm": true
+}

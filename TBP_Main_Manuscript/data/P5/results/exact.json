@@ -1,0 +1,20 @@
+{
+  "N2_over_C2": {
+    "0": "2",
+    "1": "38026/19021"
+  },
+  "rank_without_bridge": 4,
+  "rank_with_bridge": 5,
+  "dilation": [
+    1,
+    1,
+    1,
+    -1,
+    1,
+    1
+  ],
+  "dark_projection": true,
+  "quadratic_decay": true,
+  "folding": true,
+  "SI": true
+}

@@ -1,0 +1,28 @@
+{
+  "edges": 48,
+  "constraint_rank": 36,
+  "free_weights": 12,
+  "nonlocal_or_incompatible_control_rank": 2,
+  "support_patterns_checked": 4487,
+  "reference_multiplicities": [
+    1,
+    6,
+    9
+  ],
+  "one_site_weights": [
+    "3/8",
+    "9/16"
+  ],
+  "incoherent_weights": [
+    "3/2",
+    "9/4"
+  ],
+  "coherent_weights": [
+    0,
+    3
+  ],
+  "static_weights": [
+    "4/7",
+    "3/7"
+  ]
+}

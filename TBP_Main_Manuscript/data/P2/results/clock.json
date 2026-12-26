@@ -1,0 +1,16 @@
+{
+  "leading_prefactor": "1/3113251473999034368000",
+  "wronskian": "-F**4*Omega**12*k**2*(k - nu**2)",
+  "trials": 18,
+  "dps": 95,
+  "series_terms": 181,
+  "number_raw_moments": 12,
+  "condition_range": [
+    7013959.43541,
+    1.22358852506e+16
+  ],
+  "sensitivity_max": 1.45771195411,
+  "dual_sensitivity_max": 6.15148188268e-08,
+  "dual_max_error": 1.5675423e-93,
+  "max_error": 1.005681e-72
+}

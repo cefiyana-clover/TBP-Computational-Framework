@@ -1,0 +1,35 @@
+id|depends|sumber|objek|putusan|alasan_dan_batas|bagian
+G1||P1 A08-A14|Dua batas dan satu bulk, bobot setara|Pertahankan|Ukuran ruang kapasitas 88, tidak menurunkan asal d dan p|03
+G2|G1|P1 A18-A21|Kuadrat mu/d dan normalisasi E|Pisahkan|Ambang R terhadap E tetap. Nilai 1 GeV hanya acuan historis|03 C
+G3|G1|P1 D01-D08 dan P2 K1|Insidensi, kekakuan dan inersia|Pertahankan|Dua sektor dengan fraksi keterbacaan 1/3 dan 1/9 tanpa bobot baru|03
+R1|G1|Baseline persamaan 2 dan realisasi P3|Fluks maju aditif pada hasil kali arah dan kapasitas|Hipotesis konstruktif|Minimum biaya identik memberi 1/528. Kebebasan tiap kontribusi dan norma satuan tidak dipaksa oleh hitungan|04
+R2|G1|Baseline persamaan 71 dan realisasi P3|Pembacaan balikan rata-rata, biaya penyangga identik tetap|Hipotesis konstruktif|Rata-rata mengikuti simetri transitif dan pembacaan tetap atas masukan konstan. Energi bersama N kali satu slot|04
+R3|R1 R2|P3|Respons lokal pada selisih dan relaksasi aljabar|Gabungkan|Hukum rho, seluruh tanda relatif dan galat pemotongan dari satu eliminasi. Tidak perlu deret sebagai postulat|05
+R4|R3|Kontrol uji syarat|Penyangga ikut berubah dengan gangguan|Pisahkan|Contoh biaya tambahan sama sampai orde dua. Hukum di luar kelas linear tetap tidak ditentukan|06
+R5|R3|Kontrol uji syarat|Inersia penyangga|Pisahkan|Muncul pole tambahan jika penyangga membawa momentum. Tidak dipakai untuk prediksi utama|06
+A1|G3|P1 C06-C09 dan P2 L1-L2|Dua jalur keluar dan kontak|Pertahankan|Sel subkritis dan tanpa gelombang datang. Kuadrat energi kontras positif|07
+A2|A1 R3|Baseline 11-17 dan P2 S6|Impedansi total mengikuti rho|Perbarui bersyarat|Kelanjutan semua orde dalam satuan koherensi. Tidak memilih bagian fluks per jalur|07 12
+A3|G3 R3|P3|Biaya elastis permanen pada regangan yang dibaca graf|Hipotesis fisik tambahan|Dibutuhkan untuk pergeseran setelah pelepasan. Insidensi menentukan pola per sektor bila penempatan ini dipilih|07 08
+A4|A2 A3|P3|Respons elastis dan redaman mempunyai normalisasi sama|Uji|Keduanya dapat diperiksa melalui kutub dan waktu koherensi independen. Tidak dipaksa satuan|07 11
+A5|A1 A2 A3|P3|Penghitungan ulang energi radiasi dan biaya internal|Eliminasi|Energi efektif sama dengan jumlah biaya sebelum eliminasi. Fluks memuat kerja pengubah bila tidak netral|12
+D1|G3 A3|P2 K2|Operator akar, frekuensi dan massa sebelum koreksi|Turunkan|Gunakan isometri U sama. Kuantisasi standar memberi celah. Dispersi ruang dibutuhkan untuk arti massa diam|08
+D2|D1|P3|Orde umum massa dan batas sisa|Turunkan|Koefisien akar berbeda dari seri respons. Suku lebih tinggi berasal dari akar dan balikan|09
+D3|A4 D1|P3|Kutub kontak aktif|Turunkan|Redaman murni memberi laju orde pertama. Faktor kontak hilang dari pole bulk setelah pelepasan|10 A
+D4|D3|P2 J1|Jam dan Vieta|Perbarui|Dua pengukuran memberi relasi prediktif baru tanpa mengetahui kekakuan awal. Wajib empat kutub terlihat untuk cara Vieta|11
+D5|A5 D3|P2 L1-L5|Kehilangan selama pelepasan|Pertahankan setelah uji|Pembaruan beta lebih besar atau sama dengan nu. Selubung P2 bertahan pada premis semula|12 B
+I1|G3|P2 K3 dan P3|Relabel bersamaan pada pasangan jangkar|Pisahkan|Subgrup fisik yang dipilih. Relabel independen dapat mematahkan interpretasi generator|13
+I2|I1 A3|P3|Muatan internal dua tanda dan sektor netral|Turunkan|Generator komutatif kontinu ortogonal berdimensi satu. Normalisasi periodik tidak menetapkan besar muatan SI|13
+I3|I2 A1|P3|Arus, pengukuran diagonal dan simetri triplet|Turunkan|Pertukaran label menukar dua muatan. Sumber diagonal tanpa fase memberi bobot sama|13 14
+I4|D1 I2|P3 kontrol|Medan skalar seragam|Pisahkan|Spektrum dan muatan sama mungkin tanpa spin setengah|15
+I5|D1 I2|P2 K7 dan P3|Perluasan Pauli dengan faktor spin|Hipotesis fisik tambahan|Faktorisasi lokal relativistik linear memerlukan komponen tambahan bila label internal dipertahankan|15 16
+I6|I5|Standar teori medan|Muatan listrik, kopling gauge dan statistik|Tunda|Arus global saja tidak memberikan kopling, interaksi dan kuantisasi materi|16
+I7|I2 D1|P2 K8|Kuantisasi osilator kanonik dan seleksi muatan|Turunkan bersyarat|Tingkat energi banyak kuanta dibedakan dari partikel elementer|16
+S1|G2 I7|P2 K9-K10|Satu penyisipan linear bermuatan dari dasar|Sederhanakan|Memilih r=1,s=0 jika benar terjadi transisi tunggal. Tidak berlaku pada pulsa umum|17
+S2|S1|V2.2 34-35 dan P3|Energi awal eS sama dengan celah C sebelum koreksi|Hipotesis penghubung|Memberi xi 418.907658. Tidak ditetapkan oleh simetri dan harus diuji|17
+S3|D4 S2|P2 S4-S6|Relasi gravitasi dan skala absolut|Pisahkan|Delapan relasi atas sembilan besaran meninggalkan dilatasi. Tidak memakai G untuk menetapkan E|17 C
+H1|R3 G2|Baseline 29-31, 53-56 dan 71-74|Tanda awal W dan proton serta skala sektor|Pisahkan|Penempatan energi awal atau akhir diperlukan untuk tanda. Kelanjutan aditif hanya pembanding|18
+H2|H1|V2.2 72 dan 75|Turbulensi elektron dan kanvas statik|Pertahankan batas domain|Hanya berikan respons sebelum lipatan. Tidak menetapkan tanda pada massa elektron. Kanvas statik tidak diiterasi|18
+H3|H1 H2|P2 comparison111|111 catatan historis|Perbarui bersyarat|10 angka berubah dalam penerusan, termasuk 7 turunan. Tidak ada penugasan partikel baru pada tabel itu|19 19b
+H4|D5 H3|P1 Q17 dan P2 M2-M4|Identifikasi kehilangan dan muon-proton|Eliminasi gabungan yang bertentangan|Batas rasio 5 bertahan dan infimum muon/proton tetap di atas acuan|20 B
+H5|S2 I3 I7|P3|C langsung sebagai elektron dan triplet langsung sebagai generasi|Eliminasi pemetaan ini|Celah dan degenerasi tidak cocok dengan pembanding pada syarat yang ditentukan|20
+H6|G2|Tujuh studi fenomenologi termasuk B41|Penerapan ambang|Tidak diubah|Tetap pisahkan nilai ambang, normalisasi, manifestasi dan validasi|F

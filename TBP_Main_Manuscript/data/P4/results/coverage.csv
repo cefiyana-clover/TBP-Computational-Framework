@@ -1,0 +1,25 @@
+stage,multiple,G_source,edges,min_count,all_min_sets,min_retaining_G,conflicts_gravity
+B_recalculated,1,NIST_CODATA,18,5,l1 l2 l3 pro Z / l1 l2 l3 W G / l2 l3 pro W G,5,l1 l2 l3 pro Z
+B_recalculated,1,BIPM_at_NIST,18,5,l1 l2 l3 pro Z / l1 l2 l3 W G / l2 l3 pro W G,5,l1 l2 l3 pro Z
+B_recalculated,5,NIST_CODATA,8,3,l1 l2 G / l1 pro G / l2 pro G,5,l1 l2 l3 pro Z
+B_recalculated,5,BIPM_at_NIST,6,3,l1 l2 pro / l1 l2 G / l1 pro G / l2 pro G,3,l1 l2 pro
+V22_recalculated,1,NIST_CODATA,18,5,l1 l2 l3 pro Z / l1 l2 l3 W G / l2 l3 pro W G,5,l1 l2 l3 pro Z
+V22_recalculated,1,BIPM_at_NIST,18,5,l1 l2 l3 pro Z / l1 l2 l3 W G / l2 l3 pro W G,5,l1 l2 l3 pro Z
+V22_recalculated,5,NIST_CODATA,8,3,l1 l2 G / l1 pro G / l2 pro G,5,l1 l2 l3 pro Z
+V22_recalculated,5,BIPM_at_NIST,6,3,l1 l2 pro / l1 l2 G / l1 pro G / l2 pro G,3,l1 l2 pro
+P1,1,NIST_CODATA,18,5,l1 l2 l3 pro Z / l1 l2 l3 W G / l2 l3 pro W G,5,l1 l2 l3 pro Z
+P1,1,BIPM_at_NIST,18,5,l1 l2 l3 pro Z / l1 l2 l3 W G / l2 l3 pro W G,5,l1 l2 l3 pro Z
+P1,5,NIST_CODATA,8,3,l1 l2 G / l1 pro G / l2 pro G,5,l1 l2 l3 pro Z
+P1,5,BIPM_at_NIST,6,3,l1 l2 pro / l1 l2 G / l1 pro G / l2 pro G,3,l1 l2 pro
+P2,1,NIST_CODATA,18,5,l1 l2 l3 pro Z / l1 l2 l3 W G / l2 l3 pro W G,5,l1 l2 l3 pro Z
+P2,1,BIPM_at_NIST,18,5,l1 l2 l3 pro Z / l1 l2 l3 W G / l2 l3 pro W G,5,l1 l2 l3 pro Z
+P2,5,NIST_CODATA,8,3,l1 l2 G / l1 pro G / l2 pro G,5,l1 l2 l3 pro Z
+P2,5,BIPM_at_NIST,6,3,l1 l2 pro / l1 l2 G / l1 pro G / l2 pro G,3,l1 l2 pro
+P3_history_only,1,NIST_CODATA,18,5,l1 l2 l3 pro Z / l1 l2 l3 W G / l2 l3 pro W G,5,l1 l2 l3 pro Z
+P3_history_only,1,BIPM_at_NIST,18,5,l1 l2 l3 pro Z / l1 l2 l3 W G / l2 l3 pro W G,5,l1 l2 l3 pro Z
+P3_history_only,5,NIST_CODATA,8,3,l1 l2 G / l1 pro G / l2 pro G,5,l1 l2 l3 pro Z
+P3_history_only,5,BIPM_at_NIST,6,3,l1 l2 pro / l1 l2 G / l1 pro G / l2 pro G,3,l1 l2 pro
+P4_history_only,1,NIST_CODATA,18,5,l1 l2 l3 pro Z / l1 l2 l3 W G / l2 l3 pro W G,5,l1 l2 l3 pro Z
+P4_history_only,1,BIPM_at_NIST,18,5,l1 l2 l3 pro Z / l1 l2 l3 W G / l2 l3 pro W G,5,l1 l2 l3 pro Z
+P4_history_only,5,NIST_CODATA,8,3,l1 l2 G / l1 pro G / l2 pro G,5,l1 l2 l3 pro Z
+P4_history_only,5,BIPM_at_NIST,6,3,l1 l2 pro / l1 l2 G / l1 pro G / l2 pro G,3,l1 l2 pro

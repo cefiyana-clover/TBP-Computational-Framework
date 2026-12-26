@@ -1,0 +1,9 @@
+id,unit,reference,u,source,domain
+l1,MeV,0.51099895069,0.00000000016,N,Energi diam
+l2,MeV,105.6583755,0.0000023,N,Energi diam
+l3,MeV,1776.93,0.09,L,Energi diam
+pro,MeV,938.27208943,0.00000029,N,Energi diam
+W,GeV,80.3625,0.0077,W,Rerata dunia tanpa CDF II
+Z,GeV,91.1879,0.0020,B,Konvensi lebar berjalan
+H,GeV,125.13,0.11,B,Massa Higgs
+G,1e-11 SI,6.67430,0.00015,N,10^-11 SI

@@ -1,0 +1,23 @@
+eq|direct|description|scope
+Genealogi|A01 A02 A03 A04 A05 A06 A07|Motivasi tersisih|riwayat
+Representasi|A10 A15 A16 A17|Kondisi ruang dan tautan|terbuka
+Invarian|1 2 A20|Eliminasi beban|identitas
+UV|4 B06 B07 B08|Uji batas virtual|kontrol
+Deret|11 C14|Alternasi|kontrol
+Garis|17a D09|Tiada mode gelap tetap|kontrol
+Lompatan|17d D23 R11 R12|Syarat seleksi dan laju|kontrol
+Ikat|17e D24 F20|Interpretasi cadangan|terbuka
+Pusat|36 F12 F14|Minima dan interpolasi|kontrol
+Spektrum|41 F22 F23 F24 F25 F26|Propagasi dan interferensi|kontrol
+Rasio|37 38 39 74 Q17|Uji lepton dan proton|kontrol
+Kopling|20 O01 O02|Respons terhadap momentum|terbuka
+Meson|24 E15|Analogi|kontrol
+Kuark|46 47 48 49 50 52 Q10|Skema massa|kontrol
+Sejarah|68 G13 G14 G15 G16|Propagasi kosmik|kontrol
+Jam|81 82 O08 O10 T06|Jam dan anomali|kontrol
+Arus|10 R02 84 R05 R06|Neraca diskret dan uji faktorisasi|kontrol
+Uniter|85 R10|Sistem tertutup|opsi
+Identifikasi|4 85c J04 J05 J06|Ambiguitas sumber|kontrol
+Numerik|85d J08 J09|Simulasi internal|kontrol
+Manifestasi|5 51 85 T01 T02 T03 T04 T05|Syarat uji energi|terbuka
+Dispersi|16 T07|Limit frekuensi|kontrol

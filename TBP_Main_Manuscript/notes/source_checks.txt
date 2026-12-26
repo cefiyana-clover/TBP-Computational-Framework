@@ -1,0 +1,9 @@
+Distribution SHA-256 OK: 60 files
+Catalog verified 1453 unique ZIP 54 protected 15
+Source SHA, CRC and manifest OK [('P3', 54), ('P2', 61), ('P1', 97), ('Master', 52)]
+Output checks OK: 23 CSV, 943 rows, 6 JSON, TeX
+Registers OK: 33 decisions and 20 residual issues
+Distribution SHA-256 OK: 58 files
+P4 ZIP and 60 SHA-256 entries OK. Protected register unchanged.
+Outputs OK: 1045 rows in 22 CSV files, 2 JSON and TeX
+Registers OK. 20 decisions, 20 issues and 15 claims.

@@ -1,0 +1,61 @@
+{
+  "inputs": [
+    {
+      "name": "TBP_Master_Archive.zip",
+      "bytes": 112133754,
+      "sha256": "ce9b5344037ad807821ca5de03e8de81a29eb061acf8114d51e61d575038ba1a"
+    },
+    {
+      "name": "TBP_V2_2.tex",
+      "bytes": 161502,
+      "sha256": "956fb30c41f2aa8cf625d115d3b911eceeeb48e17c258b6f3ba3d8dc0920de78"
+    },
+    {
+      "name": "Arsitektur Parameter Fundamental Fisika Teori Benang Penghubung.pdf",
+      "bytes": 310146,
+      "sha256": "9e84989193877f41dbd95b88f52b3b1e8ca2461785398a75885d8da443c6e9f5"
+    },
+    {
+      "name": "Teori Benang Penghubung_ Quark, Proton, LaTeX.pdf",
+      "bytes": 283066,
+      "sha256": "3db4149ad203f5a358c9761e955300fedcb093b6e37141be89be59b5cb93e6ae"
+    },
+    {
+      "name": "TBP_Pemurnian_P1.zip",
+      "bytes": 43691142,
+      "sha256": "6ad33207854fc44d3a6fd58c1d6a575008f4ab3ac04e6de32c12e4a9c28d40cc"
+    },
+    {
+      "name": "TBP_Pemurnian_P2.zip",
+      "bytes": 749225,
+      "sha256": "a9f7a8ad3c6d22bb2086ac9e4e0364acf04ef655b51d81f89d636c23f0692a4b"
+    },
+    {
+      "name": "TBP_Pemurnian_P3.zip",
+      "bytes": 11005626,
+      "sha256": "df934943fd1243d57eb2d4d383993b3108b0229d15cad35b1cdf2f23a6cd8af5"
+    },
+    {
+      "name": "TBP_Pemurnian_P4.zip",
+      "bytes": 11339513,
+      "sha256": "970131818850e97ab25cf763c6e0c404f0ddd762694ef5f02df97904ea2a9d00"
+    },
+    {
+      "name": "TBP_Pemurnian_P5.zip",
+      "bytes": 11681722,
+      "sha256": "22e880aa1bd705af57843948a6da290fc77c29f1b22f2fde5ddfec93d510546f"
+    }
+  ],
+  "protected_studies": 7,
+  "protected_files_checked_against_register": 15,
+  "copied_P1_P5_references": 147,
+  "copied_P5_modules": 8,
+  "legacy_figure_files_unchanged": 10,
+  "figure_6_source": [
+    "data/P5/results/poles.csv",
+    "data/P5/results/link.csv"
+  ],
+  "main_language": "English",
+  "source_language_notes": "Indonesian",
+  "master_component": "03_Versi_Naskah/TBP_V2_2.tex"
+}

@@ -1,0 +1,21 @@
+id|depends|pokok|jenis|putusan|alasan|rujukan
+D01||Arsip dan fenomenologi|sumber|Pertahankan|Pertahankan SHA-256 induk serta ketujuh studi. Pisahkan peran ambang dan satuan.|02,24
+D02|D01|Insidensi dan dua sektor|premis warisan|Pertahankan|A dan kuadrat singular k diturunkan dari operator P2 sampai P4. Jumlah label belum menentukan dimensi fisik.|03
+D03|D02|Elastisitas dan impedansi|premis warisan|Pisahkan|Nilai 1/528 dan hubungan efektif P3 masih masukan. Kontrol tanpa elastisitas memisahkan perubahan B dari perubahan beban.|03
+D04|D03|Ujung jalur|kondisi batas|Perluas pengujian|Satu jalur terbuka dan satu memantul berada dalam keluarga V2.2. Tipe ujung dan pembagian impedansi belum dipilih alam.|04
+D05|D04|Redaman|konsekuensi|Gabungkan|Neraca aksi hanya menyisakan a setelah satu jalur dieliminasi. Tambahan b pada simpul akan menggandakan fluks.|04
+D06|D05|Penahanan pada kontak positif|teorema|Persempit penolakan|Gaya bulk dan gelombang berdiri dapat saling meniadakan tepat pada fase tertentu. Kontrol tanpa pantulan tetap sah.|05
+D07|D06|Energi dan muatan|teorema|Gabungkan|Satu proyeksi memberi Z dan U untuk dua besaran di sektor C. Tidak mengidentifikasi elektromagnetisme.|06
+D08|D06 D07|Panjang bersama|teorema|Batasi|Rasio dua frekuensi irasional untuk s nol atau satu. Dua resonansi ideal persis tidak dapat serentak pada satu panjang.|07
+D09|D07|Akses pada kontak tetap|teorema|Eliminasi klaim umum|Masukan di simpul saja tidak mengisi proyeksi saat nilai awal proyeksi dan turunannya nol.|08
+D10|D09|Satu penurunan kontak dan dua tahap pulsa|konstruksi|Terima bersyarat|Solusi medan berhingga mematuhi tanda kendala. Sumber dan jadwal dari luar dibutuhkan untuk konstruksi ini.|08–11
+D11|D06 D07|Tunda, residu, kebocoran|konsekuensi|Gabungkan|Proyektor menentukan koefisien respons. Salah panjang memberi orde dua dan rugi amplitudo batas orde satu.|12–13
+D12|D05 D10|Kerja kuantum|kontrol fisik|Koreksi cakupan|Korelasi dasar memberi kerja positif walau hasil kali rerata nol. Larangan kerja total menolak loncatan ini.|14
+D13|D07 D10 D12|Pemindahan|teorema|Gabungkan|Okupasi akibat loncatan dan energi bulk yang diproyeksikan mempunyai faktor yang sama. Keduanya berbeda dari efisiensi sumber.|15–16
+D14|D03 D06 D12|Dinding bersama|asumsi diagnostik|Pisahkan|Ketergantungan pada 35 atau 15 kontras, tekanan luar dan kondisi ujung membatasi tafsir akar gaya.|17–18,B
+D15|D07 D11|Ruang luar|asumsi diagnostik|Pisahkan|Gradien bersama mempertahankan proyeksi. Energi minimum pada muatan tetap turun dengan lebar. Selisih laju memberi lebar momentum orde empat.|19–20
+D16|D08 D14|Jam absolut|uji rank|Batasi|Hasil kali energi dan waktu ditentukan. Transformasi skala masih bebas bahkan dengan jembatan P3.|21
+D17|D01 D08 D16|Riwayat numerik|pembanding|Pertahankan|111 baris retrospektif tidak menyetel model. Tidak ada pergeseran celah pada resonansi.|22
+D18|D07 D13 D15 D17|Nama partikel dan tanda radiatif|interpretasi|Tangguhkan|Representasi ruang-waktu dan arus fisik belum dipilih. Energi vakum tidak memberi koreksi massa W atau proton.|16,19,22
+D19|D10 D11 D13 D15 D16 D18|Hipotesis bersama|sintesis|Terima terbatas|Satu pembatalan gaya menghubungkan beberapa besaran. Tiga diagnosis memberi batas berbeda bagi kesimpulan.|23,23B,C
+D20|D01 D17 D19|Revisi utama|keputusan|Siap bersyarat|Tulis hasil teruji dan batasnya. Hentikan pencarian kombinasi parameter sampai ada pembeda fisik independen.|24,D

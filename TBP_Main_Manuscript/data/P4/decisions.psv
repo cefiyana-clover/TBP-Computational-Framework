@@ -1,0 +1,34 @@
+id|depends|objek|asal|keputusan|justifikasi_dan_batas|bagian
+D01||Empat label dan semua pasangan tak terurut|V2.2 dan P2|Dipertahankan|Pilihan graf asal. Enam label dan 36 situs mengikuti pilihan ini|03
+D02|D01|Identitas label dengan dimensi ruang fisik|Interpretasi awal|Dipisahkan|Insidensi tak berorientasi tidak menentukan aksi rotasi ruang|03 10
+D03|D01|Dua batas dan hitungan kapasitas|Pra-V2 hingga P3|Dipertahankan bersyarat|Hitungan memberi 88. Jejak simpul bersama dengan dua kanal tidak menambah 36 koordinat sel lagi|03 04
+D04|D03|h sama dengan 1 per 528|Baseline dan P3|Dipertahankan bersyarat|Kontribusi setara dan jumlah maju tetap menjadi premis. Nilainya tidak ditentukan dengan data massa|03 04
+D05|D03|Ambang R dibagi E|Baseline dan V2.2|Dipisahkan|Rasio kuadrat 1936 per 9 ditetapkan. Besar E belum ditentukan|03 18 25
+D06|D01|Normalisasi insidensi dan bobot Laplacian|P2|Dipertahankan|Pemilihan bobot mendahului derivasi operator. Identitas Gram memisahkan dua sektor|03
+D07|D06|Proyeksi rata-rata dan kontras|P2 dan P3|Disederhanakan|Analisis celah hanya pada kontras. Dua rata-rata tidak memberi frekuensi positif|03
+D08|D06 D07|Koefisien kopling 12 dan 16|P2|Digabungkan|Kuadrat singular berasal dari satu rumus nu kuadrat kali a|03
+D09|D04 D06|Penyimpanan elastis|P3|Dipertahankan bersyarat|Eliminasi regangan memberi rho. Kontrol s nol menonaktifkan penyimpanan pada redaman sama|04
+D10|D03 D08 D09|Sel dan dua jalur|V2.2 dan P3|Digabungkan|Satu variasi memberi gaya datang dan redaman. Analisis dalam daerah subkritis|04
+D11|D06 D07|Relabel serentak dan J|P3|Dipertahankan bersyarat|Satu arah antisimetri pada C. Meminta komutasi dengan dua relabel independen menghilangkannya|05
+D12|D09 D11|Energi dan muatan tertahan|P4|Diturunkan|Kuadrat lengkap memberi keadaan pencapai dan fase eksak. Tidak menetapkan nilai SI|06
+D13|D12|Kuantisasi harmonik bebas|P3|Dipertahankan bersyarat|Celah dan multiplisitas mengikuti aljabar osilator setelah pengurangan energi dasar|06
+D14|D10 D12|Batas positif untuk muatan global|Uji H2|Dieliminasi pada jalur terbuka|Paket menjauh memiliki energi pi kali besar muatan dibagi panjang|07
+D15|D10 D11|Pelestarian simetri di gerbang|Uji H2|Dipisahkan|Rotasi dapat mengubah maksimum lokal. Peta amplitudo ke empat-momentum belum ditentukan|07
+D16|D10 D12|Sumber dengan gelombang datang|Uji H3|Disederhanakan|Satu keluarga kendali berhingga mencapai orbit minimum klasik. Biaya masukan tetap dihitung|08 09
+D17|D02 D11|Spin ruang dan warna triplet|Uji H2|Dipisahkan|Komutan kompleks rotasi vektor hanya skalar. Aksi spasial alternatif memberi spin berbeda|10
+D18|D08 D10|Pembacaan tiga fase|Uji H3|Diturunkan|Kontak penuh dan ujung referensi diketahui membedakan sektor. Kontak tak diketahui dapat ambigu|11 12
+D19|D10 D18|Tanda respons dan daya|P4|Diturunkan|Eliminasi graf membedakan kekakuan statik, pemisahan frekuensi dan fluks|13
+D20|D19|Tanda awal W dan proton dari tanda kopling|Hipotesis jembatan|Dieliminasi sebagai inferensi|Perubahan tanda koordinat tidak mengubah kuadrat kopling. Tanda historis tetap tercatat|13
+D21|D10 D18 D19|Momen respons dan celah|Uji H3|Digabungkan|Pada kontak aktif dengan jalur, momen kedua mengembalikan B. Kekuatan B tidak berubah ketika dilepas|14 24
+D22|D10 D13|Kuantisasi sel beserta jalur|Perluasan eksplisit P4|Dipertahankan bersyarat|Dasar Gaussian dan pengurangan pada kontak nol yang sama memberi determinan berhingga|15 A B
+D23|D16 D22|Kenetralan pelepasan seketika|Uji H2|Dibatasi|Kerja klasik dapat nol. Korelasi dasar pasangan aktif menuntut kerja pemutusan positif|16 17
+D24|D19 D22 D23|Koreksi radiatif massa partikel|Uji penyatuan|Dipisahkan|Selisih energi kontak tidak menetapkan koreksi kutub bebas. Verteks fisik belum diturunkan|13 17
+D25|D05|Engsel dan kompensasi G|V2.2|Dipertahankan bersyarat|Memakai limit Einstein seragam dan rumus historis D_G secara eksplisit|18
+D26|D09 D25|Panjang rambat dan geometri|P4|Disederhanakan|Produk r akar sigma bebas dari panjang pembukuan|18
+D27|D12 D26|Jembatan energi awal|P3|Dipisahkan|Dapat menentukan rasio xi dengan postulat transisi awal. Tidak diperlukan pada pembacaan fase|18
+D28|D05 D15 D26|Penyamaan satu panjang dan satu skala lokal|Uji H2|Dibatasi|Dua normalisasi tidak lolos pada transfer komoving aditif paling banyak 36 situs. Momentum tidak sejajar bisa berbeda|19
+D29|D22 D26 D27|Pemilihan jam mutlak|Uji H1|Terbuka|Dilatasi tetap ada pada sistem kendala. Selisih vakum sendiri tidak memilih minimum berhingga|20
+D30|D05 D20 D24 D27|Prediksi historis dan keluaran baru|P1 sampai P4|Dipisahkan|111 keluaran numerik dipertahankan pada kolom sejarah tanpa penetapan partikel P4|21
+D31|D25 D30|Rasio massa dan produk gravitasi|P4|Diturunkan|Kombinasi bebas normalisasi menguji hipotesis bersama tanpa fitting. Kotak uji tidak memberi peluang statistik|22 23
+D32|D12 D13 D18 D21 D29|Hipotesis asal bersama|P4|Dibatasi|Terpenuhi pada relasi internal dan protokol operasional. Identitas fisik dan skala absolut tetap terbuka|24 25
+D33|D05|Tujuh studi termasuk B41|Arsip fenomenologi|Dilindungi|Ambang geometris dan normalisasi tetap terpisah dari manifestasi, laju dan validasi|02 25

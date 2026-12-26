@@ -1,0 +1,127 @@
+{
+  "tests": {
+    "P4": "OK",
+    "P6": "OK",
+    "intertwining": "OK",
+    "singular": "OK",
+    "B=0": "OK",
+    "36x16": "OK",
+    "diagonal reach": "OK",
+    "E0": "OK",
+    "w domain": "OK",
+    "Z1": "OK",
+    "Z2": "OK",
+    "trace": "OK",
+    "four sectors": "OK",
+    "even probe": "OK",
+    "ABC": "OK",
+    "quartic": "OK",
+    "initial derivatives": "OK",
+    "energy": "OK",
+    "moving contact": "OK",
+    "causal Green": "OK",
+    "neutral jump": "OK",
+    "flux image": "OK",
+    "link current": "OK",
+    "hinge": "OK",
+    "saturation": "OK",
+    "electromagnetic anchor": "OK",
+    "projection sum": "OK",
+    "x bound": "OK",
+    "sinc 2.391": "OK",
+    "sinc 2": "OK",
+    "log sinc": "OK",
+    "exp": "OK",
+    "root6": "OK",
+    "positive cos6": "OK",
+    "negative cos6": "OK",
+    "cross6": "OK",
+    "speed6": "OK",
+    "energy6": "OK",
+    "zero lower6": "OK",
+    "sharpened6": "OK",
+    "root12": "OK",
+    "positive cos12": "OK",
+    "negative cos12": "OK",
+    "cross12": "OK",
+    "speed12": "OK",
+    "energy12": "OK",
+    "zero lower12": "OK",
+    "sharpened12": "OK",
+    "diagonal guarantee": "OK",
+    "integral Y": "OK",
+    "integral clip": "OK",
+    "integral tail": "OK",
+    "dim gate": "OK",
+    "dim action": "OK",
+    "dim density": "OK",
+    "dim current": "OK",
+    "dim source": "OK",
+    "dim masses": "OK",
+    "reject units": "OK"
+  },
+  "certificates": [
+    {
+      "nu": 6,
+      "k": 12,
+      "integral_bound": "7178450951565230956463049182599288558951150099/175929600000000000000000000000000000000000000000",
+      "integral_decimal": 0.04080297432362281,
+      "cap": "40803/1000000",
+      "stronger_exact": "78388240441/122448905329",
+      "stronger_decimal": 0.6401710185189793,
+      "guarantee": "6401/10000",
+      "lower_rational": "3212952285841/5999996361121",
+      "lower": 0.5354923724054914,
+      "cos_upper": -0.005732835803624509
+    },
+    {
+      "nu": 12,
+      "k": 16,
+      "integral_bound": "24290981640286496708464656509834424055730117/812175000000000000000000000000000000000000000",
+      "integral_decimal": 0.02990855621052913,
+      "cap": "149543/5000000",
+      "stronger_exact": "222839720385489/299999893455025",
+      "stronger_decimal": 0.7427993317567507,
+      "guarantee": "7427/10000",
+      "lower_rational": "6698142557929/11999995738201",
+      "lower": 0.558178744731218,
+      "cos_upper": -0.5796452894754021
+    }
+  ],
+  "dimensions": {
+    "gate": [
+      "momentum**2/mass**2"
+    ],
+    "action": [
+      "dens*vol",
+      "area*rho*vol",
+      "area*beta",
+      "G*mass**2"
+    ],
+    "density": [
+      "Phi**2*deriv**2",
+      "area*rho",
+      "Phi**2*coord*deriv**2*pathZ",
+      "mass**4",
+      "Psi**2*area*deriv**2"
+    ],
+    "current": [
+      "dens*deriv",
+      "flux",
+      "Phi**2*deriv**2*gamma",
+      "Phi**2*deriv/ell**2"
+    ],
+    "source": [
+      "dens/Phi",
+      "Phi*deriv**2",
+      "Phi*deriv*gamma",
+      "dens*momentum**2/(Phi*mass**2)"
+    ],
+    "masses": [
+      "mass",
+      "mass",
+      "mass**5/momentum**4",
+      "1/ell"
+    ]
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "history_rows": 111,
+  "unchanged": 111,
+  "stage_summary": [
+    {
+      "stage": "B_recalculated",
+      "multiple": 1,
+      "pairs_out": 13,
+      "gravity_out": 5,
+      "conflicts_pairs": [
+        "l1/l2",
+        "l1/l3",
+        "l1/pro",
+        "l1/W",
+        "l2/l3",
+        "l2/pro",
+        "l2/W",
+        "l2/Z",
+        "l3/pro",
+        "l3/W",
+        "l3/Z",
+        "pro/W",
+        "W/Z"
+      ],
+      "conflicts_gravity": [
+        "l1",
+        "l2",
+        "l3",
+        "pro",
+        "Z"
+      ]
+    },
+    {
+      "stage": "B_recalculated",
+      "multiple": 5,
+      "pairs_out": 3,
+      "gravity_out": 5,
+      "conflicts_pairs": [
+        "l1/l2",
+        "l1/pro",
+        "l2/pro"
+      ],
+      "conflicts_gravity": [
+        "l1",
+        "l2",
+        "l3",
+        "pro",
+        "Z"
+      ]
+    },
+    {
+      "stage": "V22_recalculated",
+      "multiple": 1,
+      "pairs_out": 13,
+      "gravity_out": 5,
+      "conflicts_pairs": [
+        "l1/l2",
+        "l1/l3",
+        "l1/pro",
+        "l1/W",
+        "l2/l3",
+        "l2/pro",
+        "l2/W",
+        "l2/Z",
+        "l3/pro",
+        "l3/W",
+        "l3/Z",
+        "pro/W",
+        "W/Z"
+      ],
+      "conflicts_gravity": [
+        "l1",
+        "l2",
+        "l3",
+        "pro",
+        "Z"
+      ]
+    },
+    {
+      "stage": "V22_recalculated",
+      "multiple": 5,
+      "pairs_out": 3,
+      "gravity_out": 5,
+      "conflicts_pairs": [
+        "l1/l2",
+        "l1/pro",
+        "l2/pro"
+      ],
+      "conflicts_gravity": [
+        "l1",
+        "l2",
+        "l3",
+        "pro",
+        "Z"
+      ]
+    },
+    {
+      "stage": "P1",
+      "multiple": 1,
+      "pairs_out": 13,
+      "gravity_out": 5,
+      "conflicts_pairs": [
+        "l1/l2",
+        "l1/l3",
+        "l1/pro",
+        "l1/W",
+        "l2/l3",
+        "l2/pro",
+        "l2/W",
+        "l2/Z",
+        "l3/pro",
+        "l3/W",
+        "l3/Z",
+        "pro/W",
+        "W/Z"
+      ],
+      "conflicts_gravity": [
+        "l1",
+        "l2",
+        "l3",
+        "pro",
+        "Z"
+      ]
+    },
+    {
+      "stage": "P1",
+      "multiple": 5,
+      "pairs_out": 3,
+      "gravity_out": 5,
+      "conflicts_pairs": [
+        "l1/l2",
+        "l1/pro",
+        "l2/pro"
+      ],
+      "conflicts_gravity": [
+        "l1",
+        "l2",
+        "l3",
+        "pro",
+        "Z"
+      ]
+    },
+    {
+      "stage": "P2",
+      "multiple": 1,
+      "pairs_out": 13,
+      "gravity_out": 5,
+      "conflicts_pairs": [
+        "l1/l2",
+        "l1/l3",
+        "l1/pro",
+        "l1/W",
+        "l2/l3",
+        "l2/pro",
+        "l2/W",
+        "l2/Z",
+        "l3/pro",
+        "l3/W",
+        "l3/Z",
+        "pro/W",
+        "W/Z"
+      ],
+      "conflicts_gravity": [
+        "l1",
+        "l2",
+        "l3",
+        "pro",
+        "Z"
+      ]
+    },
+    {
+      "stage": "P2",
+      "multiple": 5,
+      "pairs_out": 3,
+      "gravity_out": 5,
+      "conflicts_pairs": [
+        "l1/l2",
+        "l1/pro",
+        "l2/pro"
+      ],
+      "conflicts_gravity": [
+        "l1",
+        "l2",
+        "l3",
+        "pro",
+        "Z"
+      ]
+    },
+    {
+      "stage": "P3_history_only",
+      "multiple": 1,
+      "pairs_out": 13,
+      "gravity_out": 5,
+      "conflicts_pairs": [
+        "l1/l2",
+        "l1/l3",
+        "l1/pro",
+        "l1/W",
+        "l2/l3",
+        "l2/pro",
+        "l2/W",
+        "l2/Z",
+        "l3/pro",
+        "l3/W",
+        "l3/Z",
+        "pro/W",
+        "W/Z"
+      ],
+      "conflicts_gravity": [
+        "l1",
+        "l2",
+        "l3",
+        "pro",
+        "Z"
+      ]
+    },
+    {
+      "stage": "P3_history_only",
+      "multiple": 5,
+      "pairs_out": 3,
+      "gravity_out": 5,
+      "conflicts_pairs": [
+        "l1/l2",
+        "l1/pro",
+        "l2/pro"
+      ],
+      "conflicts_gravity": [
+        "l1",
+        "l2",
+        "l3",
+        "pro",
+        "Z"
+      ]
+    },
+    {
+      "stage": "P4_history_only",
+      "multiple": 1,
+      "pairs_out": 13,
+      "gravity_out": 5,
+      "conflicts_pairs": [
+        "l1/l2",
+        "l1/l3",
+        "l1/pro",
+        "l1/W",
+        "l2/l3",
+        "l2/pro",
+        "l2/W",
+        "l2/Z",
+        "l3/pro",
+        "l3/W",
+        "l3/Z",
+        "pro/W",
+        "W/Z"
+      ],
+      "conflicts_gravity": [
+        "l1",
+        "l2",
+        "l3",
+        "pro",
+        "Z"
+      ]
+    },
+    {
+      "stage": "P4_history_only",
+      "multiple": 5,
+      "pairs_out": 3,
+      "gravity_out": 5,
+      "conflicts_pairs": [
+        "l1/l2",
+        "l1/pro",
+        "l2/pro"
+      ],
+      "conflicts_gravity": [
+        "l1",
+        "l2",
+        "l3",
+        "pro",
+        "Z"
+      ]
+    }
+  ],
+  "assigned_inside": 0
+}

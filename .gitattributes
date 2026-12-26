@@ -1,0 +1,2 @@
+# Preserve the author-supplied distribution byte-for-byte across platforms.
+TBP_Main_Manuscript/** -text

@@ -1,0 +1,11 @@
+{
+  "max_gap_over_R": "0.000027182818284590452353602874713526625",
+  "max_Planck_time_times_Omega": "1.95481679821230321953656169298693899e-22",
+  "sample_count": 91,
+  "cutoff_N": 12,
+  "first_seed_xi": "418.907658035759295493743467646560539",
+  "second_seed_xi": "592.424891376121449773070244095718886",
+  "M1_spectral": "sqrt(6)*hbar*Omega",
+  "M2_spectral": "sqrt(12)*hbar*Omega",
+  "zero_subtracted": true
+}

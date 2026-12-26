@@ -1,0 +1,95 @@
+eq|direct|description|scope
+1|3 A18 A21|Saturasi dan R|inti
+2|1 A19|Friksi positif|inti
+3|A08 A09 A11 A12 A13 A14|Jumlah langsung|inti
+4|5 B01 B02 B03 B04 B05|Aksi empat sektor|kerangka
+5|1|Nilai ambang nominal|inti
+6|B09 A22|Dimensi densitas|geometri
+7|6 B10 B11 B12 B13 B14 B15 B16|Luas kali defisit|geometri
+8|7|Dimensi engsel|geometri
+9|4 C01|Aksi vakum|sel
+10|9 C02 C03 C04|Densitas linear|sel
+11|2 71 C05 C06 C07 C08 C09 C10|Rayleigh|sel
+12|10 11|Variasi|sel
+13|10|Operator gelombang|sel
+14|11|Vektor redaman|sel
+15|12 13 14 C11 C15|Persamaan bebas|sel
+16|15 2|Substitusi|sel
+17|16 C04 C12|Neraca|sel
+17a|10 D01 D02 D03 D04 D05 D06 D07 D08 C06 C07|Aksi kontak|kontak
+17b|17a C08 C09 D14 D15|Evolusi dan kerja|kontak
+17c|17a D10 D11 D12|Daerah pembaruan|kontak
+17d|17b 17c D13 D14 D15 D16 D17 D18 D19 D20 D21 D22|Cabang kontinu campuran|seleksi
+17e|17b D10 D12 D13 D15 D18 D19|Retensi dengan premis diperlemah P1|kontak
+18|3 E01 E02 E03 E04 E05 E06|Kanvas|sektor
+19|18 2 E07|Kanvas asal|identitas
+20|3 E08 E09 E10|Kuat|sektor
+21|2 20 E11|Umpan balik|sektor
+22|1 E12|Fraksi lemah|sektor
+23|2 E13 E14|Simpul relatif|sektor
+24|23 A21|Energi simpul|sektor
+25|A21 E16|Konversi|definisi
+26|3 25 E17|Z dasar|sektor
+27|3 25 E18|Balik Z|sektor
+28|26 27|Z|sektor
+29|22 28 E19|W dasar|sektor
+30|3 2 25 E20|Koreksi W|sektor
+31|29 30|W pertama|sektor
+32|3 E01 E21 25|Skalar dasar|sektor
+33|22 32 E22|Skalar akhir|sektor
+34|1 E03 E04 F01 F02 F03|Skala dan kondensasi|sektor
+35|2 18 F05 F06 F07 F08 F09 F10|Reduksi rotasi|sektor
+36|35 F11 F13 F15 F16 F17 F18|Penalti pilihan|opsi
+37|34 35 E02 F04 F16 F19|Elektron|uji
+38|34 35 F04 F17 F19|Muon|uji
+39|34 35 F04 F18 F19|Tau|uji
+40|1|Pembagi|sektor
+41|34 35 40 F21|Verteks|sektor
+42|41 F08|Verteks e|sektor
+43|41 F09|Verteks mu|sektor
+44|41 F10|Verteks tau|sektor
+45|21 34 Q01 Q02|Langkah kuark|sektor
+46|45 Q03 Q04|u|sektor
+47|45 Q03 Q05|d|sektor
+48|45 Q03 Q06|s|sektor
+49|45 5 Q03 Q07|c|sektor
+50|45 25 Q03 Q08|b|sektor
+51|5 Q09|t dasar|sektor
+52|51 45 Q03|t|sektor
+53|5 21 Q11|Inti|sektor
+54|53 E03 F04 Q12|p dasar|sektor
+55|34 2 Q13|Kenaikan p|sektor
+56|54 55|p pertama|sektor
+57|3 25 G01|Planck|sektor
+58|57 G02|Kilogram|definisi
+59|58 G02|G dasar|sektor
+60|3 E03 E04 E05|Dilusi volume|sektor
+61|60 2 F01 G04|Dilusi G|sektor
+62|59 61 E08 E09 G03 G05|G akhir|uji
+63|3 E08 E09 G06 G09|Biasa asal|sektor
+64|63 60 G10|Biasa terproyeksi|sektor
+65|3 E08 E09 G07 G09|Torsi asal|sektor
+66|65 60 G10|Torsi terproyeksi|sektor
+67|63 65 G08|Vakum asal|sektor
+68|64 66 2 G11 G12|Penutupan|sektor
+69|1 G17|Variasi d lima|kontrol
+70|32 G17|Variasi d tujuh|kontrol
+71|A09 C13|Langkah kedua umum|sektor
+72|35 34 71 Q14 Q16|Balik elektron|kontrol
+73|31 71 Q14 Q15|Balik W dan hasil|sektor
+74|56 71 Q14 Q15|Balik proton dan hasil|uji
+75|2 71 O03|Langkah kanvas hipotetis|kontrol
+76|18 F07|Selisih lokal|kontrol
+77|18 O04 O05|Hukum pengamat|kontrol
+78|O06|Galaksi|kontrol
+79|O07|Matahari|kontrol
+80|O07|Bumi|kontrol
+81|78 79 80|Potensial|kontrol
+82|77 O09|Turunan Rydberg|kontrol
+83|18 O11|Limit asimtotik|sektor
+84|R01 R03 R04|Arus campuran|neraca
+85|4 B03 R01 R07 R08 R09|Cabang proyeksi|opsi
+85a|17a 17b J01|Gaya situs|kontak
+85b|85a D16 D17 D18 D19 J02|Persiapan diagonal|kontak
+85c|85b J03|Segmen awal|kontak
+85d|85a 17b D18 J03 J07|Kerja|kontak

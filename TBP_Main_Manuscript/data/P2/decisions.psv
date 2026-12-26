@@ -1,0 +1,32 @@
+id|premis_atau_objek|dependensi|asal|putusan|alasan_dan_batas|bagian|hasil
+S1|Dua blok 36 dan bulk 16, bobot setara|A08 A09 A12 A13 A14|P1|dipertahankan|Menghasilkan mu pada arsitektur yang dipilih. Independensi blok tetap premis.|03|forward111.csv
+S2|Respons saturasi dan friksi|S1 A18 A19 A20|P1|digabungkan|Satu mu cukup sebagai argumen. Kuadrat saturasi dan hukum friksi masih kaidah respons.|03|scale.json
+S3|Energi acuan E positif|A21 A22|P1|dipisahkan|Nilai 1 GeV hanya untuk reproduksi. Perubahan skala mempertahankan seluruh rasio.|03|scale.json
+S4|Normalisasi engsel lewat G|B14 B15 B16|P1|dipisahkan|Hanya pada limit Einstein homogen. Produk bG tunggal tidak memberi energi absolut.|03 04|scale.json
+S5|Planck dasar dan kompensasi gravitasi|S1 S2 S3 G01 G02 G03 G04 G05|P1|digabungkan|D_G meringkas produk e^-88 dan C_G untuk semua tes rasio. Hubungan fisiknya masih hipotesis.|04 B|relational.csv
+S6|Impedansi total, waktu koherensi dan kekakuan|C01 C02 C06 C07 C08 C09 D02|P1|disederhanakan|Gamma tetap pada pencocokan. Dua kombinasi frekuensi Omega dan gamma memadai untuk gerak sel.|03 05|scale.json
+S7|Aliran QCD dengan nf tetap dan alpha sektor|E10 E17 E18|kontrol|dipisahkan|Bahkan setelah memakai aliran standar, skala relatif terhadap E saja yang diperoleh.|04|scale.json
+K1|Insidensi lokal seragam, produk, kisi dan inersia satuan|D01 D02 D03 D04 D05 D06 D07 D08|P1|dipertahankan|M serta kedua Laplacian P1 digunakan. Bobot bulk mengikuti persamaan kesesuaian bila diambil sebagai premis.|06|factor.json
+K2|Faktorisasi orde pertama|K1|turunan|disederhanakan|U diperoleh secara polar. F menyimpan regangan. Tanda frekuensi tidak menambah partikel atau koordinat fisik.|06|factor.json
+K3|Penggerak diagonal dan respons linear setelah pelepasan penuh|K1 D16 D17 D18 D19|uji P2|dipisahkan|Bobot energi statik dan residu resolven berbeda. Hanya dua kutub pada simetri P1.|07|spectrum.json
+K4|Sisi satu indeks tak seragam, simetri, graf terhubung dan K_g M = M K_b|K1|uji pelemahan|dipisahkan|Mengganti D04 D05 hanya pada uji. Persamaan kesesuaian memaksa jumlah dua Laplacian. Tidak memilih bobot fisik.|08|spectrum.json
+K5|Jejak lengkap empat jangkar|K3 K4|uji P2|dipisahkan|Garis terlihat jika bobot jejak positif. Hukum tiga garis hanya berlaku untuk pembacaan ini.|09|poles.csv
+K6|Sumber dan pembacaan seragam sefase|K3 K4|kontrol|dipisahkan|Konstruksi menghasilkan tiga garis frekuensi dengan dua rasio bebas. Tidak diterapkan sebagai generator fisik.|10|poles.csv
+K7|Spinor linear dari variabel dengan rotasi 2pi trivial|A05 A15 K2|uji P2|dieliminasi|Intertwiner linear harus nol untuk dua aksi rotasi yang berbeda tanda.|10|bukti pada naskah
+K8|Kuantisasi kanonik pada osilator terlepas|K2|uji P2|dipisahkan|Kuantisasi memberi tangga dua frekuensi dan degenerasi. Kopling ke ruang fisik dan representasi fermion belum ada.|10 10b|levels.csv
+K9|Potensi awal identik dengan eksitasi tepat dari dasar yang sama|K8 F01 F02 F03 F04 F05|uji P2|dipisahkan|Mempersempit xi ke himpunan diskret jika diterima. Pilihan tingkat masih bebas.|10b|ladder.json
+K10|Celah minimum, ambang dan jam Planck|S2 S3 K9 S5|turunan bersyarat|dipisahkan|Rasio celah memakai S2 S3 K9. S5 hanya diperlukan untuk waktu Planck. Uji interval berhingga jika batas bawah positif.|10c|bridge.csv
+L1|Data awal kontras diam dan graf diam|K1 D16 D17 D18 D19|P1|disederhanakan|Gunakan semua bobot energi yang diizinkan, termasuk kombinasi di luar persiapan statik.|11|coverage.csv
+L2|Kontak monoton kontinu kanan dan stabil terhadap hapus-total|D10 D11 D12 D13 D15 D21 D22 D23|P1|disederhanakan|Tidak perlu b=a^2 atau kestabilan terhadap tiap penghapusan parsial untuk batas kehilangan.|11|parent/exact.json
+L3|Netral lokal sebagai ukuran kerja|L1 L2 D14|cabang P1|dipertahankan|Mengunci awal aktif hingga 9/20. Kontrol penghapusan dini membatalkan jaminan jika syarat ditiadakan.|11 15|controls.json
+L4|Redaman konstan berhingga sama untuk persiapan yang dibandingkan|S6 L3|uji P2|dipisahkan|Faktor kernel bersama membuat batas rasio mungkin. g tak sama di luar pernyataan.|12 13|bernstein.csv
+L5|Hukum pelepasan tunggal untuk semua keadaan|L2 L3|uji kebutuhan|dieliminasi|Solusi sektor murni dipaksa oleh tanda. Batas campuran tidak memerlukan satu mekanisme.|14|one_sector.csv
+J1|Gaya awal satu sektor tidak nol, penguatan tetap|S6 L1 L2 L3|uji P2|dipisahkan|Koordinat jam dari turunan atau integral. Jendela harus tetap aktif. Campuran belum termasuk.|05 05b|clock.csv
+J2|Bacaan graf dan bulk ternormalisasi|J1|uji P2|dipisahkan|Empat momen dan dua titik akhir cukup. Perlu normalisasi relatif dan sektor diketahui.|05b|clock.csv
+M1|Semua kutub jejak positif tepat tiga lepton dengan pemetaan linear bersama|K5 D24|uji P2|dieliminasi|Kedua uji hierarki kuadrat gagal. Peta sefase dan banyak kuanta tidak tercakup.|16|mass_diagnostics.json
+M2|Pengurangan rotasional identik dengan kehilangan netral|L4 F06 F07 F08 F09 F10|uji P2|dieliminasi|Rasio melebihi 16/3 saat semua kehilangan positif. Melanggar batas seragam.|16|loss_bound.json
+M3|Pusat lipatan, aktivasi dan cadangan|F11 F12 F13 F14 F15 F16 F17 F18 F19|P1|dipisahkan|Penerapan sebagai energi membutuhkan transfer dari luar bulk untuk C lebih besar dari satu.|16|bukti pada naskah
+M4|Massa melalui kehilangan bebas dengan acuan proton|L4 M3 F01 F02 F03 F04 F05 Q11 Q12 Q13 Q14 Q15 Q17|uji P2|dieliminasi|Kombinasi dengan batas bawah proton gagal bahkan dengan pi diganti batas atas rasional.|17|mass_loss_tests.csv
+M5|Massa melalui kehilangan bebas dengan acuan boson Z|L4 M3 F01 F02 F03 F04 F05 E17 E18|uji P2|dieliminasi|Gabungan dengan Z gagal. Hasil tidak menetapkan letak kesalahan secara tunggal.|17|mass_loss_tests.csv
+M6|Massa melalui kehilangan bebas dengan acuan G|L4 M3 F01 F02 F03 F04 F05 S5|uji P2|dieliminasi|Gabungan dengan D_G gagal. G tidak dibalik untuk menetapkan skala.|17|mass_loss_tests.csv
+M7|Kopling gravitasi tak berdimensi seluruh massa historis|S5 E16 Q17|kontrol|dipisahkan|Periksa tiap gabungan pada masukan yang sepadan. Sebagian berada di luar kotak. Tidak ada uji gabungan independen.|B|gravity_tests.csv

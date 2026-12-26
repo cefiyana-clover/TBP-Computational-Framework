@@ -1,0 +1,804 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=22mm,top=23mm,bottom=22mm,headheight=22pt,headsep=8mm,footskip=11mm]{geometry}
+\usepackage{fontspec,amsmath,mathtools,unicode-math}
+\IfFontExistsTF{P052}{\setmainfont{P052}[BoldFont=P052-Bold.otf,ItalicFont=P052-Italic.otf,BoldItalicFont=P052-BoldItalic.otf]}{\setmainfont{Latin Modern Roman}}
+\IfFontExistsTF{Lato}{\setsansfont{Lato}}{\setsansfont{Latin Modern Sans}}
+\setmonofont{Latin Modern Mono}
+\setmathfont{Latin Modern Math}
+\usepackage[table]{xcolor}
+\usepackage{booktabs,array,longtable,tabularx,ragged2e,fancyhdr,tikz,hyperref}
+\usetikzlibrary{arrows.meta}
+\definecolor{ink}{HTML}{142E43}
+\definecolor{lake}{HTML}{006D6C}
+\definecolor{sand}{HTML}{A44723}
+\definecolor{faint}{HTML}{EAF4F2}
+\definecolor{slate}{HTML}{466073}
+\definecolor{rulec}{HTML}{C7D9DF}
+\definecolor{light}{HTML}{F2F6F8}
+\hypersetup{pdftitle={TBP P2 | Skala energi dan pembentukan spektrum},pdfauthor={Cabang penelitian TBP untuk Cefiyana},colorlinks=true,urlcolor=lake,linkcolor=lake}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\bfseries\color{lake}TBP\quad /\quad FONDASI}
+\fancyhead[R]{\footnotesize\sffamily\color{slate}THE CONNECTING THREAD THEORY\enspace ·\enspace P1 / P2}
+\fancyfoot[L]{\footnotesize\sffamily\color{slate}Draf penelitian untuk Cefiyana\quad ·\quad 25 Desember 2026}
+\fancyfoot[R]{\sffamily\bfseries\color{lake}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulec}\leaders\hrule height .5pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.2}
+\setlength{\LTleft}{0pt}\setlength{\LTright}{0pt}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcommand{\sheet}[3]{\clearpage\pdfbookmark[1]{#3}{p#1}\noindent{\sffamily\bfseries\small\color{lake}#1\quad / \quad #2}\par\vspace{1mm}{\fontsize{21}{24}\selectfont\sffamily\bfseries\color{ink}#3\par}\vspace{2mm}}
+\newcommand{\hd}[1]{\par\vspace{2mm}{\sffamily\bfseries\large\color{lake}#1}\par\nobreak}
+\newcommand{\note}[1]{\par\smallskip{\setlength{\fboxsep}{9pt}\colorbox{faint}{\parbox{\dimexpr\linewidth-18pt\relax}{\sffamily\color{ink}#1}}}\par\smallskip}
+\newcommand{\fine}[1]{{\sffamily\small\color{slate}#1\par}}
+\newcommand{\emphx}[1]{{\bfseries\color{sand}#1}}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\sinc}{\operatorname{sinc}}
+\newcommand{\GeV}{\,\mathrm{GeV}}
+\newcommand{\MeV}{\,\mathrm{MeV}}
+\newcommand{\eV}{\,\mathrm{eV}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\Ji}{\mathcal I}
+\newcommand{\K}{K_{\rm g}}\newcommand{\Kb}{K_{\rm b}}
+\newcommand{\EB}{E_{\rm b}}\newcommand{\Ezero}{E_{\rm in}}
+\newcommand{\bb}{\mathbf 1}
+\newcommand{\kernelf}{G_{\nu,g}}
+\newcommand{\key}[1]{\textsf{\textbf{\color{lake}#1}}}
+\newcommand{\src}[1]{\textsf{\small\color{slate}[#1]}}
+\newcommand{\thh}[1]{\textcolor{white}{\textbf{#1}}}
+\newcommand{\tidy}{\sffamily\fontsize{9.2}{11.6}\selectfont}
+\newcommand{\tinytable}{\sffamily\fontsize{8.45}{10.4}\selectfont}
+\newcommand{\nosplit}{\setlength{\parskip}{4.3pt}\setlength{\abovedisplayskip}{5.4pt}\setlength{\belowdisplayskip}{5.4pt}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\Ps}{\mathsf P}
+\newcommand{\Qs}{\mathsf Q}
+\newcommand{\inv}{A_*}
+\newcommand{\Source}{\mathcal J}
+\newcommand{\Dtime}{\partial_\tau}
+\raggedbottom
+\newcommand{\om}{\Omega_0}
+\newcommand{\Hg}{\mathsf{H}}
+\newcommand{\PP}{P}
+\newcommand{\DG}{D_G}
+\newcommand{\Gp}{\mathcal G}
+\newcommand{\red}[1]{\textcolor{sand}{\textbf{#1}}}
+\newcommand{\beginT}{\par\begingroup\tidy\renewcommand{\arraystretch}{1.38}\smallskip}
+\newcommand{\finishT}{\par\endgroup\smallskip}
+\newcommand{\pos}{\mathcal{P}}
+\newcommand{\Hf}{H_{\!f}}
+\newcommand{\Id}{\mathrm I}
+\newcommand{\At}{A_{\rm t}}
+\newcommand{\Cc}{\mathcal C}
+\newcommand{\sqa}{\sqrt{6}}
+\newcommand{\sqb}{\sqrt{12}}
+\newcommand{\vvc}{\operatorname{vec}}
+\newcommand{\wf}{\mathcal W}
+\newcommand{\er}{\varepsilon}
+\newcommand{\sg}{\sigma}
+\newcommand{\alphag}{\alpha_{\mathrm G}}
+\newcommand{\cn}{\mathsf C}
+\newcommand{\ddt}{\mathrm{d}t}
+\begin{document}
+\color{ink}
+\RaggedRight\emergencystretch=3em
+\thispagestyle{empty}
+\pdfbookmark[0]{TBP P2}{cover}
+{\sffamily\bfseries\small\color{lake}THE CONNECTING THREAD THEORY\hfill CABANG PENELITIAN \ \ / \ \ P2}
+\par\vspace{4mm}{\color{lake}\rule{\linewidth}{1.4pt}}\par
+\vspace{8mm}
+{\sffamily\fontsize{31}{35}\selectfont\bfseries Skala energi dan\par\vspace{-1mm}pembentukan spektrum\par}
+\vspace{4mm}
+{\sffamily\fontsize{16}{19}\selectfont\color{slate}Pemurnian fundamental dari P1 ke P2\par}
+\vspace{7mm}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\small]
+\fill[light,rounded corners=5pt] (0,0) rectangle (15,6.5);
+\node[anchor=west,text=slate,font=\sffamily\bfseries\small] at (.65,5.85) {RESPONS EMPAT JANGKAR \quad /\quad SESUDAH PELEPASAN};
+\draw[slate,->] (1,1.15)--(14.25,1.15);
+\foreach \x/\y/\mass/\mult in {6.35/3.35/6/6,11.70/4.45/12/9}{
+ \draw[lake,line width=2.2pt] (\x,1.15)--(\x,\y);
+ \fill[lake] (\x,\y) circle (3pt);
+ \node[text=lake,above,font=\sffamily\bfseries] at (\x,\y+.13) {Multiplikitas \mult};
+ \node[below] at (\x,1.06) {$\mass$};}
+\draw[sand,dashed] (8.49,1.15)--(8.49,3.85);
+\node[rotate=90,anchor=west,text=sand,font=\sffamily\footnotesize] at (8.2,1.4){Nol lokal};
+\node[text=sand,below] at (8.49,1.06){$42/5$};
+\node[below] at (1,1.06){$0$};\node[below] at (13.84,1.06){$z$};
+\node[align=left,anchor=west,text=ink] at (1,3.5){$z=(\omega/\Omega_0)^2$\\[3pt]$\omega_2/\omega_1=\sqrt{2}$};
+\end{tikzpicture}
+\end{center}
+\fine{Tinggi garis menunjukkan bobot spektral relatif ketika respons empat jangkar dijumlahkan. Garis putus-putus menandai nol pada respons satu jangkar yang menggerakkan dan membaca situs yang sama.}
+\vspace{6mm}
+\note{\textbf{Hasil utama.} Respons awal sel mendefinisikan skala osilasi relatif terhadap jam pengukuran. Operator energi menentukan spektrum relatif. Dalam kelas pelepasan netral, rasio fraksi energi yang hilang dari bulk selalu kurang dari lima pada redaman yang sama. Batas ini memberi uji pembentukan massa tanpa menentukan skala dari eksperimen.}
+\vfill
+{\sffamily\color{slate}Teori sumber dan peneliti utama\quad\textbf{Cefiyana}\hfill 25 Desember 2026\par
+Draf ilmiah untuk ditelaah \quad · \quad Analisis pendamping dengan bantuan AI\par}
+\linespread{1.21}\selectfont
+\sheet{01}{HASIL DAN BATAS}{Apa yang diselesaikan P2?}
+\textbf{Pertanyaan.} Apakah energi acuan TBP bisa berasal dari dinamika yang telah tersedia? Apakah persamaan gerak yang sama menghasilkan tingkatan energi yang layak diidentifikasi sebagai spektrum partikel?
+\hd{Hasil yang dapat diperiksa}
+\key{Skala.} Ada tiga derajat kebebasan dalam sembilan besaran penghubung antara resep energi, gravitasi dan waktu sel. Pada redaman tak nol, turunan gaya awal menentukan frekuensi dasar sel dan laju redaman dalam satuan jam yang dipakai. Belum ada persamaan yang menentukan rasio $E/(\hbar\om)$ dari struktur semula.
+ 
+\key{Spektrum.} P2 membangun persamaan orde pertama yang normanya tepat dua kali energi bulk tereduksi. Dua celah positif pada sel P1 berada di $\sqa\,\om$ dan $\sqb\,\om$. Jika bobot sisi dibebaskan sambil mempertahankan lokalitas dan pemetaan insidensi, tiga garis positif pada respons lengkap harus memenuhi $\omega_3^2=\omega_1^2+\omega_2^2$. Satu pembacaan koheren bisa memberi hasil lain.
+ 
+\key{Skala dan celah.} Jika potensi awal tiap generasi adalah eksitasi eksak osilator bebas yang sama, celah terendah dibagi ambang geometris tidak melebihi $\ee/10^5$. Syarat ini dapat diuji tanpa menentukan $E$ dalam GeV.
+ 
+\key{Energi.} Untuk dua persiapan yang sah, jika $D$ menyatakan fraksi energi awal yang keluar dari bulk, maka $1/5<D_i/D_j<5$ pada $g$ sama. Bukti berlaku juga untuk lintasan kontak yang melompat. Ia tidak bergantung pada angka massa atau pembagian energi awal.
+ 
+\key{Uji massa.} Penerapan langsung fraksi tersebut dalam rumus lipatan historis memberi ketaksamaan yang bertentangan dengan tiga pembanding terpisah. Faktor lipatan dan energi persiapan tetap merupakan bagian dari hipotesis yang diuji. Hasil ini tidak mengidentifikasi satu faktor tertentu sebagai penyebab tunggal.
+\beginT
+\begin{tabularx}{\linewidth}{@{}L{27mm}Y@{}}\toprule
+02--05b & Skala absolut, kendala gravitasi, jam internal dan transmutasi dimensi.\\
+06--10c & Operator energi, empat jangkar, klasifikasi graf dan kasus tandingan.\\
+11--15 & Dinamika P1, batas kehilangan universal, solusi murni dan kontrol.\\
+16--19 & Dua uji massa, putusan ilmiah, prediksi dan kondisi penghentian.\\
+A--D & Register, sertifikat, perbandingan, sumber dan reproduksi.\\\bottomrule
+\end{tabularx}\finishT
+\vfill
+\note{\textbf{Status.} Hasil di bawah merupakan derivasi dari premis eksplisit dan uji retrospektif. P2 belum menurunkan energi absolut dalam GeV atau massa lepton sebagai keadaan fisik dari aksi lengkap.}
+\sheet{02}{PETA FONDASI}{Besaran yang sering tertukar}
+P1 membedakan hitungan, hukum respons dan identifikasi dengan alat ukur. P2 membedakan energi satu persiapan, celah osilasi, dan massa diam suatu eksitasi. Sepanjang naskah $E$ menyatakan acuan $\Lambda_{\rm EW}$ milik TBP. Besaran $m_i$ menyatakan energi diam $m_i^{\rm SI}c^2$ dalam satuan seragam.
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Latex,font=\sffamily\small,
+ b/.style={draw=lake!55,fill=faint,rounded corners=2pt,text width=6.37cm,minimum height=1.26cm,align=center,inner sep=5pt},
+ p/.style={b,fill=light,draw=slate!50},arr/.style={->,semithick,slate}]
+\node[b] (g) at (-3.96,0) {\textbf{Geometri dan respons}\\$d=6,\ p=4,\ \mu=88$};
+\node[p] (m) at (3.96,0) {\textbf{Insidensi dan osilasi}\\$M,\ K_{\rm g},\ K_{\rm b}$};
+\node[b] (s) at (-3.96,-2.06) {\textbf{Aturan sektor}\\$\lambda,\ h,\ D_G,\ z_Z,\ H_{\!f},\ C_n$};
+\node[p] (t) at (3.96,-2.06) {\textbf{Waktu dan kekakuan}\\$\Omega_0=\sqrt{\kappa}/T_c,\quad g=\gamma/\Omega_0$};
+\node[b] (e) at (-3.96,-4.12) {\textbf{Besaran dalam satuan energi}\\$R=\lambda E,\quad M_Z=z_Z E$};
+\node[p] (f) at (3.96,-4.12) {\textbf{Spektrum dan energi tersisa}\\$\omega_j=\Omega_0\sqrt{\nu_j},\quad \eta=1-D$};
+\node[b,fill=ink,text=white,draw=ink,text width=11.1cm] (q) at (0,-6.48) {\textbf{Dua hipotesis pengamatan diuji sendiri-sendiri}\\Massa dari kutub respons \quad / \quad massa dari energi tersisa};
+\foreach \u/\v in {g/s,m/t,s/e,t/f}{\draw[arr](\u)--(\v);}
+\draw[arr,dashed,sand](e.south)--(q.north);
+\draw[arr,dashed,sand](f.south)--(q.north);
+\end{tikzpicture}
+\end{center}
+\fine{Panah putus-putus memerlukan premis fisik tambahan. Kedua jalur memakai geometri yang sama. Sebuah simbol yang muncul di kedua jalur tidak otomatis menyamakan besaran fisiknya.}
+\hd{Batas konseptual}
+Pada kelas persiapan P1, perkalian semua amplitudo awal dengan $b>0$ mengalikan energi dengan $b^2$. Untuk riwayat kontak sama, tanda stabilitas dan kenetralan tidak berubah. Frekuensi sistem linear tetap. Maka energi tersisa dapat berubah kontinu meskipun semua kutub tetap. Diperlukan hukum persiapan untuk memakai energi itu sebagai massa.
+ 
+Perbandingan numerik mempertahankan $A_*=137.036$ untuk perhitungan maju historis. Nilai lokal hanya muncul di kontrol yang dinyatakan. Tidak ada pemilihan koefisien menggunakan selisih terhadap pengamatan.
+\sheet{03}{ASAL SKALA I}{Berapa banyak skala yang bebas?}
+\begingroup\nosplit
+Dari V2.2 persamaan 1--3, hitung $\mu=2d^2+p^2$, $r=\mu/d$, $\lambda=r^2=1936/9$, $h=1/(d^2r)=1/528$. Definisikan $\Gamma=h-h^2/36$. Pada sektor gravitasinya tetapkan
+\[
+ f=17/18,\qquad V_G=36/1000+(1+h)/100,\qquad
+ C_G=(1+V_G)/f,\qquad \DG=C_G\ee^{-88}.
+\]
+Pilih $\hbar=c=1$ untuk analisis pangkat. $P$ adalah energi Planck dasar versi TBP, $b$ bobot engsel efektif seragam jika limit Einstein berlaku, $G$ konstanta gravitasi akhir, $T_c$ waktu koherensi dan $\gamma$ laju redaman. Tuliskan keenam persamaan penghubung
+\[
+ \frac{R}{E}=\lambda,\quad \frac{P}{E}=\ee^{44},\quad GP^2=C_G,\quad
+ bG=\frac1{8\pi},\quad \frac{\om T_c}{\sqrt{\kappa}}=1,\quad
+ \gamma T_c=\Gamma.
+\]
+\hd{Penyelesaian seluruh keluarga positif}
+Untuk $E,T_c,\kappa>0$ bebas, empat persamaan pertama menentukan $R,P,G,b$ dan dua persamaan terakhir menentukan $\om,\gamma$. Substitusi memberi invers. Di koordinat logaritmik setiap besaran dengan unit tetap, rank adalah enam. Tiga arah perubahan berikut mempertahankan keenam persamaan untuk sembarang $a>0$.
+\beginT
+\begin{tabularx}{\linewidth}{@{}L{30mm}Y@{}}\toprule
+Sektor energi & $E,R,P\mapsto a(E,R,P)$, $b\mapsto a^2b$, $G\mapsto G/a^2$.\\
+Jam sel & $T_c\mapsto aT_c$, $(\om,\gamma)\mapsto(\om,\gamma)/a$.\\
+Kekakuan & $\kappa\mapsto a^2\kappa$, $\om\mapsto a\om$.\\\bottomrule\end{tabularx}\finishT
+Ini kebebasan keluarga persamaan, bukan tiga simetri dari alam yang sudah dibuktikan. Variasi amplitudo awal di bagian 02 berada di luar sembilan besaran ini. Pada perubahan satuan energi secara keseluruhan, arah pertama dikurangi arah kedua menghasilkan penskalaan biasa.
+\hd{Uji dimensi independen}
+Dalam SI, suatu kombinasi $\hbar^u c^v$ berdimensi energi memerlukan $u=1$ dari massa dan $2u+v=2$ dari panjang. Ini memberi $v=0$, tetapi $-u-v=-1$ berbeda dari pangkat waktu $-2$ yang dibutuhkan. Menambah bilangan tanpa dimensi tidak mengubah kontradiksi tersebut.
+\hd{Bila hubungan tambahan ditemukan}
+Andaikan terdapat derivasi rasio $\xi=E/(\hbar\om)$ dan nilai $\kappa$. Dua persamaan itu menaikkan rank ke delapan. Satu arah absolut tetap bebas tanpa standar berdimensi. Pada sel P1 yang lebih umum, $g=0$ diizinkan secara matematis. Cabang $\gamma T_c=\Gamma>0$ dengan $T_c$ berhingga mengharuskan $g>0$.
+\note{Kapasitas dan saturasi tetap menghasilkan $R/E=1936/9$. Dengan $E=1\GeV$ historis, $R=215.111111\ldots\GeV$. Bentuk kejadian, laju, dan bukti eksperimen tetap urusan studi terpisah. Tidak ada perubahan pada B41.}
+\endgroup
+\sheet{04}{ASAL SKALA II}{Gravitasi dan transmutasi dimensi}
+\begingroup\nosplit
+\hd{Energi relatif terhadap skala Planck}
+Kembalikan satuan SI. $E_P=\sqrt{\hbar c^5/G}$ ialah energi Planck dari $G$ akhir. Dari bagian 03 diperoleh
+\[
+ \boxed{\frac{E}{E_P}=\sqrt{\DG}=8.1888772683\,10^{-20}},\qquad
+ \frac{R}{E_P}=\lambda\sqrt{\DG}=1.7615184879\,10^{-17}.
+\]
+Ini konsekuensi cabang kompensasi yang sudah ada. Ia membedakan $P$ dari $E_P=P/\sqrt{C_G}$. Untuk $m_i=q_iE$ berlaku $\alphag(i)=Gm_i^2/(\hbar c^5)=\DG q_i^2$. Satuan menghilang karena $[Gm_i^2]=[\hbar c^5]$ bila $m_i$ energi.
+ 
+Pada limit Einstein, dalam satuan alami $E/\sqrt b=\sqrt{8\pi\DG}$. Variasi engsel dari P1 memberi $b=v\Xi$ dengan $[v]=E^{-4}$ dan $[\Xi]=E^6$. Jika seluruh panjang digandakan dengan faktor $a$, $v$ berubah sebagai $a^4$ dan kerapatan yang hanya dibentuk oleh skala panjang itu sebagai $a^{-6}$. Produk berskala $a^{-2}$. Penghitungan luas dan defisit saja tetap menyisakan satu normalisasi. Memasukkan $G$ hasil eksperimen sebagai penentu $E$ akan memakai satu masukan berdimensi. Langkah tersebut tidak dilakukan.
+\hd{Apa yang diberikan oleh jalur QCD?}
+Ambil hanya sebagai kontrol eksternal persamaan aliran QCD dari PDG \src{Q}. Pakai lima flavor tetap dan $a_s(M_Z)=17/144$ dari aturan kuat TBP. Dalam konvensi $\dd a_s/\dd\ln Q^2=-b_0 a_s^2-b_1a_s^3$,
+\[
+ b_0=\frac{23}{12\pi},\quad b_1=\frac{58}{24\pi^2},\quad z_Z=88+\pi+4/88 .
+\]
+Memisahkan variabel dan mengintegralkan dengan konstanta logaritmik dalam konvensi di bawah memberi
+\[
+ \ln\frac{Q^2}{\Lambda_5^2}=\frac1{b_0a_s}
+ +\frac{b_1}{b_0^2}\ln\frac{b_0a_s}{1+b_1a_s/b_0},\qquad
+ \frac{\Lambda_5}{E}=z_Z\exp\!\left[-\frac1{2b_0a_s}\right]
+ \left(\frac{b_0a_s}{1+b_1a_s/b_0}\right)^{-b_1/(2b_0^2)} .
+\]
+Turunan ruas kanan persamaan logaritmik terhadap $a_s$ adalah $-1/[a_s^2(b_0+b_1a_s)]$. Pada $Q=M_Z$, hasil satu loop ($b_1=0$) ialah $0.0881141$ dan dua loop $0.2125483$. Keduanya rasio terhadap $E$. Ini definisi parameter aliran terpotong, tanpa pencocokan ambang flavor atau klaim massa hadron. TBP belum menurunkan fungsi beta. Menetapkan $E$ dari $M_Z=z_ZE$ dan hasil aliran yang sama akan bersifat melingkar.
+\endgroup
+\sheet{05}{ASAL SKALA III}{Jam internal dari dinamika awal}
+\begingroup\nosplit
+Dalam waktu fisik $t$, tulis $\tau=\om t$ dan $g=\gamma/\om$. Persamaan P1 pada sektor $j$ menggunakan $(\nu,k)=(6,12)$ atau $(12,16)$. Selama kontak tetap, amplitudo dalam waktu tereduksi memenuhi
+\[
+ X''+gX'+\nu X=h_j,\qquad h_j''+\nu h_j=kX,
+ \quad X(0)=X'(0)=h_j'(0)=0,\quad h_j(0)=1 .
+\]
+Syarat kenetralan lokal menjamin interval ini di awal, sebagaimana diterangkan di bagian 11. Untuk satu komponen gaya sektor yang terisi, $F(t)=F_0h_j(\om t)$ dengan $F_0\ne0$. Ambil $F_i=F^{(i)}(0)$. Diferensiasi berulang memberi
+\[
+ F_2=-\nu\om^2 F_0,\quad F_4=(\nu^2+k)\om^4F_0,\quad
+ F_5=-\gamma k\om^4F_0,\quad F_1=F_3=0 .
+\]
+Eliminasi amplitudo dan faktor pengukuran konstan menghasilkan
+\[
+ \boxed{\om^2=-\frac{F_2}{\nu F_0}},\qquad
+ \boxed{\gamma=-\frac{F_5F_0}{F_4F_0-F_2^2}} .
+\]
+Penyebut kedua adalah $k\om^4F_0^2>0$. Jadi dua kombinasi fisis dapat diidentifikasi dari jam yang dibaca secara independen. Dengan pencocokan V2.2 dan $\gamma>0$, $T_c=\Gamma/\gamma$ dan $\kappa=(\om T_c)^2$. Tidak perlu memakai massa atau frekuensi sasaran untuk merumuskan hubungan tersebut.
+\hd{Memprediksi frekuensi setelah kontak berakhir}
+Sektor pertama dan kedua harus memberi $\om$ dan $\gamma$ sama. Rasio $F_4F_0/F_2^2$ masing-masing $4/3$ dan $10/9$. Sesudah pelepasan, bila sektor yang diukur tetap terisi, frekuensi sudut bebas memenuhi
+\[
+ \omega_j^2=-F_{2,j}/F_{0,j},\qquad \omega_2^2=2\omega_1^2 .
+\]
+Kurva awal dengan demikian meramalkan frekuensi pada jendela lain. Untuk pengukuran riil, pisahkan sektor dan latar secara independen. Turunan kelima peka terhadap derau. Alternatifnya, pada interval tetap uji
+\[
+ [(\partial_t^2+\gamma\partial_t+\nu\om^2)(\partial_t^2+\nu\om^2)-k\om^4]F=0
+\]
+dalam bentuk integral melalui integrasi parsial dengan fungsi uji berdukungan di dalam interval. P2 tidak menggunakan rekaman alam untuk menentukan satu pun koefisien. Definisi jam ini menyelesaikan relasi pengukuran. Asal nilai jam absolut masih terbuka.
+\endgroup
+\sheet{05b}{ASAL SKALA IV}{Dua cara membaca jam tanpa turunan data}
+\begingroup\nosplit
+Pilih jendela waktu fisik $[0,\Delta]$ dalam kontak tetap. Pakai $x=t/\Delta$, $U=(\om\Delta)^2$ dan $a=\gamma\Delta$. Di halaman ini $h(x),X(x)$ adalah amplitudo ternormalisasi pada waktu fisik $\Delta x$. Persamaan menjadi
+\[
+ h_{xx}=U(kX-\nu h),\qquad X_{xx}+aX_x=U(h-\nu X).
+\]
+\hd{Dua kanal dengan skala relatif diketahui}
+Tulis $I_f=\int_0^1(1-x)f(x)\,\dd x$. Integrasi parsial memberi $I_{f''}=f(1)-f(0)-f'(0)$ dan $I_{X'}=\int_0^1 X\,\dd x$. Maka
+\[
+ \boxed{U=\frac{1-h(1)}{\nu I_h-k I_X}},\qquad
+ \boxed{a=\frac{U(I_h-\nu I_X)-X(1)}{\int_0^1 X\,\dd x}} .
+\]
+Dua penyebut positif karena $h$ turun dan $X>0$ hingga pelepasan awal. Empat momen dan dua nilai ujung mencukupi. Ini menghasilkan $\om=\sqrt U/\Delta,\ \gamma=a/\Delta$ setelah mengenali sektor secara independen. Kesalahan tunggal $\epsilon$ pada $X(1)$ dengan momen tetap menggeser $a$ sebesar $-\epsilon/\int X$.
+\hd{Satu kanal dan identifikasi sektor}
+Bila hanya $f(x)=F(\Delta x)$ tersedia, pakai $\phi_i=x^{4+i}(1-x)^4$ untuk $i=0,\dots,3$. Bentuk $M_{ij}=(-1)^j\int_0^1\phi_i^{(j)}f\,\dd x$ untuk $j=0,\dots,4$ dari dua belas momen pangkat. Semua suku tepi lenyap. Persamaan bagian 05 memberi
+\[
+ M_{:0:3}\,c=-M_{:4},\qquad
+ c=\big((1-k/\nu^2)v^2,av,2v,a\big)^\top,\qquad v=\nu U ,
+\]
+dengan $M_{:0:3}$ memuat empat kolom pertama. Uji $c_1=c_3 c_2/2$ dan $1-4c_0/c_2^2\in\{1/3,1/9\}$. Nilai terakhir membedakan kedua sektor.
+ 
+Untuk membuktikan rank, kembangkan $f^{(j)}(x)=\sum_{\ell\ge0}\Delta^{j+\ell}F_{j+\ell}x^\ell/\ell!$. Pada determinan, empat pangkat $\ell$ harus berbeda. Suku pertama memilih $0,1,2,3$ dan menghasilkan
+\[
+ \det M_{:0:3}=\frac{\det B}{12}\Delta^{12}
+ F_0^4\om^{12} k^2(\nu^2-k)+O(\Delta^{13}),\quad
+ B_{ij}=\int_0^1 x^{i+j+4}(1-x)^4\,\dd x .
+\]
+$B$ Gram positif definit. Faktor terakhir berasal dari $\det(F_{i+j})_{i,j=0}^3$ menggunakan $F_6/F_0=\gamma^2 k\om^4-(3\nu k+\nu^3)\om^6$. Jadi rank penuh terjamin untuk jendela cukup kecil. Ini tidak menjamin kestabilan numerik. Pada 18 kasus sintetis, bilangan kondisi dalam norma tak hingga mencapai sekitar $1.22\,10^{16}$. Gangguan $10^{-12}$ pada momen ke-11 menggeser $a$ sampai 1.46. Resolusi mesti diuji sebelum interpretasi fisik.
+\endgroup
+\sheet{06}{PEMBENTUKAN SPEKTRUM I}{Operator orde pertama dari insidensi}
+\begingroup\nosplit
+Pakai $J_n=\bb_n\bb_n^\top/n$ dan $V_n=I_n-J_n$. Definisikan tiga proyektor ortogonal yang jumlahnya identitas,
+\[
+ J_n\otimes J_n,\qquad V_n\otimes J_n+J_n\otimes V_n,\qquad V_n\otimes V_n .
+\]
+Namai $\Ps_{0,1,2}$ untuk $n=4$ dan $\Qs_{0,1,2}$ untuk $n=6$. Dua Laplacian P1 pada kisi pasangan indeks dengan bobot sisi $3/2$ dan $1$ masing-masing adalah
+\[
+ \Kb=6\Ps_1+12\Ps_2,\qquad\K=6\Qs_1+12\Qs_2 .
+\]
+Untuk enam pasangan tak terurut $A$ dari empat label, $W_{Ai}=\bb_{i\in A}/\sqrt 6$ dan $M=W\otimes W$. Satu label termuat tiga kali dan dua label berbeda muncul bersama sekali. Maka $W^\top W=J_4+V_4/3$. Vektor seragam dipetakan ke vektor seragam dan $V_6 W=WV_4$. Akibatnya
+\[
+ M^\top M=\Ps_0+\Ps_1/3+\Ps_2/9,\qquad \K M=M\Kb .
+\]
+\hd{Faktorisasi tanpa menambah derajat kebebasan}
+Tetapkan $U=M(\Ps_0+\sqrt3\Ps_1+3\Ps_2)$. Karena $U^\top U=I_{16}$ dan $\K U=U\Kb$, perkalian proyektor memberi
+\[
+ F=U\sqrt{\Kb}=\K M(\Ps_1/\sqrt2+\sqrt3\,\Ps_2/2),\quad
+ F^\top F=\Kb,\quad FF^\top=\K UU^\top .
+\]
+Pada sektor kontras yang sudah dilepas, $y''+\Kb y=0$. Ambil
+\[
+ \mathcal D=\begin{pmatrix}0&F\\F^\top&0\end{pmatrix},\quad
+ \Psi=\binom{Fy}{\mathrm i y'},\quad
+ \mathrm i\Psi'=\mathcal D\Psi,\quad
+ \norm{\Psi}^2=y^\top\Kb y+\norm{y'}^2=2\EB .
+\]
+Persamaan terakhir memakai satuan energi tereduksi. Menurunkan $\Psi$ memberi persamaan orde pertama persis. Blok atas menyimpan regangan, tanpa mengaktifkan kembali dinamika graf. Pada subruang kontras, $y$ pulih melalui $\Kb^\dagger F^\top$.
+ 
+Untuk $\Kb u=\nu u$, $\nu>0$, pasangan $(Uu,\pm u)$ memberi nilai eigen $\pm\sqrt\nu$. Multiplikitasnya 6 dan 9 per tanda. Rank $F=15$ menyisakan 22 arah nol dalam ruang 52 komponen, termasuk arah seragam dan arah di luar citra. Arah itu tidak mewakili 22 partikel. Setiap faktorisasi dengan Gram yang sama mempunyai nilai singular positif yang sama. Jadi penambahan tanda tidak melipatgandakan jenis celah.
+\endgroup
+\sheet{07}{PEMBENTUKAN SPEKTRUM II}{Dua nol respons yang berbeda}
+\begingroup\nosplit
+Empat jangkar diagonal tahap 7 memberi pemetaan $Hx=(I_{16}-J_{16})\vvc(\diag x)$. Pertimbangkan respons harmonik linear tanpa redaman sesudah kedua kontak dilepas. Gunakan $z=(\omega/\om)^2$. Penjumlahan baris dan kolom matriks diagonal memberi, dengan $S=\sum x_i$ dan $N=x^\top x$,
+\[
+ \norm{Hx}^2=N-S^2/16,\quad
+ \norm{\Ps_1Hx}^2=2\norm{V_4x}^2/4=N/2-S^2/8 .
+\]
+Sisa berada di $\Ps_2$. Dengan polarisasi, resolven pada ruang kontras terkompresi menjadi
+\[
+ \boxed{\mathcal R(z)=H^\top(\Kb-zI)^{-1}H
+ =\frac{V_4/2}{6-z}+\frac{V_4/2+3J_4/4}{12-z}} .
+\]
+Pada $z=0$ gunakan invers di ruang kontras. Bobot adalah koefisien $1/(\nu-z)$. Untuk penggerak dan pembacaan sama, bobot $a,b$ memberi pembilang $12a+6b-(a+b)z$. Hanya nol yang bukan kutub diperhitungkan.
+\beginT
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}\toprule
+Pengamatan & Bobot 6 & Bobot 12 & Nol di antara kutub\\\midrule
+Satu situs diagonal $x=e_i$ & $3/8$ & $9/16$ & $42/5$\\
+Kontras $\sum x_i=0$, $\norm x=1$ & $1/2$ & $1/2$ & $9$\\
+Seragam sefase $x=\bb_4$ & $0$ & $3$ & Tidak ada\\
+Jumlah empat bacaan $\tr\mathcal R$ & $3/2$ & $9/4$ & $42/5$\\\bottomrule
+\end{tabularx}\finishT
+Kedua nol terpisah secara relatif. Kuadrat frekuensi nol dibagi kuadrat frekuensi terendah adalah $7/5$ dan $3/2$. Saat respons di sensor hilang karena pembatalan fase, regangan internal masih bisa berhingga. Prediksi ini berlaku untuk respons paksa, setelah transien dipisahkan. Pelepasan satu sektor saja tidak menjamin resolven dua sektor ini.
+\begin{center}
+\begin{tikzpicture}[x=1.55cm,y=1.07cm,font=\sffamily\footnotesize]
+\fill[light] (5.22,-1.06) rectangle (12.78,1.06);
+\draw[slate,->] (5.16,0)--(12.98,0) node[above] {$z$};
+\foreach \x in {6,12}{\draw[slate,dashed] (\x,-1.04)--(\x,1.04);\node[below] at (\x,-1.04){$\x$};}
+\begin{scope}
+\clip (5.22,-1.06) rectangle (12.78,1.06);
+\foreach \lo/\hi in {6.06/11.94}{
+\draw[lake,line width=1.15pt,domain=\lo:\hi,samples=90] plot (\x,{1.55*(.375/(6-\x)+.5625/(12-\x))});
+\draw[sand,line width=.95pt,domain=\lo:\hi,samples=90] plot (\x,{1.55*(.5/(6-\x)+.5/(12-\x))});}
+\end{scope}
+\fill[lake] (8.4,0) circle(2.2pt) node[above=4pt] {$8.4$};
+\fill[sand] (9,0) circle(2.2pt) node[below=4pt] {$9$};
+\node[anchor=west,text=lake] at (6.53,.74){Satu situs};
+\node[anchor=east,text=sand] at (11.47,-.74){Kontras};
+\end{tikzpicture}
+\end{center}
+\fine{Respons di antara kedua kutub dalam skala vertikal bersama. Kurva dipotong dekat kutub.}
+\hd{Bobot pengamatan dan bagian energi}
+Jika awalnya $y_0=\Kb^\dagger He_i$ dan $y'_0=0$, bagian energi awal sebanding dengan $(3/8)/6$ dan $(9/16)/12$. Normalisasi memberi $4/7$ dan $3/7$. Impuls kecepatan searah $He_i$ justru memberi $2/5$ dan $3/5$. Persiapan mengubah intensitas relatif dengan kutub yang tetap sama. Karena itu identifikasi generasi melalui bobot membutuhkan hukum yang menyiapkan dan membaca keadaan tersebut.
+\endgroup
+\sheet{08}{PEMBENTUKAN SPEKTRUM III}{Kapan bentuk dua sumbu wajib?}
+\begingroup\nosplit
+\key{Kelas yang diuji.} Longgarkan keseragaman bobot, pertahankan inersia satuan, konektivitas, simetri riil kedua operator, $M$ yang sama dan $\K M=M\Kb$. Biarkan semua 48 bobot sisi bulk nonnegatif bervariasi selama tiap sisi mengubah satu indeks saja. Ini uji ketahanan kesimpulan. P2 tidak memakai bobot bebas untuk menghitung massa.
+\hd{Teorema pemisahan}
+Seluruh Laplacian bulk dalam kelas ini berbentuk
+\[
+ \boxed{\Kb=A\otimes I_4+I_4\otimes B}
+\]
+untuk dua Laplacian terhubung $A,B$ berukuran empat. Sebaliknya, setiap pasangan tersebut mempunyai setidaknya satu perluasan graf simetris nonnegatif dalam arti bobot.
+ 
+\textbf{Bukti keharusan.} Dari simetri,
+$\Kb M^\top M=M^\top\K M=M^\top M\Kb$.
+Tiga nilai eigen Gram berbeda. Maka $\Ps_1$ invarian. Terapkan $\Kb$ pada $f(i)$ yang berjumlah nol dan bebas dari $j$. Hasilnya berbentuk $u(i)+v(j)$ dengan setiap komponen berjumlah nol. Secara lokal, hasil di irisan $j$ sama dengan $A_j f$ karena beda pada sumbu kedua nol. Penjumlahan atas $i$ menghasilkan nol di setiap $j$ oleh simetri $A_j$. Maka $4v(j)=0$. Semua $A_j$ identik pada ruang kontras dan semuanya memusnahkan konstanta. Argumen yang sama untuk irisan $i$ memberi $B$. Konektivitas produk menuntut kedua sumbu terhubung.
+\hd{Konstruksi arah sebaliknya}
+Tuliskan $S_{ij}$ sebagai pertukaran label dan $\widetilde S_{ij}$ sebagai pertukaran yang diinduksi pada pasangan. Untuk $A=\sum_{i<j}w_{ij}(I-S_{ij})$, pilih $m=\min_{i<j}w_{ij}$. Karena $\sum_{i<j}(I-S_{ij})=4V_4$, ambil
+\[
+ \widetilde A=4m V_6+\sum_{i<j}(w_{ij}-m)(I-\widetilde S_{ij}) .
+\]
+Ini Laplacian karena setiap pertukaran merupakan involusi dan koefisien nonnegatif. Identitas $\widetilde S_{ij}W=WS_{ij}$ memberi $\widetilde A W=WA$. Susun $\K$ sebagai jumlah Kronecker $\widetilde A,\widetilde B$. Bobot $3/2$ pada sumbu lama memulihkan $6V_6$. Bila $m=0$, pertukaran sepanjang graf terhubung membangkitkan seluruh permutasi label, sehingga aksi pada pasangan tetap transitif.
+ 
+Hitungan eksak pada matriks komutator memberi 36 kendala linear independen dari 48. Dua sumbu masing-masing mempunyai enam bobot. Melepas kondisi insidensi menghilangkan bukti ini, sesuai kontrol perubahan satu sisi.
+\endgroup
+\sheet{09}{PEMBENTUKAN SPEKTRUM IV}{Hukum jumlah untuk tiga garis}
+\begingroup\nosplit
+\textbf{Definisi keterlihatan.} Ukur setiap jangkar dengan penggerak dan pembacaan pada situs yang sama, lalu jumlahkan keempat respons. Garis positif berbeda dihitung sekali. Tidak perlu semua mode mempunyai bobot tak nol.
+ 
+Ambil basis eigen ortonormal $u_i,v_j$ dari $A,B$ dengan nilai eigen $a_i,b_j$, $u_0=v_0=\bb_4/2$, $a_0=b_0=0$. Pasangan $(i,j)\ne(0,0)$ memiliki kuadrat frekuensi tereduksi $a_i+b_j$ dan bobot jejak
+\[
+ W_{ij}=\sum_{\ell=1}^{4}|u_i(\ell)v_j(\ell)|^2 .
+\]
+Ini diperoleh dengan memproyeksikan setiap $He_\ell$ ke $u_i\otimes v_j$. Bobot dalam satu ruang degenerat dijumlahkan. Semuanya nonnegatif.
+\hd{Batas dua frekuensi teratas}
+Semua nilai tunggal $a_i,b_j>0$ terlihat karena $W_{i0}=W_{0j}=1/4$ untuk indeks positif. Misalkan $m$ nilai tunggal terbesar, misalnya $a_i=m$. Kelengkapan basis memberi $\sum_{j>0}W_{ij}=3/4$. Sedikitnya satu garis di atas $m$ terlihat dan garis tertinggi tidak melebihi $2m$. Maka untuk $N$ garis positif berurutan,
+\[
+ \frac{\omega_N}{\omega_{N-1}}\le\sqrt 2 .
+\]
+Kesamaan terjadi di P1. Argumen berlaku meski sejumlah garis campuran gelap.
+\hd{Kasus tepat tiga garis}
+Gabungan nilai tunggal harus terdiri atas dua nilai $u<v$. Tiga atau lebih memaksa sekurangnya empat garis. Satu saja menghasilkan hanya $u,2u$.
+ 
+Andaikan $u+v$ tidak terlihat. Di setiap situs, kedua sumbu mempunyai dukungan spektral positif karena diagonal $V_4$ adalah $3/4$. Dukungan keduanya di situs itu harus terdiri atas satu nilai yang sama, sebab dua nilai berbeda akan memberi $W_{ij}>0$ pada jumlah campuran. Kedua jenis situs harus ada. Untuk dua situs berbeda jenis, setiap proyektor positif satu sumbu mempunyai unsur silang nol karena salah satu amplitudo selalu nol. Jumlahnya harus sama dengan unsur luar diagonal $V_4$, yaitu $-1/4$. Kontradiksi. Maka
+\[
+ \boxed{\omega_3^2=\omega_1^2+\omega_2^2.}
+\]
+Contoh $A=V_4,\ B=3V_4$ menghasilkan $1,3,4$. Pada $A=B$, garis $2v$ juga terlihat karena $\sum_\ell u_i(\ell)^4>0$, sehingga tepat tiga garis mustahil dalam pembacaan ini.
+\endgroup
+\sheet{10}{PEMBENTUKAN SPEKTRUM V}{Mengapa cara membaca sel menentukan hasil}
+\begingroup\nosplit
+Untuk sumber tunggal sefase, $H\bb_4=\vvc(V_4)$. Jika $A=B$, uraikan $V_4=\sum_{i=1}^3 u_i u_i^\top$. Respons hanya memuat $2a_i$ dengan bobot satu per vektor. Tiga garis kini mungkin.
+\hd{Konstruksi yang membatasi cakupan teorema}
+Pilih $u=(1,1,-1,-1)^\top/2$, $v=(1,-1,0,0)^\top/\sqrt2$ dan $w=(0,0,1,-1)^\top/\sqrt2$. Untuk setiap $0<r<s<t$,
+\[
+ A=B=r uu^\top+s vv^\top+t ww^\top .
+\]
+Ketiganya ortonormal dan ortogonal terhadap konstanta. Bobot lintas pasangan adalah $r/4$ dan bobot di dalam dua pasangan ialah $s/2-r/4,\ t/2-r/4$, semuanya positif. Jadi tiga garis sefase $2r,2s,2t$ bisa mempunyai dua rasio bebas. Tidak ada nilai rasio yang terpilih oleh konstruksi ini. Kami tidak memasukkan massa ke dalam $r,s,t$.
+\beginT
+\begin{tabularx}{\linewidth}{@{}L{46mm}YL{31mm}@{}}\toprule
+Contoh aljabar & Kuadrat frekuensi pada jejak & Sefase\\\midrule
+Sel P1 & $6,12$ & $12$\\
+Sumbu $V_4$ dan $3V_4$ & $1,3,4$ & $4$\\
+Sumbu identik $(1,3,7)$ & $1,2,3,4,6,7,8,14$ & $2,6,14$\\\bottomrule
+\end{tabularx}\finishT
+\hd{Dari celah menuju energi diam}
+Untuk mode harmonik dengan inersia $I_0$, $H=p^2/(2I_0)+I_0\omega^2q^2/2$. Jika $[q,p]=\mathrm i\hbar$, definisi $a=(I_0\omega q+\mathrm i p)/\sqrt{2\hbar I_0\omega}$ memberi $[a,a^\dagger]=1$, $H=\hbar\omega(a^\dagger a+1/2)$. Celah satu kuantum adalah $\hbar\omega$. Ini asumsi kuantisasi standar. Untuk medan dengan suku gradien kanonik isotropik, substitusi gelombang datar memberi $\omega^2=c^2|\mathbf k|^2+\om^2\nu$. Interpretasi energi diam kemudian mungkin pada $\mathbf k=0$.
+ 
+Medan ini belum ada di setiap simpul P1. Antikomutasi $\mathcal D$ dengan $\diag(I_{36},-I_{16})$ hanya menukar tanda nilai eigen. Jika rotasi $2\pi$ bertindak sebagai $+I$ pada variabel semula dan $-I$ pada spinor, peta linear kovarian harus memenuhi $L=-L$, sehingga $L=0$. Spinorialitas, muatan dan statistik fermion tidak mengikuti dari faktorisasi saja. Dalil ini khusus untuk aksi rotasi tersebut dan peta linear.
+\endgroup
+\sheet{10b}{PEMBENTUKAN SPEKTRUM VI}{Tangga energi tanpa memilih generasi}
+\begingroup\nosplit
+\key{Hasil bersyarat.} Lanjutkan kuantisasi kanonik bagian 10 pada 15 koordinat kontras bebas. Diagonalitas memisahkan enam osilator berfrekuensi $\omega_1=\sqrt6\,\om$ dan sembilan berfrekuensi $\omega_2=\sqrt{12}\,\om$. Kurangi energi keadaan dasar saat menghitung selisih. Jika $r,s$ adalah jumlah kuanta tiap kelompok, spektrum eksitasi lengkap adalah
+\[
+ \Delta_{r,s}=\hbar\om\sqrt6\,(r+s\sqrt2),\qquad
+ d_{r,s}=\binom{r+5}{5}\binom{s+8}{8},\qquad r,s\in\mathbb N_0 .
+\]
+Setiap nilai menentukan satu pasangan karena $\sqrt2$ irasional. Banyaknya keadaan mengikuti dari pembagian $r$ kuanta identik ke enam mode dan $s$ ke sembilan. Fungsi pembangkitnya $(1-x)^{-6}(1-y)^{-9}$. Penjumlahan pada $r+s=N$ memberi $\binom{N+14}{14}$.
+\beginT
+\begin{tabularx}{\linewidth}{@{}Yrrrrrr@{}}\toprule
+$(r,s)$ & $(1,0)$ & $(0,1)$ & $(2,0)$ & $(1,1)$ & $(0,2)$ & $(3,0)$\\\midrule
+$\Delta/\Delta_{1,0}$ & $1$ & $\sqrt2$ & $2$ & $1+\sqrt2$ & $2\sqrt2$ & $3$\\
+Banyak keadaan & 6 & 9 & 21 & 54 & 45 & 56\\\bottomrule\end{tabularx}\finishT
+Posisi linear mengandung satu operator pencipta atau pemusnah per suku. Dari keadaan dasar ia hanya menjangkau satu kuantum. Jadi banyaknya tingkat di tabel konsisten dengan dua kutub pada bagian 07.
+\hd{Jembatan terbatas ke acuan energi}
+V2.2 menetapkan potensi awal $n\Hf L$, dengan $L=E/1000$ dan $\Hf=\ee\lambda/100$. Jika ketiga potensi itu diasumsikan sebagai selisih energi eksak dari dasar pada osilator bebas yang sama, maka
+\[
+ \boxed{\xi=\frac E{\hbar\om}=\frac{1000\sqrt6}{\Hf}(r+s\sqrt2)},\qquad
+ (r_n,s_n)=n(r,s),\qquad r+s>0 .
+\]
+Persamaan pertama berasal dari $n=1$. Mengurangi $n$ kali persamaan pertama dari persamaan ke-$n$ dan memakai irasionalitas membuktikan yang kedua. Arah sebaliknya langsung dengan substitusi. Maka secara kondisional $\xi\ge418.9076580$. Untuk eksitasi satu kuantum pilihan lain memberi $592.4248914$. Tidak ada alasan memilih nilai minimum sebagai normalisasi aktual.
+ 
+Pada tingkat dengan kedua kelompok terisi, rasio energi kelompok $r/(s\sqrt2)$ irasional. Pembagian statik $4:3$ di bagian 07 tidak dapat menjadi pembagian energi eksak keadaan dengan jumlah kuanta pasti tersebut. Energi harapan campuran tidak tunduk pada syarat ini. Identifikasi dengan potensi awal belum diturunkan dari dinamika kontak. P2 menyimpan hasil ini sebagai uji jembatan, tanpa menambah postulat pada inti.
+\endgroup
+\sheet{10c}{SKALA DAN SPEKTRUM}{Batas celah yang bebas dari satuan energi}
+\begingroup\nosplit
+Ada akibat yang dapat diuji tanpa memilih tingkat generasi. Pertahankan hipotesis eksitasi eksak dari bagian 10b dan definisikan $q=r+s\sqrt2$ untuk tingkat persiapan pertama. Bedakan celah minimum $\Delta_{1,0}=\sqrt6\hbar\om$ dari energi persiapan $\Delta_{r,s}=q\Delta_{1,0}$. Dari rumus awal V2.2,
+\[
+ \Delta_{r,s}=\Hf L=\frac{\ee\lambda E}{10^5}=\frac{\ee R}{10^5}.
+\]
+Dengan demikian rasio terhadap ambang adalah
+\[
+ \boxed{w_\Delta=\frac{\Delta_{1,0}}{R}=
+ \frac{\ee}{10^5(r+s\sqrt2)}\le\frac{\ee}{10^5}
+ \simeq 2.7182818285\,10^{-5}} .
+\]
+Baik $E$ maupun $\lambda$ hilang. Yang bertahan adalah faktor ekspansi, proyeksi luas dan volume dengan $(d+p)^5=10^5$, serta spektrum dua frekuensi. Kesamaan hanya berlaku untuk $(1,0)$. Jika hanya potensinya yang berbentuk $n\Hf L$ dan tidak ada identifikasi dengan eksitasi bebas, batas ini tidak mengikuti.
+\hd{Hubungan dengan jam dan gravitasi}
+Tambahkan khusus di sini cabang kompensasi bagian 04. Definisikan waktu Planck $t_P=\hbar/E_P=\sqrt{\hbar G/c^5}$. Maka
+\[
+ t_P\om=\frac{\sqrt{\DG}}{\xi}=
+ \frac{\lambda\sqrt{\DG}}{\sqrt6}\,w_\Delta
+ \le 1.954817\,10^{-22} .
+\]
+\beginT
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}\toprule
+$(r,s)$ & $\xi$ & $10^5 w_\Delta$ & $10^{22}t_P\om$\\\midrule
+$(1,0)$ & 418.90765804 & 2.71828183 & 1.95481680 \\
+$(0,1)$ & 592.42489138 & 1.92211551 & 1.38226421 \\
+$(2,0)$ & 837.81531607 & 1.35914091 & 0.97740840 \\
+$(1,1)$ & 1011.33254941 & 1.12594920 & 0.80971163 \\
+\bottomrule\end{tabularx}\finishT
+\hd{Uji terbatas untuk seluruh keluarga}
+Jika suatu pengukuran independen memberi $0<w_-\le w_\Delta\le w_+$, tetapkan $B=\ee/(10^5 w_-)$. Hanya $0\le r\le B$, $0\le s\le B/\sqrt2$, $0<q\le B$ yang perlu diperiksa. Untuk dua pasangan berbeda, $|(r-r')^2-2(s-s')^2|$ bilangan bulat sedikitnya satu. Faktor sekawan bernilai absolut paling besar $2B$. Jadi $|q-q'|\ge1/(2B)$ dan $|w_\Delta-w'_\Delta|\ge\ee/(2\cdot10^5 B^3)$.
+ 
+Interval tanpa satu pun nilai menolak keluarga ini. Interval yang mencakup satu atau beberapa nilai hanya mengecek kecocokan. Tidak ada pemilihan pasangan berdasarkan pengamatan. Saat batas bawah nol, uji berhingga ini kehilangan jaminan. Besaran $R$ tetap ambang geometris. Identifikasi $R$ dengan suatu kejadian laboratorium membutuhkan langkah fisik tersendiri.
+\endgroup
+\sheet{11}{TRANSFER ENERGI I}{Kelas pelepasan dan neraca energi}
+\begingroup\nosplit
+Kembali ke bobot P1. Pada bagian 11--15, $t$ adalah waktu tereduksi. Gunakan $T_j=\K M\Ps_j$. Maka $T_i^\top T_j=\delta_{ij}k_j\Ps_j$, $k_j=\nu_j^2(1/3,1/9)_j=12,16$. Potensial
+\[
+ 2V=q^\top\K q+y^\top\Kb y-2\sum_jd_j q^\top T_j y
+\]
+bersama inersia satuan dan redaman $g\ge0$ berhingga pada $q$ memberi $q''+gq'+\K q=\sum_j d_j T_j y$ dan $y''+\Kb y=\sum_j d_j T_j^\top q$. Nilai eigen blok terkopel $\nu_j\pm d_j\sqrt{k_j}$ positif. Ambil $q(0)=q'(0)=y'(0)=0$, $y_0$ kontras tak nol, $\Ezero=y_0^\top\Kb y_0/2$, $w_j=\nu_j\norm{\Ps_j y_0}^2/(2\Ezero)$.
+ 
+Substitusi $q=\sum_j X_jT_j y_0,\ y=\sum_j h_j\Ps_j y_0$ menutup sistem. Hilangkan indeks $j$ sejenak. Di sini $h$ fungsi amplitudo, berbeda dari langkah geometris pada bagian 03.
+\[
+ X''+gX'+\nu X=dh,\qquad h''+\nu h=kdX,\qquad
+ (X,X',h,h')(0)=(0,0,1,0).
+\]
+Syarat P1 meliputi $d_j(0)=1$, $0\le d_j\le1$, tak naik, kontinu kanan, tanpa impuls momentum dan $\sum_j d_j\Ji_j\ge0$, dengan $\Ji_j=q^\top T_j y=2\Ezero w_j k_j X_j h_j/\nu_j$. Ketaksamaan ini membandingkan energi sebelum dan sesudah penghapusan serentak. Dengan $\mathcal E=V+(\norm{q'}^2+\norm{y'}^2)/2$, ambil hasil kali dengan kecepatan untuk memperoleh
+\[
+ \dd\mathcal E=-g\norm{q'}^2\dd t-\sum_j\Ji_j\,\dd d_j .
+\]
+P2 menguji cabang \textbf{netral lokal}, $\sum_j\Ji_j\,\dd d_j=0$ sebagai ukuran termasuk loncatan. Kerja total nol di akhir saja merupakan syarat yang lebih lemah.
+\hd{Lema P1 yang digunakan}
+Untuk $0<t\le T=69/100$ serta $C=\cos(\sqrt\nu t),\ S=\sin(\sqrt\nu t)/\sqrt\nu$, bagian 07--08b P1 membuktikan $0<X\le t^2/2$, $C\le h\le C+kt^4/24$, $|h|\le1$, $h'<0$ dan $h(T)<0$. Bukti lengkap disertakan di berkas induk. Maka stabilitas mengharuskan semua kontak terisi nol pada $T$. Untuk $0<t\le a=9/20$, $C>0$ bagi kedua sektor, jadi semua $\Ji_j$ terisi positif. Karena $-\dd d_j$ nonnegatif, kenetralan memaksa $d_j=1$ di seluruh selang awal ini. Kedua batas waktu hanya digunakan untuk pembuktian.
+\endgroup
+\sheet{12}{TRANSFER ENERGI II}{Memisahkan pengaruh redaman}
+\begingroup\nosplit
+Turunan energi bulk per sektor adalah $2k dXh'/\nu$ dalam satuan energi awal sektor. Fraksi yang hilang setelah pelepasan adalah
+\[
+ D_j=1-h(T)^2-h'(T)^2/\nu=\frac{2k}{\nu}\int_0^T dX(-h')\,\dd t,\quad
+ D=\sum_j w_jD_j .
+\]
+Integran positif di awal dan tidak negatif sesudahnya. Kehilangan mencakup energi graf dan energi yang keluar melalui jalur radiasi. Pada $g=0$ transfer ke graf tetap mungkin.
+\hd{Kernel pembanding}
+Gunakan konvolusi kausal $*$ dan $G=\kernelf$ dengan $G''+gG'+\nu G=0$, $G(0)=0,G'(0)=1$. Maka $X=G*(dh)$ dan $h=C+kS*(dX)$. Di sini $dh$ berarti $d\cdot h$. Ambil $K=(1-\ee^{-gt})/g$ atau $t$ bila $g=0$. Duhamel memberi $G=K-\nu K*G$. Dari $G>0$ pada $(0,T]$ diperoleh $G\le K$ dan $G\ge K-\nu K*K$. Untuk $g>0$ integrasi langsung menghasilkan
+\[
+ \frac{(K*K)(t)}{K(t)}=\frac{t}{g}\coth\frac{gt}{2}-\frac{2}{g^2}\le\frac{t^2}{6}.
+\]
+Ambil $x=gt/2$. Turunan $(1+x^2/3)\sinh x-x\cosh x$ sama dengan $x(x\cosh x-\sinh x)/3\ge0$. Fungsi mulai di nol, sehingga ketaksamaan berlaku. Untuk $g=0$ terjadi kesamaan. Jadi $K(1-\nu t^2/6)\le G\le K$ dan $K(t)=t r_g(t)$, dengan $r_g(t)=\int_0^1\ee^{-gts}\dd s$ positif tak naik.
+\hd{Batas polinomial}
+Sekarang $x=\nu t^2$, $C_m=\sum_{i=0}^m(-x)^i/(2i)!$, $S_m=\sum_{i=0}^m(-x)^i/(2i+1)!$. Pada $[0,a]$ gunakan $h\ge c_-$ dan $-h'\ge v_-$. Pada $[0,T]$ gunakan $(dh)_+\le c_+$ dan $-h'\le v_+$. Pilih
+\[
+ \begin{aligned}
+ c_-&=C_3,& v_-&=\nu tS_3-kt^3/6,\\
+ c_+&=(1-x/4)^2+kt^4/24,& v_+&=\nu tS_2+k\nu^2t^7/5040 .
+ \end{aligned}
+\]
+Sisa berganti tanda untuk pemotongan ini karena $x<6$. Kuadrat di $c_+$ melebihi $C_2$ sebesar $x^2/48$. Gunakan $-h'=\nu S-kC*(dX)$ dan $X\le t^2/2$. Di bawah cukup $C\le1$. Di atas gunakan $(-C)_+\le x^2/24$ dari $C_3+x^2/24>0$. Integral $\int_0^t(t-s)^4s^2\dd s/48=t^7/5040$ memberi koreksi terakhir. Tanda semua polinom yang dibutuhkan diperiksa secara rasional.
+\endgroup
+\sheet{13}{TRANSFER ENERGI III}{Bukti batas rasio secara seragam}
+\begingroup\nosplit
+Letakkan $b_-=a,\ b_+=T,\ F_-(u)=1-\nu u^2/6,\ F_+(u)=1$. Pada $0\le u\le b_\pm$ definisikan
+\[
+ p_{\pm,\nu}(u)=\frac{2k}{\nu}u F_\pm(u)\int_u^{b_\pm}v_\pm(t)c_\pm(t-u)\,\dd t ,
+ \qquad P_{\pm,\nu}(z)=\int_0^z p_{\pm,\nu}(u)\,\dd u .
+\]
+Perpanjang kerapatan ini dengan nol di luar selangnya. Untuk batas bawah buang bagian $t>a$ dari kehilangan dan gunakan $d=1$ hingga $a$. Untuk batas atas ganti faktor $d$ terluar dengan satu dan batasi masukan konvolusi dari atas. Pertukarkan integral pada segitiga $0\le u\le t\le b_\pm$. Diperoleh
+\[
+ \int_0^T r_g p_{-,\nu}\,\dd u\le D_j\le\int_0^T r_g p_{+,\nu}\,\dd u.
+\]
+\hd{Satu sertifikat untuk semua redaman berhingga}
+Untuk $\nu_i,\nu_j\in\{6,12\}$, tulis $A(z)=5P_{-,\nu_i}(z)-P_{+,\nu_j}(z)$. Di $[0,a]$, $A(z)/z^2$ adalah polinom berderajat 16 setelah faktor $z^2$ dicoret. Jika bentuk pangkatnya $\sum c_qz^q$, maka koefisiennya pada basis Bernstein di $z/a$ adalah
+\[
+ B_\ell=\sum_{q=0}^{\ell} c_q a^q\binom{\ell}{q}\big/\binom{16}{q}.
+\]
+Basis ini nonnegatif dan berjumlah satu menurut teorema binomial. Setiap nilai polinom sekurangnya koefisien terkecil. Setelah $a$, $A$ tak naik sehingga cukup menguji $A(T)$.
+\beginT
+\begin{tabularx}{\linewidth}{@{}rrYY@{}}\toprule
+$\nu_i$ & $\nu_j$ & Batas bawah $\min B_\ell$ & Batas bawah $A(T)$\\\midrule
+6&6&0.812775&0.019966\\
+6&12&1.023736&0.089171\\
+12&6&0.842002&0.025885\\
+12&12&1.052963&0.095089\\\bottomrule
+\end{tabularx}\finishT
+Karena $A(0)=0$ dan $A(z)>0$ untuk $z>0$, integrasi parsial memberi $5D_i-D_j\ge r_g(T) A(T)-\int_0^T r_g' A\,\dd u>0$. Indeks boleh berasal dari persiapan berbeda dengan $g$ sama. Kalikan tiap selisih dengan hasil kali bobot kedua persiapan dan jumlahkan. Tukar urutannya untuk batas sebaliknya.
+\[
+ \boxed{\frac15<\frac{D_{\rm I}}{D_{\rm II}}<5\quad(0\le g<\infty,\quad g_{\rm I}=g_{\rm II}).}
+\]
+Angka lima adalah batas cukup yang dibuktikan pada persamaan, tanpa klaim optimum. Tidak ada parameter yang disisipkan ke dalam dinamika.
+\endgroup
+\sheet{14}{TRANSFER ENERGI IV}{Solusi eksak satu sektor}
+\begingroup\nosplit
+Dalam satu sektor terisi, $\Ji$ mempunyai tanda $h$ sampai $T$. Kenetralan mencegah pelepasan sebelum nol pertama $t_*$ dari $h$. Setelah nol, stabilitas mengharuskan $d=0$. Kontinuitas kanan menetapkan $d(t_*)=0$. Jadi proses pada persiapan ini ditentukan oleh syarat semula tanpa memilih satu aturan global bagi campuran.
+\hd{Tanpa redaman}
+Saat $d=1$, variabel $h\pm\sqrt k X$ memenuhi osilator dengan kuadrat frekuensi $\nu\mp\sqrt k$. Keduanya mulai pada satu dengan kecepatan nol. Maka untuk $\omega_\pm=\sqrt{\nu\pm\sqrt k}$, $\bar\omega=(\omega_++\omega_-)/2$ dan $\delta=(\omega_+-\omega_-)/2$,
+\[
+ h(t)=\cos(\bar\omega t)\cos(\delta t),\quad
+ t_*=\frac{\pi}{2\bar\omega},\quad
+ \eta=1-D=\frac{\bar\omega^2}{\nu}\cos^2(\delta t_*) .
+\]
+Karena $0<\delta<\bar\omega$, nol pertama berasal dari faktor pertama. Energi yang bertahan masing-masing $0.700055604754$ dan $0.902539801683$ kali energi awal sektor. Sisanya tersimpan di graf. Tidak ada radiasi untuk parameter ini.
+\hd{Redaman besar}
+Untuk $g>0$, $0<G\le K\le1/g$ memberi $|X(t)|\le t/g$. Dari persamaan integral, $h\to C$ dan $h'\to-\nu S$ seragam hingga $T$. Karena nol pertama $C$ sederhana, $t_*\to t_0=\pi/(2\sqrt\nu)$. Selain itu $0\le K-G=\nu K*G\le\nu t/g^2$, sehingga $gG(t)\to1$ untuk $t>0$. Untuk $t<t_0$, $gX(t)\to\int_0^t C(s)\dd s=S(t)$. Batasi $|gX|$ dengan $T$ dan $|h'|$ dengan fungsi bagian 12. Konvergensi terdominasi dalam integral kehilangan menghasilkan
+\[
+ \lim_{g\to\infty}gD=2k\int_0^{t_0} S(t)^2\,\dd t
+ =\boxed{\frac{\pi k}{2\nu^{3/2}}}.
+\]
+\hd{Konsekuensi bagi pembentukan massa}
+Eksponensial matriks kontinu terhadap $g$ dan nol pertama sederhana untuk setiap $g$ berhingga. Jadi $D(g)$ kontinu dan citranya meliputi $(0,D(0)]$. Ini tidak memerlukan monotonisitas. Mengizinkan $g$ berlainan tanpa hukum bagi tiap generasi bisa menghasilkan banyak kehilangan kecil. Kebebasan itu tidak memberi alasan fisik untuk memilih salah satunya. P2 tidak membalik fungsi ini untuk mendapatkan redaman dari massa.
+\endgroup
+\linespread{1.07}\selectfont\sheet{15}{TRANSFER ENERGI V}{Uji silang dan kontrol negatif}
+\begingroup\nosplit
+Sebelum pelepasan satu sektor, $Y=(X,X',h,h')^\top$ memenuhi $Y(t)=\exp(tA)Y(0)$, dengan
+\[
+ A=\begin{pmatrix}
+ 0&1&0&0\\-\nu&-g&1&0\\0&0&0&1\\k&0&-\nu&0
+ \end{pmatrix}.
+\]
+Akar $h=0$ dicari pada interval bukti. Tabel memuat 8 dari 20 kasus. Kolom terakhir memeriksa limit di bagian 14.
+\beginT
+\begin{tabularx}{\linewidth}{@{}r r Y Y Y Y@{}}\toprule
+$\nu$ & $g$ & $t_*$ & $\eta$ & $gD$ & Limit $gD$\\\midrule
+6 & 0 & 0.6728867 & 0.7000556 & 0.0000000 & 1.2825498 \\
+6 & 1 & 0.6684072 & 0.7466587 & 0.2533413 & 1.2825498 \\
+6 & 10 & 0.6526999 & 0.9035156 & 0.9648436 & 1.2825498 \\
+6 & 10000 & 0.6412916 & 0.9998718 & 1.2821677 & 1.2825498 \\
+12 & 0 & 0.4600756 & 0.9025398 & 0.0000000 & 0.6045998 \\
+12 & 1 & 0.4594761 & 0.9132997 & 0.0867003 & 0.6045998 \\
+12 & 10 & 0.4566458 & 0.9595146 & 0.4048544 & 0.6045998 \\
+12 & 10000 & 0.4534554 & 0.9999396 & 0.6043372 & 0.6045998 \\
+\bottomrule\end{tabularx}\finishT
+\hd{Kesalahan maksimum pada kontrol yang dijalankan}
+\beginT
+\begin{tabularx}{\linewidth}{@{}Yr@{}}\toprule
+Perbandingan & Selisih absolut\\\midrule
+Akar dan energi melalui eksponensial vs DOP853, $g\le100$ & $1.32\,10^{-12}$\\
+Energi akhir vs integral fluks keluar dari bulk & $2.18\,10^{-13}$\\
+Akar dan retensi tanpa redaman vs rumus eksak & $2.67\,10^{-15}$\\
+68 nilai polinom Bernstein vs kuadratur ganda Gauss & $2.23\,10^{-15}$\\
+Resolven $16\times16$ vs formula empat jangkar & $6.67\,10^{-16}$\\\bottomrule
+\end{tabularx}\finishT
+Semua 107 catatan energi kontak P1 berada di antara pembatas baru yang sesuai dengan redamannya. Pemeriksaan memakai ulang 39 dan 68 keluaran arsip. Integrasi ulang terbatas pada kontrol independen satu sektor. Selisih relatif maksimum $gD$ terhadap asimtot pada $g=10^4$ ialah $4.35\,10^{-4}$. Angka galat dibulatkan ke atas. Bukti untuk kontinuum $g$ berasal dari bagian 12--13.
+\hd{Menguji kebutuhan kenetralan}
+Untuk $(\nu,k,g)=(6,12,0)$, putuskan kontak secara paksa saat $t=0.05$. Stabilitas hapus-total tetap terpenuhi. Akan tetapi kerja yang masuk sebesar $0.0049501664\,\Ezero$ dan kehilangan bulk hanya $0.0000186772$. Rasio kehilangan netral terhadap kehilangan ini sekitar $16059$. Jadi menghapus premis kerja lokal nol tanpa menggantinya dengan kendala lain merusak kesimpulan bagian 13.
+\endgroup
+\linespread{1.21}\selectfont\sheet{16}{UJI MASSA I}{Kutub, pengurangan dan faktor lipatan}
+\begingroup\nosplit
+\hd{Hipotesis kutub}
+Jika tiga lepton bermuatan tepat mewakili seluruh garis positif jejak empat jangkar melalui $m_i=\hbar\omega_i$ dengan normalisasi bersama, maka bagian 09 menuntut $m_\tau/m_\mu\le\sqrt2$ serta $m_\tau^2/(m_\mu^2+m_e^2)=1$. Nilai pusat \src{N,L} memberi $16.81769184$ dan $282.82814$. Batas bawah ketika tiap masukan digeser sampai lima kali ketidakpastian tabulasi ke arah paling menguntungkan tetap $16.81343$ dan $282.68485$.
+ 
+Hipotesis ini gugur dalam kelas yang ditentukan. Seleksi koheren, subset garis, keadaan banyak kuanta, perubahan inersia dan interaksi tambahan tidak dicakup. Masing-masing memerlukan dasar independen jika hendak dipakai. Memilih garis setelah melihat massa tidak memberikan prediksi.
+\hd{Hipotesis kehilangan langsung}
+Pada V2.2 persamaan 34--39, tulis $x=1/A>0$ dan kembalikan $h=1/528$. Tetapkan
+\[
+ \Hf=\ee\lambda/100,\quad L=E/1000,\quad
+ (C_1,C_2,C_3)=(12x,6+\pi,108),\quad
+ (r_1,r_2,r_3)=(2\pi,36,192) .
+\]
+Rumus aslinya identik dengan
+\[
+ m_n=n C_n\Hf L(1-D_n^{\rm rot}),\qquad
+ D_n^{\rm rot}=\frac{h(r_n-x)}{\Hf}.
+\]
+Untuk mewakili kehilangan positif dari bagian 11, $x<2\pi$ diperlukan. Tetapi
+\[
+ \frac{D_3^{\rm rot}}{D_2^{\rm rot}}=
+ \frac{192-x}{36-x}=\frac{16}{3}+\frac{13x}{3(36-x)}>5 .
+\]
+Jadi kehilangan netral dua sektor dengan $g$ bersama tidak mungkin menghasilkan dua pengurangan itu sekaligus. Ini konflik aljabar antaridentifikasi, tanpa data massa. Pelepasan kontak P1 berbeda dari sakelar radiasi tahap 5 yang mempertahankan pegas. Hasil ini tidak otomatis berlaku pada sakelar tersebut.
+\hd{Neraca energi lipatan}
+Jika $E_i=n\Hf L$ satu-satunya energi persiapan dan hanya $\eta_i E_i$ tersedia di bulk, maka memperoleh massa $C_i\eta_i E_i$ mengharuskan transfer bersih $(C_i-1)\eta_i E_i$ dari luar bulk. Untuk $C_i>1$ akses cadangan perlu dijelaskan dan diuji. Jika $C_i$ adalah peta pengukuran, perlu derivasi cara alat mengubah respons menjadi energi diam. Interpolasi tiga label tidak menyediakan kedua penjelasan itu.
+\endgroup
+\sheet{17}{UJI MASSA II}{Menghilangkan skala dari uji energi}
+\begingroup\nosplit
+Berikan peluang lebih luas. Buang rumus $D_n^{\rm rot}$ sepenuhnya. Pertahankan hipotesis $m_n=nC_n\Hf L(1-D_n)$ dengan kehilangan mana pun dari bagian 11 pada $g$ sama. Untuk energi diam dalam satuan seragam, bentuk
+\[
+ Y=\frac{5m_\mu}{2(6+\pi)}-\frac{m_\tau}{324},\qquad
+ \frac{Y}{\Hf L}=4-5D_\mu+D_\tau <4.
+\]
+Koefisien lima berasal dari batas analitik. $Y>0$ pada rentang data yang diuji. Skala $L$ dapat dieliminasi dengan salah satu dari tiga premis terpisah berikut.
+ 
+\key{Proton.} Dari $L_g=h/(17/144)=3/187$ dan suku dasar proton P1, $\Pi_0=100\lambda L_g\ee=17600\ee/51$. Koreksi $u=100h$ dan $u-u^2/36$ keduanya positif. Cukup asumsikan $m_p/L\ge\Pi_0$. Karena $\Pi_0/\Hf=30000/187$, diperoleh
+\[
+ B_p=\frac{30000}{187}\frac{Y}{m_p}\le \frac{Y}{\Hf L}<4 .
+\]
+\key{Boson Z atau gravitasi.} Gunakan secara terpisah $M_Z=z_Z E$ atau $GE^2/(\hbar c^5)=\DG$. Dengan definisi $L$ yang sama, diperoleh dua syarat alternatif
+\[
+ B_Z=\frac{1000z_Z Y}{\Hf M_Z}<4,\qquad
+ B_G=\frac{1000Y}{\Hf\sqrt{\DG}}\sqrt{\frac{G}{\hbar c^5}}<4 .
+\]
+\beginT
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}\toprule
+Syarat & Minimum kotak $5u$ & Pusat & Maksimum kotak $5u$\\\midrule
+$B_p$ & 4.002558516 & 4.002796535 & 4.003034554 \\
+$B_Z$ & 4.002928467 & 4.003605504 & 4.004282689 \\
+$B_G$ & 4.004093108 & 4.004556217 & 4.005019340 \\
+\bottomrule\end{tabularx}\finishT
+Di tabel $u$ berarti ketidakpastian tabulasi. Untuk minimum, turunkan $m_\mu$, naikkan $m_\tau$, naikkan penyebut $m_p$ atau $M_Z$, atau turunkan $G$. Untuk $B_G$ konversikan energi ke joule. Pada proton, bahkan memakai $\pi<22/7$ memberi batas bawah rasional
+\[
+ B_p>\frac{315970445234375}{78955596447552}>4 .
+\]
+Maka setiap gabungan premis tersebut tidak cocok dengan rentang masukan. Hasil menggunakan data bersama dan tidak boleh dijumlahkan sebagai tiga signifikansi statistik. Tanpa ketiga premis tambahan, uji ini tidak menolak rumus kehilangan berdasarkan dua massa saja. Tidak ada pembalikan salah satu kontrol untuk menetapkan $E$.
+\endgroup
+\sheet{18}{PUTUSAN ILMIAH}{Apa arti hasil untuk fondasi TBP?}
+\begingroup\nosplit
+\hd{Cakupan lima standar}
+\beginT
+\begin{tabularx}{\linewidth}{@{}L{35mm}Y@{}}\toprule
+Standar & Bukti, batas dan keputusan\\\midrule
+Landasan empiris & $G$, energi diam, skala waktu dan respons adalah besaran operasional. Uji bagian 16--17 memakai NIST dan PDG. Identitas sel fisik, penggerak dan sensor belum ditunjukkan. Dukungan empiris pada dinamika internal masih terbatas.\\
+Ketelitian matematis & Rank, faktorisasi, resolven, klasifikasi tepi, hukum tiga garis, energi transfer dan batas rasio diturunkan pada domain eksplisit. Bukti memakai lema P1 yang disertakan. Hubungan dengan aksi medan dan pilihan keadaan tetap belum lengkap.\\
+Koherensi fisik & Potensial positif pada kontras, stabilitas dan neraca memperhitungkan energi graf serta kerja loncatan. Energi aktivasi, muatan dan spin belum memiliki konstruksi bersama. Menafsirkan faktor lipatan besar sebagai energi menuntut sumber.\\
+Keandalan komputasi & Dua presisi untuk skala, matriks simbolik, perhitungan kombinatorial independen, 130 koefisien rasional, eksponensial dan integrasi adaptif. Verifikasi terbatas pada model yang didefinisikan dan titik uji numerik yang dirinci.\\
+Falsifiabilitas empiris & Hipotesis tiga garis dan dua pembacaan kehilangan memiliki kondisi penolakan. Beberapa gabungan premis ditolak. Identitas nol respons dan jam dapat diuji pada sistem dengan preparasi yang sesuai. Belum ada pengamatan sel TBP yang memverifikasinya.\\\bottomrule
+\end{tabularx}\finishT
+\hd{Empat jenis kesimpulan}
+\textbf{Kontradiksi eksak.} Kehilangan netral bersama tidak dapat identik dengan pengurangan rotasional lama. Kontradiksi muncul ketika dua pernyataan itu dipasang sekaligus. Ada solusi eksplisit bagi sistem dinamis sendiri.
+ 
+\textbf{Kegagalan pengamatan tertentu.} Tiga garis lengkap sebagai tiga lepton serta rumus energi di bagian 17 dengan salah satu acuan yang disebut tidak cocok dalam kotak masukan.
+ 
+\textbf{Derivasi belum lengkap.} Penentuan $\xi$, $T_c$ dalam satuan alam, sumber eksitasi dan identitas partikel memerlukan informasi yang tidak disediakan oleh hitungan geometri.
+ 
+\textbf{Keterbatasan pengujian.} Ketidakpastian teori dan protokol deteksi sel belum tersedia. Tabel ketidakpastian eksperimen tidak mengukur keduanya. Tidak ada angka persentase keberhasilan untuk fondasi secara keseluruhan.
+\endgroup
+\sheet{19}{PROGRAM TERBATAS}{Uji pembeda dan kriteria penghentian}
+\begingroup\nosplit
+\hd{Apa yang masih dapat diuji tanpa pasang parameter?}
+\key{1 \quad Jam dan geometri.} Tetapkan lebih dahulu pembagian kanal, kalibrasi waktu dan syarat batas. Di awal kontak, uji $F_4 F_0/F_2^2$ dan kesamaan $\gamma$ serta $\om$ antarsektor. Gunakan prediksi awal untuk memeriksa frekuensi bebas sesudah pelepasan. Penyimpangan yang bertahan melampaui resolusi dan galat turunan menolak realisasi pengukuran ini.
+ 
+\key{2 \quad Dua pembacaan.} Uji rasio kuadrat nol terhadap kutub bawah, $7/5$ dan $3/2$, pada kondisi yang sama. Ukur empat bacaan lokal dan respons sefase secara terpisah. Jika kehilangan sensor membuat suatu garis tidak teramati, tunda kesimpulan tiga garis sampai ada batas sensitivitas atas bobot yang hilang.
+ 
+\key{3 \quad Transfer.} Ukur energi awal dan energi bulk akhir untuk dua persiapan. Pastikan redaman bersama secara independen dan lacak kerja pengubah. Hanya dengan syarat ini rasio kehilangan di luar $(1/5,5)$ menolak kelas netral. Uji energi graf secara terpisah agar fluks radiasi tidak tertukar dengan energi yang ditinggalkan pada graf.
+\hd{Keputusan berhenti}
+\beginT
+\begin{tabularx}{\linewidth}{@{}L{31mm}Y@{}}\toprule
+Submasalah & Keputusan dan syarat untuk membuka kembali\\\midrule
+Normalisasi & Pertahankan $E$ sebagai acuan bebas. Lanjut bila ada jam atau besaran berdimensi independen dan alasan fisik menghubungkannya dengan sel. Nilai $G$ terukur tidak dijadikan kalibrasi.\\
+Spektrum & Pertahankan operator dan bobot. Lanjut ke partikel bila aksi atau simetri menentukan representasi, cara membaca mode dan sumber eksitasi tanpa memakai massa sasaran.\\
+Energi lipatan & Hentikan identifikasi yang sudah terbantah. Buka kembali jika terdapat neraca aktivasi mikroskopis atau hukum kerja kontak independen dengan prediksi pembeda.\\
+Ketepatan batas & Tidak mengoptimalkan angka lima. Batas tersebut sudah memisahkan hipotesis yang diuji. Rapatnya grid tidak menambah cakupan bukti.\\\bottomrule
+\end{tabularx}\finishT
+\note{P2 mempersempit asal skala menjadi masalah pemilihan standar energi dan hubungan energi dengan jam. Ia memberi spektrum osilasi, spektrum kuanta bersyarat dan uji transfer. Penetapan massa absolut partikel dari prinsip pertama masih terbuka.}
+\endgroup
+\sheet{A}{LAMPIRAN \quad / \quad DISPOSISI}{Perubahan terhadap P1}
+\begingroup\nosplit
+Nomor di kolom kiri mengikuti 198 butir \texttt{parent/assumptions.psv}. Kode ini berbeda dari kode persoalan pada \texttt{parent/residuals.psv}. Lengkapnya lihat \texttt{data/decisions.psv} dan \texttt{data/residuals\_P2.psv}.
+\beginT
+\begin{tabularx}{\linewidth}{@{}L{29mm}L{30mm}Y@{}}\toprule
+Butir sumber & Putusan P2 & Alasan dan lingkup\\\midrule
+A08--14, A18--21 & Pertahankan dan pisahkan & Geometri menghasilkan $\lambda,h$ setelah aturan respons dipilih. Nilai 1 GeV tetap normalisasi historis.\\
+B14--16, G01--05 & Gabungkan bersyarat & Produk kompensasi menjadi $\DG$. Limit Einstein memakai $bG=1/(8\pi)$ dalam satuan alami.\\
+C06--09, D02 & Sederhanakan & Dua impedansi memengaruhi gerak lewat jumlah. Data gaya awal cukup mengidentifikasi $\gamma,\om$ dalam kelas tertentu.\\
+D01--08 & Pertahankan & Pemetaan insidensi menentukan faktorisasi energi. Klasifikasi bobot tak seragam adalah uji batas lingkup.\\
+D10--15, D21--23 & Sederhanakan & Hanya butuh monotoni faktor, stabilitas hapus-total, kontinuitas kanan dan kenetralan lokal untuk teorema bagian 13. Tidak perlu lintasan tunggal.\\
+D16--19 & Pisahkan & Penggerak, pembacaan dan persiapan menentukan bobot yang berbeda. Energi satu adalah normalisasi.\\
+D24, F01--05 & Pisahkan & Tangga kuanta dan tangga awal V2.2 dapat dihubungkan secara bersyarat. Tidak ada kaidah memilih pasangan bilangan.\\
+F06--10c & Eliminasi persamaan identifikasi & Rasio pengurangan selalu lebih dari lima. Rumus historis dipertahankan untuk pembanding.\\
+F11--19, Q11--17 & Pisahkan & Pusat lipatan, anggaran energi dan suku dasar proton adalah premis independen pada uji massa.\\
+E10--11, E17--18 & Pisahkan & QCD dua loop hanya kontrol dimensi. Z berfungsi sebagai satu uji alternatif.\\\bottomrule\end{tabularx}\finishT
+\hd{Yang tidak berubah}
+Keputusan P1 lain tetap tercatat di berkas induk. Tidak ada koreksi balik ke baseline, V2, V2.1, V2.2 atau P1. Ketujuh penelitian fenomenologi berada di luar perubahan. Ambang $R/E$ dan nilai nominal $215.111\GeV$ tetap terdefinisi. Manifestasi sebagai peristiwa dan status validasinya tidak ditentukan oleh analisis ini.
+\endgroup
+\linespread{1.12}\selectfont\sheet{B}{LAMPIRAN \quad / \quad ANGKA}{Perbandingan dengan acuan yang sama}
+\begingroup\nosplit
+Angka cetak asli dipertahankan. Kolom P1 memakai $A_*=137.036$ dan $E=1\GeV$ agar rumus dapat diulang persis. V2.2 memakai nilai lokal untuk elektron yang dicetak. P2 menghitung ulang kolom P1 sebagai pembanding. Tanda kosong untuk massa baru menyatakan bahwa pemetaan ke partikel tersebut belum diturunkan.
+\beginT
+\begin{tabularx}{\linewidth}{@{}Yrrrrr@{}}\toprule
+Besaran & Pra-V2 & V2.2 & P1 bersyarat & P2 baru & Acuan\\\midrule
+$R$ &215.111&215.111111&215.111111&$\lambda E$& ---\\
+$Z$ &91.187047&91.187047&91.187047&---&91.1879\\
+$W$ &80.377798&80.37779812&80.377798&---&80.3625\\
+$H$ &125.222222&125.222222&125.222222&---&125.13\\
+$m_e$ &0.510999&0.51099916471&0.51099916164&---&0.51099895069\\
+$m_\mu$ &105.661421&105.66142115&105.66142115&---&105.6583755\\
+$m_\tau$ &1776.719999&1776.71999927&1776.71999927&---&1776.93\\
+$m_p$ &938.2621&938.262127&938.262127&---&938.27208943\\
+$G$ &6.67126&6.671256&6.67125609&---&6.67430\\\bottomrule
+\end{tabularx}\finishT
+\fine{Empat baris pertama dalam GeV. Empat energi diam dalam MeV. $G$ dalam $10^{-11}\,\mathrm{m^3\,kg^{-1}\,s^{-2}}$. Tabel lengkap 111 baris ada pada \texttt{results/comparison111.csv}.}
+\hd{Uji gravitasi tanpa menentukan skala}
+Gunakan $\alphag(i)=\DG q_i^2$ dari bagian 04 dengan koefisien historis $q_i=m_i/E$. Bandingkan dengan $G_{\rm lab}m_{i,\rm lab}^2/(\hbar c^5)$. Semua nilai tak berdimensi. Selisih dalam ppm dihitung dengan $10^6(\text{model}/\text{acuan}-1)$.
+\beginT
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}\toprule
+Saluran & Model & Acuan & Selisih ppm & Dalam kotak $5u$\\\midrule
+Elektron & $1.7510119\,10^{-45}$ & $1.7518094\,10^{-45}$ & -455.24 & Tidak \\
+Muon & $7.4865481\,10^{-41}$ & $7.4895322\,10^{-41}$ & -398.44 & Tidak \\
+Tau & $2.1168335\,10^{-38}$ & $2.1183000\,10^{-38}$ & -692.31 & Tidak \\
+Proton & $5.9033305\,10^{-39}$ & $5.9061494\,10^{-39}$ & -477.29 & Tidak \\
+Z & $5.5759007\,10^{-35}$ & $5.5785492\,10^{-35}$ & -474.76 & Tidak \\
+W & $4.3323241\,10^{-35}$ & $4.3326511\,10^{-35}$ & -75.47 & Ya \\
+H & $1.0515055\,10^{-34}$ & $1.0504363\,10^{-34}$ & +1017.83 & Ya \\
+\bottomrule\end{tabularx}\finishT
+Kesamaan skala menyeluruh tidak dapat memperbaiki selisih rasio ini. Sebagai contoh, pasangan kompensasi dan koefisien Z tidak sesuai dengan kotak yang diuji. Yang diuji adalah gabungannya. W dan H masih masuk rentang ini, sehingga kontrol tersebut belum membedakannya. Korelasi melalui $G$ melarang penjumlahan naif hasil antarbaris.
+\endgroup
+\sheet{C}{LAMPIRAN \quad / \quad EVIDENSI}{Sumber dan konvensi pengujian}
+\begingroup\nosplit
+\hd{Induk yang digunakan}
+\textbf{Cefiyana, The Connecting Thread Theory.} Arsip sumber memuat baseline, tahap 1--13, V2 sampai V2.2 dan tujuh studi terpisah. P2 melanjutkan P1 dengan memakai hasil audit sebelumnya, khususnya P1 bagian 03--10b, 12--16 dan lampiran asumsi. Untuk riwayat, tahap 5 membahas penguncian, tahap 7 empat jangkar dan tahap 10--13 irreversibilitas, kanal, aksi dan sumber. Dalam V2.2 lihat persamaan 1--3, 17a dan lanjutan, 34--39, 53--62 serta penerapan koreksi proton. Berkas induk terpilih disalin utuh ke direktori \texttt{parent}.
+\fine{SHA-256 arsip utama\quad\texttt{ce9b5344037ad807821ca5de03e8de81a29eb061acf8114d51e61d575038ba1a}}
+\fine{SHA-256 paket P1\quad\texttt{6ad33207854fc44d3a6fd58c1d6a575008f4ab3ac04e6de32c12e4a9c28d40cc}}
+\hd{Masukan yang diuji}
+\beginT
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}\toprule
+Besaran & Nilai pusat & Ketidakpastian $u$ & Sumber\\\midrule
+Elektron, MeV &0.51099895069&0.00000000016&N\\
+Muon, MeV &105.6583755&0.0000023&N\\
+Tau, MeV &1776.93&0.09&L\\
+Proton, MeV &938.27208943&0.00000029&N\\
+$G$ dalam $10^{-11}$ SI &6.67430&0.00015&N\\
+Z, GeV &91.1879&0.0020&B\\
+W, GeV &80.3625&0.0077&W\\
+Higgs, GeV &125.13&0.11&B\\\bottomrule
+\end{tabularx}\finishT
+\key{N}\quad P. J. Mohr dkk., \href{https://physics.nist.gov/cuu/pdf/all.pdf}{CODATA 2022, tabel NIST}, \emph{Rev. Mod. Phys.} 97, 025002 (2025). Gunakan $c=299792458\,\mathrm{m/s}$, $h_{\rm P}=6.62607015\,10^{-34}\,\mathrm{J\,s}$, $\hbar=h_{\rm P}/(2\pi)$, $1\GeV=1.602176634\,10^{-10}\,\mathrm J$.
+ 
+\key{L, B}\quad F. Takahashi dkk., Particle Data Group, \emph{Int. J. Mod. Phys. A} 41, 2630011 (2026). Tabel \href{https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf}{lepton} dan \href{https://pdg.lbl.gov/2026/tables/rpp2026-sum-gauge-higgs-bosons.pdf}{boson gauge dan Higgs}. Z memakai definisi lebar berjalan.
+ 
+\key{W, Q}\quad PDG 2026, \href{https://pdg.lbl.gov/2026/reviews/rpp2026-rev-w-mass.pdf}{tinjauan 54, gambar 54.1}, rerata tanpa CDF Run II. \href{https://pdg.lbl.gov/2026/reviews/rpp2026-rev-qcd.pdf}{Tinjauan 9, QCD}, bagian evolusi kopling kuat. Konvensi dan pemotongan dua loop dicantumkan di bagian 04.
+ 
+Kotak $5u$ adalah uji sensitivitas dengan setiap masukan berubah dalam intervalnya. Ia tidak mengandaikan independensi, distribusi Gaussian, atau probabilitas cakupan tertentu. Data telah diketahui sebelum P2. Uji ini retrospektif. Pemisahan kode perhitungan dan kode pembanding bisa diaudit. Peneliti telah mengenal angka rujukan sebelum pengujian.
+\endgroup
+\sheet{D}{LAMPIRAN \quad / \quad REPRODUKSI}{Cara mengulang hasil}
+\begingroup\nosplit
+\hd{Urutan yang dapat diperiksa}
+Dari direktori hasil ekstraksi, pasang paket di \texttt{requirements.txt} dalam lingkungan Python tersendiri. Jalankan \texttt{python run.py}. Skrip memeriksa sidik jari berkas induk yang dipakai, lalu membangun kembali hasil. Seluruh komputasi ilmiah setelah pemasangan berjalan tanpa jaringan. Untuk menghasilkan PDF dari sumber mandiri, jalankan XeLaTeX dua kali pada \texttt{TBP\_Pemurnian\_P2.tex}.
+\beginT
+\begin{tabularx}{\linewidth}{@{}L{36mm}Y@{}}\toprule
+Skrip dalam \texttt{code/} & Verifikasi dan hasil\\\midrule
+\texttt{scale.py} & Rank logaritmik, basis kernel, turunan gaya, dimensi SI, fungsi beta dan 18 rasio. Dua presisi 55 dan 100 digit.\\
+\texttt{clock.py} & Determinan Wronski, dua belas momen satu kanal dan empat momen dua kanal. Uji 18 kondisi sintetis dengan 95 digit dan gangguan masukan.\\
+\texttt{factor.py} & Gram, spektrum bertanda, dimensi kernel, persamaan gerak dan norma energi pada 52 koordinat.\\
+\texttt{spectrum.py} & Rank kendala sisi, perluasan permutasi, 4487 pola dukungan abstrak dan contoh proyektor eksak termasuk kontrol negatif.\\
+\texttt{ladder.py} & Menghitung 91 pasangan hingga $r+s=12$ dengan enumerasi per mode dan koefisien kombinatorial. Batas enumerasi hanya untuk uji.\\
+\texttt{loss\_bound.py} & Polinom dalam pecahan eksak. Simpan 14 blok Bernstein dan 130 koefisien dengan pembilang dan penyebut. Integrasi dalam dua urutan.\\
+\texttt{controls.py} & 20 kontrol langsung, 107 catatan P1, 68 nilai kuadratur, resolven dan kontrol loncatan dengan kerja positif.\\
+\texttt{compare.py} & Satu-satunya tahap hitung yang memuat tabel pengamatan. Uji sudut kotak, batas rasional proton dan perbandingan historis.\\
+\texttt{render.py} & Memasukkan hasil tabel ke sumber naskah tanpa mengubah persamaan.\\\bottomrule
+\end{tabularx}\finishT
+\hd{Batas reproduksi}
+Pemeriksaan eksak tidak bergantung pada urutan pembulatan. Galat titik apung kecil bisa berubah menurut pustaka numerik. Syarat lulus pada kode memakai toleransi yang dinyatakan. Hash berlaku untuk salinan yang dibagikan. Kompilasi ulang PDF dapat mengubah metadata, font, dan pemenggalan baris. Peta berkas dan pengujian tambahan tercantum di \texttt{README.md}.
+\vfill
+\note{\textbf{Kriteria penerimaan.} Teorema diterima pada premis yang dinyatakan jika pembuktiannya lengkap dan kontrol independen sesuai. Menetapkan suatu partikel memerlukan tambahan bukti fisik. Kedua putusan dipisahkan dalam paket ini.}
+\endgroup
+\end{document}

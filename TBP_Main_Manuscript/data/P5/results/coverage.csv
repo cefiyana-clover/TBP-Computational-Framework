@@ -1,0 +1,5 @@
+stage,multiple,G_source,edges,min_count,all_min_sets,min_retaining_G,conflicts_gravity
+P5_history_only,1,NIST_CODATA,18,5,l1 l2 l3 pro Z / l1 l2 l3 W G / l2 l3 pro W G,5,l1 l2 l3 pro Z
+P5_history_only,1,BIPM_at_NIST,18,5,l1 l2 l3 pro Z / l1 l2 l3 W G / l2 l3 pro W G,5,l1 l2 l3 pro Z
+P5_history_only,5,NIST_CODATA,8,3,l1 l2 G / l1 pro G / l2 pro G,5,l1 l2 l3 pro Z
+P5_history_only,5,BIPM_at_NIST,6,3,l1 l2 pro / l1 l2 G / l1 pro G / l2 pro G,3,l1 l2 pro

@@ -1,0 +1,81 @@
+{
+  "python": "3.12.16",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "threads": 1,
+  "steps": [
+    {
+      "file": "legacy.py",
+      "sha256": "6faca53ab1546babbe162cdd465f39e61aa01fbd9bcba6019ce0434c1bc56d82",
+      "status": "OK",
+      "output": "Historical records: M5 cells 674 1/64 64 no gap. Reference copies and non-phenomenological master hashes verified."
+    },
+    {
+      "file": "exact.py",
+      "sha256": "2190c151c16b23f09b9e5f6ceb4ff1a543c291ac0ba3121aa8411ce80c5f97f1",
+      "status": "OK",
+      "output": "59 exact checks [{'nu': 6, 'k': 12, 'integral_bound': '7178450951565230956463049182599288558951150099/175929600000000000000000000000000000000000000000', 'integral_decimal': 0.04080297432362281, 'cap': '40803/1000000', 'stronger_exact': '78388240441/122448905329', 'stronger_decimal': 0.6401710185189793, 'guarantee': '6401/10000', 'lower_rational': '3212952285841/5999996361121', 'lower': 0.5354923724054914, 'cos_upper': -0.005732835803624509}, {'nu': 12, 'k': 16, 'integral_bound': '24290981640286496708464656509834424055730117/812175000000000000000000000000000000000000000', 'integral_decimal': 0.02990855621052913, 'cap': '149543/5000000', 'stronger_exact': '222839720385489/299999893455025', 'stronger_decimal': 0.7427993317567507, 'guarantee': '7427/10000', 'lower_rational': '6698142557929/11999995738201', 'lower': 0.558178744731218, 'cos_upper': -0.5796452894754021}]"
+    },
+    {
+      "file": "compare.py",
+      "sha256": "3382504795e1375b3ad966feb41616209e1a8725a9f16ee6e4c9fe789f2fff11",
+      "status": "OK",
+      "output": "111 quantities; 39 comparison rows."
+    },
+    {
+      "file": "map.py",
+      "sha256": "4669836f3ce0fbcb65a62e5128b8ed2fbf210d43ea5d5550153f5b4fb0ec461b",
+      "status": "OK",
+      "output": "564 94 22 198 Counter({'X': 105, 'G': 30, 'P': 26, 'S': 21, 'E': 16}) Counter({'P': 88, 'H': 55, 'U': 35, 'K': 10, 'D': 10})"
+    },
+    {
+      "file": "symbolic.py",
+      "sha256": "cd7b0d0dd009ca4366260e30b0ba655dbcf6845f275bf97be19a362d6c57d287",
+      "status": "OK",
+      "output": "Scaling Counter({0: 55, 1: 51, 2: 3, -2: 2}) sensitive to A ['L1', 'C1', 'dec1', 'dec2', 'dec3', 'l1', 'l2', 'l3', 'pair', 'pairgap', 'e2', 'nu1', 'nu2', 'nu3', 'nu21', 'nu31', 'nu32', 'mu_e', 'p_e', 'mu_p', 'slope', 'chiS'] Lyapunov (g**4 + 6*g**2 + 9)/(g**4 + 12*g**2 + 3)"
+    },
+    {
+      "file": "contact.py",
+      "sha256": "c60600da6c30e8803ec87e798bd0b0d7366bed049eca0623b6dd75ddd48c861d",
+      "status": "OK",
+      "output": "{'max_stage11': {'g': 0.0, 'w': 0.0, 't0': np.float64(2.2037927038809357e-13), 'T': np.float64(4.318767565791859e-14), 'W1': np.float64(3.13915560212763e-14), 'W2': np.float64(9.076073226310655e-14), 'EB1': np.float64(1.758593271006248e-13), 'EB2': np.float64(5.1140203183308586e-12), 'EB': np.float64(5.1432191838785e-12), 'EG': np.float64(4.969358258222201e-13), 'rad': np.float64(3.5235703244040906e-14), 'intC': np.float64(4.0592529337857286e-15), 'intD': np.float64(4.175479406676175e-15), 'X21': np.float64(1.6632897316404271e-13)}, 'max_stage13': [7.382983113757291e-14, 3.9968028886505635e-14], 'samples': 68, 'min_EB': np.float64(0.7000556047529293), 'max_energy': np.float64(5.5390136921573685e-12), 'max_balance': np.float64(5.538347558342593e-12), 'max_RK45': np.float64(4.4423020817419e-10), 'max_Radau': np.float64(5.331290964250002e-12), 'max_reconstruction': np.float64(1.0769163338864018e-13), 'negative_control': np.float64(0.003963355725966802)}"
+    },
+    {
+      "file": "full.py",
+      "sha256": "a5359457aba936e0700fd5d24d622826ee5d1ef1da1e656db6b233d5c9908554",
+      "status": "OK",
+      "output": "Full-site checks 8 {'error_T': 3.0531133177191805e-14, 'error_t0': 3.0531133177191805e-14, 'error_EG': 1.1081413564539844e-13, 'error_EB': 1.6547874182037958e-12, 'contact_work_abs': 1.0824674490095276e-15}"
+    },
+    {
+      "file": "check_extra.py",
+      "sha256": "d64524675792235c122575281690af4fc20dae8e1f628f112cc13b4616708974",
+      "status": "OK",
+      "output": "{'max_signed_work_error': np.float64(7.66053886991358e-14), 'jet6': ['4/3', '13/6'], 'fixed6': 1.3751299820285956e-26, 'jet12': ['10/9', '37/18'], 'fixed12': 1.414282608368272e-26}"
+    },
+    {
+      "file": "render.py",
+      "sha256": "a224109dee416093ea82fa160a04f0cd039354e34ae17c0d3ec1165d51d65abd",
+      "status": "OK",
+      "output": ""
+    }
+  ],
+  "row_count": {
+    "full52": 8,
+    "numerics": 111,
+    "contact39": 39,
+    "signed_work": 39,
+    "stage13_events": 13,
+    "stage11_errors": 39,
+    "extended": 68,
+    "convergence": 8,
+    "scale": 111,
+    "decisions": 198,
+    "nodes": 116,
+    "edges": 564
+  },
+  "status": "OK"
+}

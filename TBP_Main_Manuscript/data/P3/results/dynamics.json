@@ -1,0 +1,15 @@
+{
+  "Eigen_error": 1.2434497875801753e-14,
+  "full_controls": 36,
+  "fine": {
+    "energy_error_rel": 2.0155671871934287e-12,
+    "charge_error_scaled": 3.5564360336653487e-13,
+    "expm_error_rel": 6.134474296869511e-13
+  },
+  "max_resolvent_error": 1.006981165119214e-10,
+  "jump_work": -18.84172153113208,
+  "kinetic_counterexample": [
+    1.0000525696017348,
+    6.003787918613753
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "compiler": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+  "options": [
+    "-no-shell-escape",
+    "-halt-on-error",
+    "-interaction=nonstopmode"
+  ],
+  "runs": 3,
+  "paper": "A4",
+  "columns": 2,
+  "pages": 38,
+  "numbered_sections": 10,
+  "bookmarks": 55,
+  "links_internal_resolved": 220,
+  "links_total": 251,
+  "citations_in_bibliography": 41,
+  "original_numbered_equations_retained": 94,
+  "original_main_equations": 85,
+  "new_numbered_equations": 17,
+  "figures": 6,
+  "overfull": 0,
+  "undefined_references": 0,
+  "warnings": [
+    "Package epstopdf Warning: Shell escape feature is not enabled."
+  ],
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "matplotlib": "3.10.8",
+    "pymupdf": "1.26.6"
+  },
+  "pdf_sha256": "d4d00dd0fc7cf57ea7c2179d68c047fc06ee93213b826d23b79bd0fb37194071"
+}

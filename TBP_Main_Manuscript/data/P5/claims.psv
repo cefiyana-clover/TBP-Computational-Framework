@@ -1,0 +1,16 @@
+id|depends|tema|P5|batas|bukti
+K01|D01 D02|Asal arsitektur|Empat label memberi enam pasangan dan operator kontras|Tidak memaksa enam dimensi ruang-waktu|03 dan P2
+K02|D03|Hlim dan koreksi|Gunakan h=1/528 sebagai masukan P3 dan rho=36/19009 sebagai konsekuensi eliminasi|Jangan menyebut deret itu perhitungan loop QFT|03 dan P3
+K03|D04 D05|Lingkungan|Dua jalur memberi redaman jumlah sebelum gema pertama|Gunakan memori sesudahnya|04
+K04|D06 D08|Penahanan|Kontak positif memungkinkan mode energi hingga pada syarat fase tepat|Satu panjang ideal tidak menahan dua sektor eksak sekaligus|05–07 dan resonances.csv
+K05|D07 D18|Muatan|Rotasi internal C memberi batas energi yang dapat dicapai|Pisahkan dari spin, muatan listrik dan generasi|06 dan P4
+K06|D09 D10|Pembentukan|Satu perubahan kontak dan pulsa dua tahap menghasilkan keadaan tertahan|Persiapan klasik dari luar. Laporkan biaya sumber dan keadaan awal|08–11 dan capture.csv
+K07|D11|Respons|Bobot, fase dan laju kebocoran harus cocok pada kondisi sama|Pisahkan galat panjang dan rugi ujung|12–13, 23B, poles.csv dan link.csv
+K08|D12 D13|Perubahan kuantum|Kerja positif pada keadaan dasar berkorelasi. Faktor proyeksi identik pada dua rasio|Tidak menghasilkan satu keadaan Fock murni secara otomatis|14–16 dan occupation.csv
+K09|D14|Ukuran internal|Akar keseimbangan bergantung pada ujung dan jumlah kontras|Belum ada mekanika dinding atau stabilitas radius|17–18 dan balance.csv
+K10|D15|Ruang luar|Diperoleh batas tajam energi pada lebar tetap untuk kontrol bebas|Tidak menyangkal konsep partikel kuantum|19–20 dan space.csv
+K11|D16|Normalisasi|Energi dikali waktu gema terikat fase|Detik atau GeV memerlukan masukan baru|21 dan dilation.csv
+K12|D17 D18|Spektrum|Sajikan celah internal secara terpisah dari angka lama|Kolom identitas tetap kosong dan konflik rasio tetap terlihat|22 dan comparison111.csv
+K13|D01 D16|B41|Pertahankan 1936/9 dan 215.111 GeV pada acuan nominal|Ambang, normalisasi, manifestasi serta validasi adalah empat pernyataan berbeda|24 dan protected.csv
+K14|D11 D19|Uji fisik|Ukur waktu gema, impedansi dan batas secara independen lalu uji fase, bobot dan lebar|Tidak ada pengukuran khusus sel TBP di paket ini|Lampiran C
+K15|D19 D20|Cakupan utama|Pola pemindahan dan penahanan terbukti bersyarat|H1, H2, H3 tidak memberi tiga bukti empiris independen|23–24

@@ -1,0 +1,52 @@
+source|class|premises|argument|decision
+V0 IV, V22 3|L|Dua proyektor pelengkap pada ruang 36|Rank menjumlah ke 36. Dualitas tidak menggandakan salinan.|Pertahankan independensi blok sebagai masukan.
+06 h3-5|M|Bidang terorientasi dari 4D dan dualitas terinduksi|Satu deformasi menghasilkan pasangan bergantung. Gabungan kiri berdimensi 26, bukan dua blok bebas.|Tidak mengenai insidensi pasangan tanpa orientasi.
+06 h5|M|Rotasi warna penuh sebagai transformasi situs dan kernel Laplacian terhubung tetap|Garis seragam harus invarian. Rotasi diagonal dengan tanda minus pada dua warna mengubah larik seragam menjadi larik tak seragam.|Warna pada serat tetap mungkin.
+06 h7|M|Subruang bidang 16 dipertahankan Laplacian skalar terhubung|Proyektor pada kernel harus nol atau identitas. Matriks seragam bertumpang tindih tetapi di luar ruang bidang.|Untuk graf khusus perlu rentang 1+9+16. Tidak mengenai kontak D06.
+06 h9|M|Satu triplet per situs dan tautan SU(3) bantu tanpa inersia|Variasi bebas tautan mematikan turunan energi arah warna pada tepi.|Tidak melarang tautan dinamis.
+V22 4, 12 h3-4, 13 h5|L|Normalisasi sektor tunggal menentukan sumber semua keadaan|Dua determinan probe tidak nol dan Jacobian momen generik tak nol.|Aksi belum menentukan gaya total, tidak perlu mendalilkan gaya unik.
+V0 11, V22 11|M|Arah material diambil dari gradien gangguan|Tanda berubah pada kecepatan negatif dan singular di nol.|Gunakan waktu material tetap di sel.
+V22 5, 01 h9|M|Gerbang Lorentz menjadi cutoff seluruh momentum|Empat-momentum spacelike lolos untuk semua besar spasial. Rotasi Wick memberi tanda plus.|Batas massa riil tetap ada.
+01 h9|M|Bola tajam adalah kovarians fisik bebas positif refleksi|Suku batas Fourier berosilasi seperti sinus dibagi waktu, menjadi negatif.|Boleh sebagai regulator hitung tersendiri.
+V22 5|M|Semua integral pada bola berhingga|Pangkat minus empat masih memberi log inframerah.|Pertahankan syarat integrabilitas.
+01 h8|M|Hanya kontraksi proyektor positif rank dua sebagai aksi skalar|Nilai eigen spasial K terbesar setidaknya C00. Hamiltonian tidak koersif.|Pisahkan pembacaan dari kinetika.
+06 h10|M|Gerbang bergantung kecepatan, lintasan mulus melintas transversal|Variasi nilai dan gradien bebas memaksa rapat dan momentum cocok. Pada contoh V tak nol kedua rapat identik.|Tidak membuktikan mustahilnya seluruh antarmuka.
+V22 84|L|Arus campuran selalu B kali Eproj|Stres internal diag(0,-1) gagal menghasilkan baris pertama nonnol.|Pertahankan arus langsung dan syarat citra.
+V22 84-85|L|Ruang internal kompak tertutup menyerap terus|Integral divergensi nol. Kopling dua tingkat juga dapat mengembalikan probabilitas.|Definisikan subsistem dan batas.
+V22 85|L|Gerbang menentukan kuat transfer, unitaritas, mikrokausalitas|Reskala P memberi kontraksi berbeda. Evolusi uniter saja tidak menghitung komutator spacelike.|Tiga masalah terbuka berlainan.
+V22 36|M|Satu pusat skalar saat label tumpang tindih|Kuadrat lengkap menyisakan varians positif kecuali semua pusat sama.|Gunakan evaluasi per label jika diperlukan.
+V22 VIII|E|Muon dan proton, A positif, semua skala bersama|Batas bawah rasio di atas CODATA bahkan saat tanda balik dibalik.|Tolak identifikasi simultan, bukan satu massa pilihan.
+01 h3, 05 h14|E|Lipatan tetap dan garis bersama tiga lepton|Kollinearitas gagal pada kotak lima kali termasuk A lokal.|Perubahan proton saja tidak cukup.
+01 h4, 03 h7|E|Ekor proton dibatasi rasio q/36 atau relaksasi pasif|Deret geometris terbatas. Minimum pasif tidak melebihi nilai uji tanpa relaksasi.|Hanya kelas dengan batas koefisien tersebut.
+01 h4-5|E|Campuran kutub positif turun dengan g(0)=h|Batas bawah skala dari elektron dan muon melebihi batas atas dari g muon.|Bebas intersep mengubah kelas. Jangan gunakan inversi.
+01 h5,17|M|Satu kutub atau dua grup graf berspektrum rasio dua pada inversi lama|Rasio penurunan antartitik tidak tersedia dalam rentang waktu respons tersebut.|Pernyataan keberadaan berbasis data bukan derivasi maju.
+02 h2-5|E|Pulsa eksponensial, skala nominal, sumber situs dan pasangan dengan s naik|Resolven memberi respons monoton. Urutan yang diminta data memiliki puncak interior.|Pembatasan pada kelas sumber, tidak memaksa mekanisme ketiga.
+02 h6-10|E|Cabang pulsa dengan syarat kuat atau komponen langsung minimal|Batas Jensen campuran positif dan batas skala membatasi tau. Tiga parameter hasil invers tidak independen.|Jangan transfer ke kontak bebas.
+03 h3-5|M|Normalisasi dan simetri memilih koefisien sumber|Dua persiapan sah memberi momen berbeda. Satu pelepasan memberi kekakuan e dan mu terpisah.|Pertahankan ketergantungan persiapan.
+03 h6-8|E|Campuran diskret j/88 dengan bobot energi sama|89 pembagian gagal di skala nominal. Blok 36 pada versi longgar memerlukan spektrum proton di luar graf simetris teruji.|Tidak melarang kapasitas 88.
+03 h9-11|M|Paket satu energi dan pulsa p=u menutup energi lipatan|Cauchy berbobot menuntut masukan lebih besar dari satu paket. Pelepasan energi potensial memerlukan persiapan.|Bukan larangan umum pengikatan.
+04 h7-13|M|Dua masukan batas independen selalu menggerakkan graf|Satu kombinasi ortogonal tidak memberi gaya. Gramian terbatas dan durasi pendek membatasi energi terisi.|Rank dan durasi bergantung kontak.
+04 h14-17|M|Dua rekaman dengan impedansi sebanding memberi dua amplitudo bebas|Profil sebanding memberi rank satu. Jembatan Gram khusus juga terbatas oleh hipotesis spektrum dan urutan.|Bukan larangan dua jalur fisik.
+04 h15-16|E|Pertukaran pasangan dan satu parameter untuk semua massa|Kelayakan bergantung skala, kotak uji, pilihan A dan aturan proton.|Jangan jadikan kecocokan parsial kalibrasi.
+05 h9-13|E|Hukum penguncian tahap lima, graf dan proton bersama, semua kappa positif|Sertifikat membagi domain tengah 674 sel dan dua ekor. Enam sel lolos rasio tetapi gagal syarat tau dua kali.|Batas bergantung aturan pembentukan dan kotak. Bukan kegagalan kontak V2.2.
+05 h14|E|Campuran positif eksponensial dalam label linier|Log cembung oleh Hoelder. Batas tau lebih tinggi dari kotak acuan.|Tidak melarang interferensi fase atau waktu berbeda.
+06 h11-14|M|Momen sumber diagonal khusus dalam konvensi tahap III|Kombinasi 3C+5D lenyap pada kelas itu. Peta lain mengubah proyeksi.|Jangan pindahkan definisi koefisien tanpa transformasi.
+07 h3-6|L|Empat jangkar selalu menutup dinamika lokal atau selalu menentukan rho|Rank 3 dan 4 per sisi memberi 14 koordinat jangkauan. Eliminasi memberi memori.|Satu persiapan hanya memerlukan dua pasangan.
+07 h7-8|M|Satu bentuk waktu untuk pengisian tanpa pantulan|Respons dinamis dua sektor berbeda. Bentuk tunggal memilih seragam. Dukungan campuran tertentu perlu 32 situs.|Bebaskan batas persiapan bila bukan bagian uji.
+07 h9-10|M|Persiapan dari diam melalui satu atau dua situs graf|Satu situs mengisi satu elemen blok kontras ganda. Dukungan perlu setidaknya tiga, tujuh untuk keluarga campuran yang dijabarkan.|Bukan batas pada keadaan awal yang diberikan.
+07 h11-14, 08 h4-6|M|Sinkronisasi sesaat sudah menghentikan kerja dan membuat semua kanal positif|Nol komponen, nol kerja interaksi dan nol daya berbeda. Untuk satu jangkar D/C di sinkronisasi minus tiga perlima pada kontrol tetap.|Jangan menyamakan kriteria.
+08 h7-9, V22 17b|M|Redaman dengan kontak tetap menghentikan radiasi dan menyimpan mode positif|Determinan evolusi tak nol. Invariansi gerak tanpa rugi menuntut mode tak terlihat yang absen.|Perubahan kontak diperlukan untuk retensi asimtotik dalam model ini.
+09 h3|M|Penimbangan ulang ujung dengan jumlah tetap menghapus mode|Batas bawah Gram pada kontras satu pertiga.|Tidak berlaku bila dukungan diperluas.
+09 h12, 10 h2-5|L|Radiasi atau simetri saja menentukan kontak akhir|Kontak tetap dan pembaruan berkorelasi mungkin. Pembalikan waktu dua arah melarang monotoni ketat.|Syarat stabilitas terhadap penghapusan harus nyata.
+10 h4-5, V22 17d|M|Semua loncatan netral setara langkah kecil|v minimal u kuadrat untuk limit langkah kecil. Netral di batas aktif perlu v=2u-1.|Pisahkan pemilihan lintasan dari retensi.
+10 h5, V22 VIII|M|Laju fraksional terbatas memberi penghapusan eksak pada waktu berhingga|Integrasi log memberi batas eksponensial positif.|Hasil ideal butuh loncatan atau laju relatif tak terbatas.
+10 h6, 11 h1-4, 13 h2-4|M|B,C,D positif universal dari kontak|B nol. D berubah tanda pada segmen awal. Kerja bertanda tidak sama dengan energi sektor.|Gunakan momen atau batas keluarga. Kontrol tetap di bagian 10b.
+11 h3, V22 85d|L|Jejak sesaat cukup atau tidak pernah cukup untuk kerja|Tanda hilang secara umum. Satu arah dan satu nol teridentifikasi memulihkan semua hasil kali.|P1 membuktikan kasus cukup dengan sejarah lengkap.
+13 h3-4|M|Satu eksponensial menurun sama dengan gaya kontak|Turunan awal nol, gaya tak nol pada persiapan V2.2.|Jangan impor profil pulsa tahap II.
+01 h11, V22 41|E|Energi verteks menjadi massa dengan offset kuadrat dan skala bersama|Celah relatif gagal bahkan untuk semua A yang memberi verteks nonnegatif.|P1 memperluas domain uji bentuk.
+V22 VIII|M|Redaman real sama menghasilkan osilasi flavor|Selubung sama hilang dari pecahan ternormalisasi.|Butuh perbedaan fase dan produksi.
+01 h12-13, V22 68|E|Debu, radiasi dan kehilangan vakum tetap dengan penerima bebas|Integrasi mundur memberi z maksimum kurang dari 198.|Menolak pemetaan ke kesetaraan model dasar saja.
+01 h14, V22 77|E|Respons alfa instan, universal, cembung dan nol di asal|Kemiringan setempat minimal sekan bila celah dijelaskan oleh U. Jam memotong kelas proksi terbatas.|Limit A ideal tetap terpisah.
+V22 69-70|L|d=5 memaksa instabilitas atau d=6 satu-satunya|Top juga bergeser jika d diubah. Perlu distribusi gangguan untuk ketahanan.|Hanya sensitivitas.
+V22 IX|L|Massa sistem atau MET selalu sama dengan massa satu simpul|Suku silang momentum dan recoil dua benda memberi contoh tandingan.|Ambang tetap terdefinisi.
+V22 IX|M|Redaman konstan menapis sempurna frekuensi tinggi|Bagian imajiner k menuju konstanta.|Eksperimen gelombang memerlukan respons tensor.

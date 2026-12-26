@@ -1,0 +1,15 @@
+stage,multiple,id,side,inside,ppm
+P5_history_only,1,l1,below,False,-390.8374619462704
+P5_history_only,1,l2,below,False,-334.0336871360907
+P5_history_only,1,l3,below,False,-627.9197910916895
+P5_history_only,1,pro,below,False,-412.8798226950463
+P5_history_only,1,W,inside,True,-11.04928031604174
+P5_history_only,1,Z,below,False,-410.3596289275775
+P5_history_only,1,H,inside,True,1082.325440006694
+P5_history_only,5,l1,below,False,-390.8374619462704
+P5_history_only,5,l2,below,False,-334.0336871360907
+P5_history_only,5,l3,inside,True,-627.9197910916895
+P5_history_only,5,pro,below,False,-412.8798226950463
+P5_history_only,5,W,inside,True,-11.04928031604174
+P5_history_only,5,Z,inside,True,-410.3596289275775
+P5_history_only,5,H,inside,True,1082.325440006694
